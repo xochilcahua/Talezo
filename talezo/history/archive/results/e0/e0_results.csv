@@ -1,0 +1,721 @@
+lang,voice,whisper_size,condition,primed,list_idx,per,subs,dels,ins,word_acc,transcript,ref_words
+en,af_heart,tiny,clean,False,0,0.0,0,0,0,1.0,"Water, Paper, Music, River Table.",water paper music river table
+en,af_heart,tiny,clean,False,1,0.0,0,0,0,1.0,Stone Light Garden Window Market,stone light garden window market
+en,af_heart,tiny,clean,False,2,0.0,0,0,0,1.0,Silver Planet Forest Bridge Winter.,silver planet forest bridge winter
+en,af_heart,tiny,clean,False,3,0.0769,0,1,1,1.0,"Summer morning, Shado Mira Bottle.",summer morning shadow mirror bottle
+en,af_heart,tiny,clean,False,4,0.0,0,0,0,1.0,"Hammer Basket, Candle Island Castle.",hammer basket candle island castle
+en,af_heart,tiny,clean,False,5,0.08,2,0,0,0.8,Desert Pocket Letterbun Pencil,desert pocket ladder button pencil
+en,af_heart,tiny,clean,False,6,0.0435,0,0,1,1.0,Orange Butter Coffee Pepper Apple,orange butter coffee pepper apple
+en,af_heart,tiny,clean,False,7,0.2308,3,0,3,1.0,"Benanna, Lemon Mellon, Courate, and Eons.",banana lemon melon carrot onion
+en,af_heart,tiny,clean,False,8,0.08,2,0,0,0.8,Tiger Revit Monkey Turtle Eagle,tiger rabbit monkey turtle eagle
+en,af_heart,tiny,clean,False,9,0.0,0,0,0,1.0,"Salmon Spider Donkey, Kamal Dolphin.",salmon spider donkey camel dolphin
+es,ef_dora,tiny,clean,False,0,0.1364,1,0,2,1.0,Aguapapel música arriesmeza.,agua papel musica rio mesa
+es,ef_dora,tiny,clean,False,1,0.0345,1,0,0,1.0,Piedra luz jardín ventana mercado.,piedra luz jardin ventana mercado
+es,ef_dora,tiny,clean,False,2,0.0645,1,0,1,1.0,Plata Planeta a Bosque Puente invierno.,plata planeta bosque puente invierno
+es,ef_dora,tiny,clean,False,3,0.0968,1,0,2,1.0,"Verano Manana, sombras y espejo botella.",verano manana sombra espejo botella
+es,ef_dora,tiny,clean,False,4,0.0968,2,0,1,1.0,Partillo canasta Bella Isla Castillo.,martillo canasta vela isla castillo
+es,ef_dora,tiny,clean,False,5,0.0588,2,0,0,1.0,"De cierto bolsillo, escalera botón la piz.",desierto bolsillo escalera boton lapiz
+es,ef_dora,tiny,clean,False,6,0.0606,2,0,0,1.0,"Darán jamanteca café pimienta, manzana.",naranja manteca cafe pimienta manzana
+es,ef_dora,tiny,clean,False,7,0.0667,1,1,0,1.0,Platano Limón Melón se voy a tomate.,platano limon melon cebolla tomate
+es,ef_dora,tiny,clean,False,8,0.0741,1,0,1,1.0,Tigre con Ejo Monotor tu gasagila.,tigre conejo mono tortuga aguila
+es,ef_dora,tiny,clean,False,9,0.1071,2,0,1,1.0,Salmon Sarana Buró Camillo del fin.,salmon arana burro camello delfin
+fr,ff_siwis,tiny,clean,False,0,0.1667,2,1,1,1.0,Solae papi et musique riviertable.,soleil papier musique riviere table
+fr,ff_siwis,tiny,clean,False,1,0.2174,3,0,2,1.0,Pierre Lumiérgère d'infone trop marche.,pierre lumiere jardin fenetre marche
+fr,ff_siwis,tiny,clean,False,2,0.1429,1,1,1,0.8,Arge en pleine forêt mais on t'y verre.,argent planete foret maison hiver
+fr,ff_siwis,tiny,clean,False,3,0.4545,5,1,4,0.6,Autons maintenant son premier roire boutéie.,automne matin ombre miroir bouteille
+fr,ff_siwis,tiny,clean,False,4,0.0833,0,2,0,0.8,Martopagne et bougie montant château.,marteau panier bougie montagne chateau
+fr,ff_siwis,tiny,clean,False,5,0.0952,1,1,0,1.0,Deux airposh et chel boutons crayons.,desert poche echelle bouton crayon
+fr,ff_siwis,tiny,clean,False,6,0.0952,2,0,0,1.0,Orange bercheux que la poivre pomme.,orange beurre chocolat poivre pomme
+fr,ff_siwis,tiny,clean,False,7,0.0,0,0,0,1.0,Banane citron me l'ont carotonion.,banane citron melon carotte oignon
+fr,ff_siwis,tiny,clean,False,8,0.2105,3,0,1,0.8,Tigre la pence enge d'orthus egl.,tigre lapin singe tortue aigle
+fr,ff_siwis,tiny,clean,False,9,0.0476,1,0,0,1.0,Sommons chez Valmouton Chamodofa.,saumon cheval mouton chameau dauphin
+it,if_sara,tiny,clean,False,0,0.1154,0,0,3,1.0,a quacqu carta musica fiume tavolo.,acqua carta musica fiume tavolo
+it,if_sara,tiny,clean,False,1,0.0312,1,0,0,1.0,Pietra luce Gerdino fine stramercato.,pietra luce giardino finestra mercato
+it,if_sara,tiny,clean,False,2,0.0303,1,0,0,1.0,Argento pianeta for esta punte inverno.,argento pianeta foresta ponte inverno
+it,if_sara,tiny,clean,False,3,0.0667,2,0,0,1.0,Estate mattina un bra specchio bottiglia.,estate mattina ombra specchio bottiglia
+it,if_sara,tiny,clean,False,4,0.0,0,0,0,1.0,Martello cestino candela isola castello,martello cestino candela isola castello
+it,if_sara,tiny,clean,False,5,0.0,0,0,0,1.0,Desertotascascala bottone mattita.,deserto tasca scala bottone matita
+it,if_sara,tiny,clean,False,6,0.0741,0,0,2,1.0,Arancia è burro cioccolato pepe e mela.,arancia burro cioccolato pepe mela
+it,if_sara,tiny,clean,False,7,0.0645,0,0,2,1.0,Banan allimone e me lo ne carota cipolla,banana limone melone carota cipolla
+it,if_sara,tiny,clean,False,8,0.0909,1,1,1,1.0,Tigre con il Yoshi mia tartaruga a quella.,tigre coniglio scimmia tartaruga aquila
+it,if_sara,tiny,clean,False,9,0.0571,0,2,0,1.0,Salmone cavallo pecoracame lo del fino,salmone cavallo pecora cammello delfino
+ja,jf_alpha,tiny,clean,False,0,0.1667,1,1,2,0.8,水浮かみ音楽 川作へ,みず かみ おんがく かわ つくえ
+ja,jf_alpha,tiny,clean,False,1,0.1818,2,1,1,1.0,石近いには窓一番,いし ひかり にわ まど いちば
+ja,jf_alpha,tiny,clean,False,2,0.2632,2,0,3,0.8,銀行しもりはしふるは,ぎん ほし もり はし ふゆ
+ja,jf_alpha,tiny,clean,False,3,0.1429,2,0,1,1.0,夏はさかげ鏡病,なつ あさ かげ かがみ びん
+ja,jf_alpha,tiny,clean,False,4,0.2222,1,2,3,1.0,かなず口かごを遅くおしましを,かなづち かご ろうそく しま しろ
+ja,jf_alpha,tiny,clean,False,5,0.4667,6,1,7,0.2,さばくぼけっと走ごボタンを用意を見つめ,さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,tiny,clean,False,6,0.68,12,0,5,0.2,右頑張った後地、ご紹介を上げる。,みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,tiny,clean,False,7,0.3793,6,0,5,0.6,バナナジェモン目尊に応じんたまなき,ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,tiny,clean,False,8,0.1905,2,0,2,1.0,トラウンを下げさずカメワシ,とら うさぎ さる かめ わし
+ja,jf_alpha,tiny,clean,False,9,0.48,8,0,4,0.4,先後もちつぶじジャクルダイスか,さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,tiny,clean,False,0,0.3125,6,1,3,0.6,水果即漲營業多流錯跡,水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,tiny,clean,False,1,0.2353,4,1,3,0.8,接透陽光外圓窗物稀藏,石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,tiny,clean,False,2,0.1389,4,0,1,1.0,延際行星 森聯大橋動片,银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,tiny,clean,False,3,0.3939,7,2,4,0.6,下天造殘 因祭经济屏床,夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,tiny,clean,False,4,0.3636,6,2,4,0.8,初夜记蓝记 蓝族赖道层堡,锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,tiny,clean,False,5,0.1786,2,1,2,1.0,沙漠口袋 替你又口欠別,沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,tiny,clean,False,6,0.2286,3,5,0,0.8,聚集网友咖啡骨叫苹果,橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,tiny,clean,False,7,0.2703,6,2,2,0.8,香蕉黏盟習慣入握不養重,香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,tiny,clean,False,8,0.2759,5,2,1,1.0,老屋突擊偶爾幾乎貴老贏,老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,tiny,clean,False,9,0.2619,3,8,0,0.6,三文日均罢免养路土再图,三文鱼 骏马 绵羊 骆驼 海豚
+en,af_heart,tiny,clean,True,0,0.0,0,0,0,1.0,"water, paper, music, river, table,",water paper music river table
+en,af_heart,tiny,clean,True,1,0.0,0,0,0,1.0,"stone, light, garden, window, market,",stone light garden window market
+en,af_heart,tiny,clean,True,2,0.0,0,0,0,1.0,"silver, planet, forest, bridge, winter,",silver planet forest bridge winter
+en,af_heart,tiny,clean,True,3,0.0,0,0,0,1.0,"summer morning, shadow mirror, bottle,",summer morning shadow mirror bottle
+en,af_heart,tiny,clean,True,4,0.0,0,0,0,1.0,"hammer, basket, candle, island, castle,",hammer basket candle island castle
+en,af_heart,tiny,clean,True,5,0.0,0,0,0,1.0,"desert, pocket, ladder, button, pencil,",desert pocket ladder button pencil
+en,af_heart,tiny,clean,True,6,0.0435,0,0,1,1.0,"orange, butter, coffee, pepper, apple,",orange butter coffee pepper apple
+en,af_heart,tiny,clean,True,7,0.0,0,0,0,1.0,"banana, lemon melon, carrot, onion,",banana lemon melon carrot onion
+en,af_heart,tiny,clean,True,8,17.32,0,0,433,0.0,"tiger, rabbit, monkey, turtle, eagle, tiger, rabbit, monkey, turtle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle",tiger rabbit monkey turtle eagle
+en,af_heart,tiny,clean,True,9,0.0,0,0,0,1.0,"salmon spider, donkey, camel, dolphin,",salmon spider donkey camel dolphin
+es,ef_dora,tiny,clean,True,0,0.0,0,0,0,1.0,"agua, papel, música, rio, mesa,",agua papel musica rio mesa
+es,ef_dora,tiny,clean,True,1,0.0345,1,0,0,1.0,"piedra, luz, jardin, ventana, mercado,",piedra luz jardin ventana mercado
+es,ef_dora,tiny,clean,True,2,0.0323,1,0,0,1.0,"plata, planeta, bosque, puente, invierno,",plata planeta bosque puente invierno
+es,ef_dora,tiny,clean,True,3,0.0323,1,0,0,1.0,"verano, manana, sombra, espejo, botella,",verano manana sombra espejo botella
+es,ef_dora,tiny,clean,True,4,0.0323,1,0,0,1.0,"martillo, canasta, vela, isla, castillo,",martillo canasta vela isla castillo
+es,ef_dora,tiny,clean,True,5,0.0588,2,0,0,1.0,"de cierto bolsillo, escalera, boton, lapiz,",desierto bolsillo escalera boton lapiz
+es,ef_dora,tiny,clean,True,6,0.0,0,0,0,1.0,"naranja, manteca, cafe, pimienta, manzana,",naranja manteca cafe pimienta manzana
+es,ef_dora,tiny,clean,True,7,0.0,0,0,0,1.0,"platano, limon, melon, cebolla, tomate,",platano limon melon cebolla tomate
+es,ef_dora,tiny,clean,True,8,0.0741,1,0,1,1.0,"tigre, conejo, mono, tortuga, sagila,",tigre conejo mono tortuga aguila
+es,ef_dora,tiny,clean,True,9,0.0714,1,0,1,1.0,"Salmon, sarana, burro, camello, delfin",salmon arana burro camello delfin
+fr,ff_siwis,tiny,clean,True,0,0.0833,1,0,1,1.0,"soleil, papier, musique, rivière, table,",soleil papier musique riviere table
+fr,ff_siwis,tiny,clean,True,1,0.087,1,0,1,1.0,"Pierre, lumière, jardin, fenetre, marche,",pierre lumiere jardin fenetre marche
+fr,ff_siwis,tiny,clean,True,2,0.0,0,0,0,1.0,"argent, planete, foret, maison, hiver,",argent planete foret maison hiver
+fr,ff_siwis,tiny,clean,True,3,11.8636,0,0,261,0.0,"autoune matin, ombre, miroir, bouteille, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau, marteau,",automne matin ombre miroir bouteille
+fr,ff_siwis,tiny,clean,True,4,0.0,0,0,0,1.0,"marteau, panier, bougie, montagne, chateau,",marteau panier bougie montagne chateau
+fr,ff_siwis,tiny,clean,True,5,0.0476,1,0,0,1.0,"deux air-pos, echelle, bouton, crayon,",desert poche echelle bouton crayon
+fr,ff_siwis,tiny,clean,True,6,0.0,0,0,0,1.0,"orange, beurre, chocolat, poivre, pomme,",orange beurre chocolat poivre pomme
+fr,ff_siwis,tiny,clean,True,7,0.0,0,0,0,1.0,"banane, citron, melon, carotte, oignon,",banane citron melon carotte oignon
+fr,ff_siwis,tiny,clean,True,8,0.0,0,0,0,1.0,"tigre, lapin, singe, tortue, aigle,",tigre lapin singe tortue aigle
+fr,ff_siwis,tiny,clean,True,9,0.0,0,0,0,1.0,"saumon, cheval, mouton, chameau, dauphin,",saumon cheval mouton chameau dauphin
+it,if_sara,tiny,clean,True,0,0.0,0,0,0,1.0,"acqua, carta, musica, fiume, tavolo",acqua carta musica fiume tavolo
+it,if_sara,tiny,clean,True,1,0.0,0,0,0,1.0,"Pietra luce, giardino, finestra, mercato",pietra luce giardino finestra mercato
+it,if_sara,tiny,clean,True,2,0.0,0,0,0,1.0,"argento, pianeta, foresta, ponte, inverno",argento pianeta foresta ponte inverno
+it,if_sara,tiny,clean,True,3,0.0,0,0,0,1.0,"e state mattina, ombra, specchio, bottiglia.",estate mattina ombra specchio bottiglia
+it,if_sara,tiny,clean,True,4,0.0,0,0,0,1.0,"martello, cestino, candela, isola, castello,",martello cestino candela isola castello
+it,if_sara,tiny,clean,True,5,0.0,0,0,0,1.0,"deserto tasca, scala, bottone, matita",deserto tasca scala bottone matita
+it,if_sara,tiny,clean,True,6,0.0,0,0,0,1.0,"arancia, burro, cioccolato, pepe, mela,",arancia burro cioccolato pepe mela
+it,if_sara,tiny,clean,True,7,0.0,0,0,0,1.0,"banana, limone, melone, carota, cipolla",banana limone melone carota cipolla
+it,if_sara,tiny,clean,True,8,0.0,0,0,0,1.0,"tigre coniglio, scimmia, tartaruga, aquila,",tigre coniglio scimmia tartaruga aquila
+it,if_sara,tiny,clean,True,9,0.0286,1,0,0,1.0,"salmone, cavallo, pecoracan, mello, delfino",salmone cavallo pecora cammello delfino
+ja,jf_alpha,tiny,clean,True,0,0.0417,0,0,1,1.0,水浮かみ、 音楽、 かわつくえ。,みず かみ おんがく かわ つくえ
+ja,jf_alpha,tiny,clean,True,1,6.4545,2,0,140,0.0,"いしちかりには、 まど, いちば, ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ。 ひ",いし ひかり にわ まど いちば
+ja,jf_alpha,tiny,clean,True,2,0.2105,1,0,3,0.8,"銀行しもりはし, ふゆば。",ぎん ほし もり はし ふゆ
+ja,jf_alpha,tiny,clean,True,3,7.4762,0,0,157,0.0,"なつわさ, かげ, かがみ, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん, びん",なつ あさ かげ かがみ びん
+ja,jf_alpha,tiny,clean,True,4,0.1481,1,0,3,1.0,"かなづづち, かご, ろうそく, うしまし, よ。",かなづち かご ろうそく しま しろ
+ja,jf_alpha,tiny,clean,True,5,6.6333,1,0,198,0.0,"さばくぼけっと, はしご, ぼたん, えんぴつ, えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ えんぴつ �",さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,tiny,clean,True,6,0.2,2,1,2,1.0,"みかんばたー, こーちー, こしょう, ウェリング。",みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,tiny,clean,True,7,0.2069,5,0,1,0.8,バナナジェモン、 めゾン、 妙人、 たまねぎ。,ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,tiny,clean,True,8,6.619,1,0,138,0.0,"とらう, さぎ, さず, かめ, わし, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み, み",とら うさぎ さる かめ わし
+ja,jf_alpha,tiny,clean,True,9,0.16,2,0,2,1.0,"さけ, うまち つぶじ じゃくだ, いるか。",さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,tiny,clean,True,0,0.3438,7,1,3,0.4,水果极 仗银女 多流作极。,水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,tiny,clean,True,1,0.5,10,4,3,0.4,"西岚岥岚, 外圆, 窗户西藏。",石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,tiny,clean,True,2,0.0833,3,0,0,1.0,"岩祭行星, 森林大桥冬天。",银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,tiny,clean,True,3,0.1515,2,2,1,0.8,"夏天, 早晨, 银子, 经济, 平底。",夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,tiny,clean,True,4,0.3636,8,1,3,0.6,"出烟机, 浪贼, 绿泽, 赖道, 城堡。",锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,tiny,clean,True,5,0.1071,1,1,1,1.0,"沙漠扣袋, 替你, 牛口千笔。",沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,tiny,clean,True,6,6.6,0,3,228,0.0,"橘子, 网友, 咖啡, 胡椒, 苹果, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链",橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,tiny,clean,True,7,0.2973,9,0,2,0.6,"香蕉, 黏芒, 习惯, 如恶不阳藏。",香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,tiny,clean,True,8,8.1724,9,0,228,0.0,"老虎, 土鸡, 鸡, 乌龟, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰, 老鹰,",老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,tiny,clean,True,9,0.1667,1,6,0,0.6,"三文鱼, 均马棉羊, 路土, 赖土。",三文鱼 骏马 绵羊 骆驼 海豚
+en,af_heart,tiny,room_10db,False,0,0.0,0,0,0,1.0,Water paper music river table.,water paper music river table
+en,af_heart,tiny,room_10db,False,1,0.1481,2,1,1,1.0,Don't like garden window market.,stone light garden window market
+en,af_heart,tiny,room_10db,False,2,0.1786,5,0,0,0.8,Builder planet 4x bridge winter.,silver planet forest bridge winter
+en,af_heart,tiny,room_10db,False,3,0.2308,4,2,0,0.8,Summer morning should a weird bottle.,summer morning shadow mirror bottle
+en,af_heart,tiny,room_10db,False,4,0.1786,2,1,2,0.8,Hammerback is candle island capital.,hammer basket candle island castle
+en,af_heart,tiny,room_10db,False,5,0.28,5,1,1,0.6,The other pocket letter by Pencil.,desert pocket ladder button pencil
+en,af_heart,tiny,room_10db,False,6,0.0435,0,0,1,1.0,"Orange butter, coffee, pepper apple.",orange butter coffee pepper apple
+en,af_heart,tiny,room_10db,False,7,0.5769,12,0,3,0.2,"Benanna, one of my favorite onions.",banana lemon melon carrot onion
+en,af_heart,tiny,room_10db,False,8,0.36,5,1,3,0.6,I have a private monkey turtle eagle.,tiger rabbit monkey turtle eagle
+en,af_heart,tiny,room_10db,False,9,0.1429,3,1,0,0.6,Demonsider Donkey Cowell Dolphin,salmon spider donkey camel dolphin
+es,ef_dora,tiny,room_10db,False,0,0.2727,4,2,0,0.8,Aguata pelúdica ríoita.,agua papel musica rio mesa
+es,ef_dora,tiny,room_10db,False,1,0.2759,5,1,2,0.8,y es la luz jardín tentan haber quedado.,piedra luz jardin ventana mercado
+es,ef_dora,tiny,room_10db,False,2,0.3871,9,1,2,0.4,plata planetar porque ponte en el mundo,plata planeta bosque puente invierno
+es,ef_dora,tiny,room_10db,False,3,0.5484,11,0,6,0.4,"Espera, no van a nada, con gratis de como te queda.",verano manana sombra espejo botella
+es,ef_dora,tiny,room_10db,False,4,0.3871,10,0,2,0.4,por video canasta a pelas y clacas video,martillo canasta vela isla castillo
+es,ef_dora,tiny,room_10db,False,5,0.5882,13,0,7,0.4,de cierto contenido que es cada la foto en la tienda.,desierto bolsillo escalera boton lapiz
+es,ef_dora,tiny,room_10db,False,6,0.9091,23,0,7,0.0,"Pero en su momento, es que la gente no es como un poco.",naranja manteca cafe pimienta manzana
+es,ef_dora,tiny,room_10db,False,7,0.4,5,1,6,0.6,La tan olípone de los devolgyatos más delo.,platano limon melon cebolla tomate
+es,ef_dora,tiny,room_10db,False,8,0.5926,9,1,6,0.6,y crecó mejor con nosotros la realidad.,tigre conejo mono tortuga aguila
+es,ef_dora,tiny,room_10db,False,9,0.4643,9,0,4,0.6,Estas montas a la fura o camigua del fíj.,salmon arana burro camello delfin
+fr,ff_siwis,tiny,room_10db,False,0,0.875,20,0,1,0.0,"Pour les fois qu'ils nous dit, c'est très bien ça.",soleil papier musique riviere table
+fr,ff_siwis,tiny,room_10db,False,1,0.7391,14,2,1,0.2,et elle lui n'est jamais plus relaxée.,pierre lumiere jardin fenetre marche
+fr,ff_siwis,tiny,room_10db,False,2,0.619,11,1,1,0.4,Archa un plan pour éviter un sujet.,argent planete foret maison hiver
+fr,ff_siwis,tiny,room_10db,False,3,0.6818,7,8,0,0.2,Autons maintenant les wacques.,automne matin ombre miroir bouteille
+fr,ff_siwis,tiny,room_10db,False,4,0.5,11,1,0,0.2,Mato n'est pas mis au gilotain de chaton.,marteau panier bougie montagne chateau
+fr,ff_siwis,tiny,room_10db,False,5,0.8095,14,2,1,0.0,Je ne veux pas se faire faire du tout.,desert poche echelle bouton crayon
+fr,ff_siwis,tiny,room_10db,False,6,0.8095,16,0,1,0.2,"On en joue de tout ça, il y a trop de temps.",orange beurre chocolat poivre pomme
+fr,ff_siwis,tiny,room_10db,False,7,0.7391,15,2,0,0.4,et je ne suis pas mal auquel je veux.,banane citron melon carotte oignon
+fr,ff_siwis,tiny,room_10db,False,8,0.7895,13,0,2,0.2,et voilà ton sens de fil église.,tigre lapin singe tortue aigle
+fr,ff_siwis,tiny,room_10db,False,9,0.7619,12,1,3,0.4,Nous sommes aussi values dans ce bout de temps.,saumon cheval mouton chameau dauphin
+it,if_sara,tiny,room_10db,False,0,0.4615,9,0,3,0.6,a qualche atta unificativo che tavolo.,acqua carta musica fiume tavolo
+it,if_sara,tiny,room_10db,False,1,0.25,6,2,0,1.0,che tra un c'è già di lo finestra nel cato.,pietra luce giardino finestra mercato
+it,if_sara,tiny,room_10db,False,2,0.2424,4,1,3,1.0,Aggiente o piacaneta por esta punte indorno.,argento pianeta foresta ponte inverno
+it,if_sara,tiny,room_10db,False,3,0.3333,6,2,2,0.8,questa temacina un brategio bottilla,estate mattina ombra specchio bottiglia
+it,if_sara,tiny,room_10db,False,4,0.3714,12,1,0,0.6,ma stanno chetti lo cambi la idola castendo,martello cestino candela isola castello
+it,if_sara,tiny,room_10db,False,5,0.4138,11,1,0,0.4,lezato da azca la bottolima chida,deserto tasca scala bottone matita
+it,if_sara,tiny,room_10db,False,6,0.4815,8,2,3,0.4,Arancere il duroccolo per temmela.,arancia burro cioccolato pepe mela
+it,if_sara,tiny,room_10db,False,7,0.2258,5,0,2,0.8,banana rimone e me lo le carota ci forza,banana limone melone carota cipolla
+it,if_sara,tiny,room_10db,False,8,0.2121,4,3,0,0.8,e che con il Yoshi mia tartaruga a cui la,tigre coniglio scimmia tartaruga aquila
+it,if_sara,tiny,room_10db,False,9,0.2286,4,4,0,0.8,da un'ecavallo decoracame lo del filo,salmone cavallo pecora cammello delfino
+ja,jf_alpha,tiny,room_10db,False,0,0.375,6,0,3,0.6,イブルカに音楽を変わってくれ,みず かみ おんがく かわ つくえ
+ja,jf_alpha,tiny,room_10db,False,1,0.5909,9,1,3,0.4,デッキみたいにはまのいけない,いし ひかり にわ まど いちば
+ja,jf_alpha,tiny,room_10db,False,2,0.7368,11,2,1,0.2,今後もりあえずリーバー,ぎん ほし もり はし ふゆ
+ja,jf_alpha,tiny,room_10db,False,3,0.6667,11,1,2,0.2,ラップの高いカラメです,なつ あさ かげ かがみ びん
+ja,jf_alpha,tiny,room_10db,False,4,0.7407,15,1,4,0.2,アナビューを 下ろうと 取り除きます,かなづち かご ろうそく しま しろ
+ja,jf_alpha,tiny,room_10db,False,5,0.5333,10,1,5,0.4,さらに、ポケットは、気を持たないようにする,さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,tiny,room_10db,False,6,0.8,14,1,5,0.0,右側の方が高級を上げるの,みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,tiny,room_10db,False,7,0.7586,13,1,8,0.2,バラナンケゴンで、流行さまで行っています。,ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,tiny,room_10db,False,8,0.5714,6,1,5,0.4,ドラッグザギターズ 彼をして,とら うさぎ さる かめ わし
+ja,jf_alpha,tiny,room_10db,False,9,0.4,5,2,3,0.6,先のまつみがくだいですか?,さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,tiny,room_10db,False,0,0.5625,17,0,1,0.6,"推過幾上幾年,推過幾年",水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,tiny,room_10db,False,1,0.7353,13,12,0,0.0,也有各樣的圖片,石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,tiny,room_10db,False,2,0.2778,5,4,1,0.8,原地形性的原大肖動體,银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,tiny,room_10db,False,3,0.6061,15,2,3,0.2,"下天報案,您體驗給全民",夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,tiny,room_10db,False,4,0.6061,15,3,2,0.0,推一些軟體讓皮膚帶到噴露,锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,tiny,room_10db,False,5,0.5357,12,0,3,0.4,然後後來已經有口騙力,沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,tiny,room_10db,False,6,0.3429,7,5,0,0.4,决定网友咖啡主要是错,橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,tiny,room_10db,False,7,0.5946,15,2,5,0.2,先叫免防器器管弧弧的养防,香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,tiny,room_10db,False,8,0.6207,10,7,1,0.0,然後我會不會讓你,老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,tiny,room_10db,False,9,0.5476,12,6,5,0.0,在我面前去掛眼咬路所在前,三文鱼 骏马 绵羊 骆驼 海豚
+en,af_heart,tiny,room_10db,True,0,0.0,0,0,0,1.0,"water, paper, music, river, table,",water paper music river table
+en,af_heart,tiny,room_10db,True,1,0.1481,2,1,1,1.0,don't like garden window market,stone light garden window market
+en,af_heart,tiny,room_10db,True,2,0.0,0,0,0,1.0,"silver, planet, forest, bridge, winter,",silver planet forest bridge winter
+en,af_heart,tiny,room_10db,True,3,0.0,0,0,0,1.0,"summer morning, shadow, mirror, bottle,",summer morning shadow mirror bottle
+en,af_heart,tiny,room_10db,True,4,0.0714,1,1,0,1.0,"hammer back is candle island castle,",hammer basket candle island castle
+en,af_heart,tiny,room_10db,True,5,0.16,2,1,1,0.8,"the other pocket, ladder, button, pencil,",desert pocket ladder button pencil
+en,af_heart,tiny,room_10db,True,6,0.0435,0,0,1,1.0,"orange, butter, coffee, pepper, apple,",orange butter coffee pepper apple
+en,af_heart,tiny,room_10db,True,7,0.0,0,0,0,1.0,"banana, lemon, melon, carrot, onion,",banana lemon melon carrot onion
+en,af_heart,tiny,room_10db,True,8,17.12,0,0,428,0.0,"tiger, rabbit, monkey, turtle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle, eagle",tiger rabbit monkey turtle eagle
+en,af_heart,tiny,room_10db,True,9,0.1071,3,0,0,0.8,"them in spider donkey, camel dolphin",salmon spider donkey camel dolphin
+es,ef_dora,tiny,room_10db,True,0,0.0909,2,0,0,1.0,"agua, papel, lúdica, rio, mesa,",agua papel musica rio mesa
+es,ef_dora,tiny,room_10db,True,1,0.0345,1,0,0,1.0,"piedra, luz, jardin, ventana, mercado,",piedra luz jardin ventana mercado
+es,ef_dora,tiny,room_10db,True,2,0.0323,1,0,0,1.0,"plata, planeta, bosque, puente, invierno,",plata planeta bosque puente invierno
+es,ef_dora,tiny,room_10db,True,3,0.1613,4,0,1,0.8,"piranma, manana, sombra, espejo, botella,",verano manana sombra espejo botella
+es,ef_dora,tiny,room_10db,True,4,0.0323,1,0,0,1.0,"martillo, canasta, vela, isla, castillo,",martillo canasta vela isla castillo
+es,ef_dora,tiny,room_10db,True,5,0.2059,5,0,2,0.8,"de cierto, bolsillo, escalera, boton, matillo,",desierto bolsillo escalera boton lapiz
+es,ef_dora,tiny,room_10db,True,6,0.2121,6,1,0,0.8,"y tan romántica, cafe, pimienta, manzana,",naranja manteca cafe pimienta manzana
+es,ef_dora,tiny,room_10db,True,7,0.2,0,1,5,0.8,"latano, limon, melon, cebolla, tomate, tigre,",platano limon melon cebolla tomate
+es,ef_dora,tiny,room_10db,True,8,0.0,0,0,0,1.0,"tigre, conejo, mono, tortuga, aguila,",tigre conejo mono tortuga aguila
+es,ef_dora,tiny,room_10db,True,9,0.1429,3,0,1,1.0,"salgón, tara, na, burro, cabello, delfin.",salmon arana burro camello delfin
+fr,ff_siwis,tiny,room_10db,True,0,0.6667,10,5,1,0.2,"pour les fois qu'il lui crie, et ça,",soleil papier musique riviere table
+fr,ff_siwis,tiny,room_10db,True,1,0.7391,15,2,0,0.0,"et à lui, je n'arrange pas de collage.",pierre lumiere jardin fenetre marche
+fr,ff_siwis,tiny,room_10db,True,2,0.5714,9,2,1,0.0,"à chante, pleine, pour évêre, on se fait.",argent planete foret maison hiver
+fr,ff_siwis,tiny,room_10db,True,3,9.8636,13,0,204,0.0,"au-del matin, au-del, marteau, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-del, au-",automne matin ombre miroir bouteille
+fr,ff_siwis,tiny,room_10db,True,4,0.0,0,0,0,1.0,"marteau, panier, bougie, montagne, chateau,",marteau panier bougie montagne chateau
+fr,ff_siwis,tiny,room_10db,True,5,0.381,6,2,0,0.6,"le coeur, poche, et le bouton, chameau,",desert poche echelle bouton crayon
+fr,ff_siwis,tiny,room_10db,True,6,0.8095,17,0,0,0.0,"au moins je veux que tu les ascolmes,",orange beurre chocolat poivre pomme
+fr,ff_siwis,tiny,room_10db,True,7,0.5652,8,5,0,0.2,"panette, pomme, le cas, retourne.",banane citron melon carotte oignon
+fr,ff_siwis,tiny,room_10db,True,8,0.8947,10,0,7,0.0,"et voilà ton sens, je trouve qui est églère.",tigre lapin singe tortue aigle
+fr,ff_siwis,tiny,room_10db,True,9,0.619,10,1,2,0.2,"le mot, je vais vous tourcher à bout d'où ça ?",saumon cheval mouton chameau dauphin
+it,if_sara,tiny,room_10db,True,0,0.5,0,0,13,0.6,"acqua, carta, musica, fiume, tavolo, pietra, cestino,",acqua carta musica fiume tavolo
+it,if_sara,tiny,room_10db,True,1,0.1875,5,1,0,1.0,"chietra, un ceggio, di lo finestra, mercato,",pietra luce giardino finestra mercato
+it,if_sara,tiny,room_10db,True,2,0.0303,0,1,0,1.0,"agento, pianeta, foresta, ponte, inverno,",argento pianeta foresta ponte inverno
+it,if_sara,tiny,room_10db,True,3,0.2667,6,1,1,0.6,è stata mattina a un brateglio bottiglia,estate mattina ombra specchio bottiglia
+it,if_sara,tiny,room_10db,True,4,0.0571,1,1,0,1.0,"mattallo, cestino, candela, isola, castello,",martello cestino candela isola castello
+it,if_sara,tiny,room_10db,True,5,0.2414,5,2,0,0.6,"lezato da cacca, la bottone matita",deserto tasca scala bottone matita
+it,if_sara,tiny,room_10db,True,6,0.0,0,0,0,1.0,"arancia, burro, cioccolato, pepe, mela,",arancia burro cioccolato pepe mela
+it,if_sara,tiny,room_10db,True,7,0.0,0,0,0,1.0,"banana, limone, melone, carota, cipolla,",banana limone melone carota cipolla
+it,if_sara,tiny,room_10db,True,8,0.0,0,0,0,1.0,"tigre, coniglio, scimmia, tartaruga, aquila,",tigre coniglio scimmia tartaruga aquila
+it,if_sara,tiny,room_10db,True,9,0.2,3,4,0,0.8,"taglio, cavallo, decoracame, lo delfino",salmone cavallo pecora cammello delfino
+ja,jf_alpha,tiny,room_10db,True,0,10.9583,6,1,256,0.0,"いぶかみ、 おんがく, かわけ、 みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら みえら �",みず かみ おんがく かわ つくえ
+ja,jf_alpha,tiny,room_10db,True,1,14.4545,7,0,311,0.0,"みたいんにわまのい みたいん ほん, みたいんにわまのい みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん みたいん �",いし ひかり にわ まど いちば
+ja,jf_alpha,tiny,room_10db,True,2,15.1053,7,1,279,0.0,みづきもり、 はきえく みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ みづきわ �,ぎん ほし もり はし ふゆ
+ja,jf_alpha,tiny,room_10db,True,3,13.4286,8,1,273,0.0,"えんぺろさ, かげ, からみ, みる, みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる みる",なつ あさ かげ かがみ びん
+ja,jf_alpha,tiny,room_10db,True,4,0.2963,2,2,4,0.6,"あなづち, くかご, ろうそく, みきまっしょ。",かなづち かご ろうそく しま しろ
+ja,jf_alpha,tiny,room_10db,True,5,0.3667,2,0,9,0.8,さばきのポケットは ひごぼたん えるうち つら ひ。,さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,tiny,room_10db,True,6,0.28,4,1,2,0.6,"り、かんばたら、 ごひー、 こしょう, みりんご。",みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,tiny,room_10db,True,7,11.4138,9,0,322,0.0,わらない けどのように、 みう きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ きんたまねぎ �,ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,tiny,room_10db,True,8,17.0,7,0,350,0.0,どらく、 みたい ふかるわけ みたい ふかるわけ みたい ふかるわけ みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい みたい,とら うさぎ さる かめ わし
+ja,jf_alpha,tiny,room_10db,True,9,8.48,13,0,199,0.0,"さけ, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず, みず,",さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,tiny,room_10db,True,0,8.0312,18,0,239,0.0,"海豚, 海岛, 山平, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海岛, 海",水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,tiny,room_10db,True,1,7.2941,14,1,233,0.0,"骏后羊王怪脸, 偷骨骏他, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, 链子, �",石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,tiny,room_10db,True,2,0.3611,6,7,0,0.8,"严立人性, 认大肖东天。",银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,tiny,room_10db,True,3,7.0303,7,0,225,0.0,"夏天, 暴海, 银子, 金屁, 金屁, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银",夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,tiny,room_10db,True,4,0.7273,18,0,6,0.0,"虧一些懒结, 那比我带到我坑袋子",锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,tiny,room_10db,True,5,8.6429,10,0,232,0.0,"生物口袋, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银",沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,tiny,room_10db,True,6,6.8857,5,1,235,0.0,"军地网友, 咖啡, 胡椒, 乌龟, 黑岛, 黑岛, 军地网友, 咖啡, 胡椒, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑岛, 黑�",橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,tiny,room_10db,True,7,6.1622,4,0,224,0.0,"香蕉, 冥荒, 西瓜, 萝卜, 洋葱, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子, 银子,",香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,tiny,room_10db,True,8,9.2759,17,0,252,0.0,"老虎, 链链链链, 链链链, 链链链链, 链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链链�",老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,tiny,room_10db,True,9,8.2143,2,1,342,0.0,"三文鱼, 均望鞋羊, 骆驼, 爱岛, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海豚, 海�",三文鱼 骏马 绵羊 骆驼 海豚
+en,af_heart,small,clean,False,0,0.0,0,0,0,1.0,Water Paper Music River Table,water paper music river table
+en,af_heart,small,clean,False,1,0.0,0,0,0,1.0,Stone Light Garden Window Market.,stone light garden window market
+en,af_heart,small,clean,False,2,0.0,0,0,0,1.0,Silver Planet Forest Bridge Winter,silver planet forest bridge winter
+en,af_heart,small,clean,False,3,0.1538,1,2,1,1.0,"Summer morning, Shadomira bottle.",summer morning shadow mirror bottle
+en,af_heart,small,clean,False,4,0.0,0,0,0,1.0,"Hammer Basket, Candle Island Castle.",hammer basket candle island castle
+en,af_heart,small,clean,False,5,0.08,2,0,0,0.8,Desert Pocket Letter Button Pencil,desert pocket ladder button pencil
+en,af_heart,small,clean,False,6,0.087,1,0,1,1.0,Orange Butter Cuffy Pepper Apple.,orange butter coffee pepper apple
+en,af_heart,small,clean,False,7,0.1154,1,0,2,1.0,Banana Lemon Melon Currant Onions,banana lemon melon carrot onion
+en,af_heart,small,clean,False,8,0.0,0,0,0,1.0,Tiger Rabbit Monkey Turtle Eagle.,tiger rabbit monkey turtle eagle
+en,af_heart,small,clean,False,9,0.0,0,0,0,1.0,"Salmon, spider, donkey, camel, dolphin.",salmon spider donkey camel dolphin
+es,ef_dora,small,clean,False,0,0.0,0,0,0,1.0,Agua papel música rio mesa.,agua papel musica rio mesa
+es,ef_dora,small,clean,False,1,0.0345,1,0,0,1.0,Piedra luz jardín ventana mercado.,piedra luz jardin ventana mercado
+es,ef_dora,small,clean,False,2,0.0323,1,0,0,1.0,Plata Planeta Bosque Puente Invierno,plata planeta bosque puente invierno
+es,ef_dora,small,clean,False,3,0.1613,2,0,3,1.0,"Perano Manana, sombras de espejo botella.",verano manana sombra espejo botella
+es,ef_dora,small,clean,False,4,0.0645,1,0,1,1.0,"Martillo, Canasta, Bella, Isla, Castillo.",martillo canasta vela isla castillo
+es,ef_dora,small,clean,False,5,0.0588,2,0,0,1.0,De cierto bolsillo escalera botón la piz.,desierto bolsillo escalera boton lapiz
+es,ef_dora,small,clean,False,6,0.0,0,0,0,1.0,"Naranja, manteca, café, pimienta, manzana.",naranja manteca cafe pimienta manzana
+es,ef_dora,small,clean,False,7,0.0,0,0,0,1.0,"Platano, Limón, Melón, Cebolla, Tomate.",platano limon melon cebolla tomate
+es,ef_dora,small,clean,False,8,0.0741,1,0,1,1.0,"Tigre, Conejo, Mono, Tortugas, Aquila.",tigre conejo mono tortuga aguila
+es,ef_dora,small,clean,False,9,0.1071,2,0,1,1.0,"Salmón, Sara Ná Buro, Camillo del Fin.",salmon arana burro camello delfin
+fr,ff_siwis,small,clean,False,0,0.0833,1,0,1,1.0,"Soleil, papier, musique, rivière, table.",soleil papier musique riviere table
+fr,ff_siwis,small,clean,False,1,0.2174,2,1,2,0.8,"Pierre Lumière, Jardin Fentromarche.",pierre lumiere jardin fenetre marche
+fr,ff_siwis,small,clean,False,2,0.1905,1,2,1,0.8,Argent pleine forêt maison Tiver.,argent planete foret maison hiver
+fr,ff_siwis,small,clean,False,3,0.0455,0,0,1,1.0,"Autonne matin, sombre miroir bouteille.",automne matin ombre miroir bouteille
+fr,ff_siwis,small,clean,False,4,0.0,0,0,0,1.0,Martaupagne et bougie montagne château.,marteau panier bougie montagne chateau
+fr,ff_siwis,small,clean,False,5,0.0476,0,0,1,1.0,Deux airposhes et chèles boutons crayons.,desert poche echelle bouton crayon
+fr,ff_siwis,small,clean,False,6,0.0476,0,1,0,1.0,Orange beurre choque la poivre pomme.,orange beurre chocolat poivre pomme
+fr,ff_siwis,small,clean,False,7,0.0435,1,0,0,1.0,Banane citron melon carotignon,banane citron melon carotte oignon
+fr,ff_siwis,small,clean,False,8,0.1053,2,0,0,1.0,Tigre-la-pensage tortue égle,tigre lapin singe tortue aigle
+fr,ff_siwis,small,clean,False,9,0.0,0,0,0,1.0,Sommons Cheval Mouton Chameau D'Ophin,saumon cheval mouton chameau dauphin
+it,if_sara,small,clean,False,0,0.0,0,0,0,1.0,Acqua carta musica fiume tavolo,acqua carta musica fiume tavolo
+it,if_sara,small,clean,False,1,0.0,0,0,0,1.0,Pietra Luce Giardino Finestra Mercato,pietra luce giardino finestra mercato
+it,if_sara,small,clean,False,2,0.0,0,0,0,1.0,Argento pianeta foresta ponte inverno,argento pianeta foresta ponte inverno
+it,if_sara,small,clean,False,3,0.0333,1,0,0,1.0,E' stata mattina ombra specchio bottiglia.,estate mattina ombra specchio bottiglia
+it,if_sara,small,clean,False,4,0.0,0,0,0,1.0,Martello Cestino Candela Isola Castello,martello cestino candela isola castello
+it,if_sara,small,clean,False,5,0.0345,0,0,1,1.0,Deserto tasca a scala bottone matita,deserto tasca scala bottone matita
+it,if_sara,small,clean,False,6,0.037,0,0,1,1.0,"Arancia burro, cioccolato, pepe e mela",arancia burro cioccolato pepe mela
+it,if_sara,small,clean,False,7,0.0,0,0,0,1.0,"Banana limone, melone, carota cipolla",banana limone melone carota cipolla
+it,if_sara,small,clean,False,8,0.0,0,0,0,1.0,Tigre coniglio scimmia tartaruga aquila,tigre coniglio scimmia tartaruga aquila
+it,if_sara,small,clean,False,9,0.0286,0,0,1,1.0,Salmone cavallo pecorra cammello delfino,salmone cavallo pecora cammello delfino
+ja,jf_alpha,small,clean,False,0,0.0833,0,0,2,1.0,水浮かみ音楽川つくめ,みず かみ おんがく かわ つくえ
+ja,jf_alpha,small,clean,False,1,0.3182,4,1,2,0.6,石地会には窓一番,いし ひかり にわ まど いちば
+ja,jf_alpha,small,clean,False,2,0.1579,1,0,2,1.0,銀保締もり橋ふびゅわ,ぎん ほし もり はし ふゆ
+ja,jf_alpha,small,clean,False,3,0.0476,0,0,1,1.0,夏はさかげ鏡びん,なつ あさ かげ かがみ びん
+ja,jf_alpha,small,clean,False,4,0.3704,7,1,2,0.6,金ずぶちかごうをうそくうしましょう。,かなづち かご ろうそく しま しろ
+ja,jf_alpha,small,clean,False,5,0.2,1,0,5,0.8,サバクポケット 端ごボタン 英文 ピツウ,さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,small,clean,False,6,0.16,1,1,2,1.0,ミカンバター コーチ コショウ ブリンゴ,みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,small,clean,False,7,0.2414,6,0,1,1.0,バナナジェモンメゾンニュージンタマネギ,ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,small,clean,False,8,0.0476,1,0,0,1.0,とらうさぎさずかめわし,とら うさぎ さる かめ わし
+ja,jf_alpha,small,clean,False,9,0.28,3,0,4,1.0,酒ウマチツウジ弱大イスフカ,さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,small,clean,False,0,0.25,5,0,3,0.8,摧锅即唱音乐和留错即。,水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,small,clean,False,1,0.2353,3,1,4,0.8,"西葉透陽光外圓,窗戶西藏",石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,small,clean,False,2,0.1944,5,0,2,1.0,"沿际形象,分连大桥洞片。",银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,small,clean,False,3,0.303,7,2,1,0.8,夏天造餐 應濟經濟平解,夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,small,clean,False,4,0.2727,5,3,1,0.6,粗页技藍技蠟燭賴刀撐爆。,锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,small,clean,False,5,0.25,1,5,1,0.8,SAMO KODATI NEO KOU 鉛筆。,沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,small,clean,False,6,0.2,2,5,0,0.8,拘据网友咖啡无较苹果。,橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,small,clean,False,7,0.0811,1,1,1,1.0,香蕉檸檬洗掛蘿蔔羊蟲,香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,small,clean,False,8,0.3103,4,4,1,0.6,老屋突起歐擠無歸老隱,老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,small,clean,False,9,0.119,1,4,0,0.8,三文欲 君罵綿陽 路土該吞,三文鱼 骏马 绵羊 骆驼 海豚
+en,af_heart,small,clean,True,0,0.0,0,0,0,1.0,"water, paper, music, river, table",water paper music river table
+en,af_heart,small,clean,True,1,0.0,0,0,0,1.0,"stone, light, garden, window, market",stone light garden window market
+en,af_heart,small,clean,True,2,0.0,0,0,0,1.0,"Silver Planet Forest Bridge, Winter",silver planet forest bridge winter
+en,af_heart,small,clean,True,3,0.0,0,0,0,1.0,"summer, morning, shadow, mirror, bottle",summer morning shadow mirror bottle
+en,af_heart,small,clean,True,4,0.0,0,0,0,1.0,"hammer, basket, candle, island, castle",hammer basket candle island castle
+en,af_heart,small,clean,True,5,0.0,0,0,0,1.0,"desert, pocket, ladder, button, pencil",desert pocket ladder button pencil
+en,af_heart,small,clean,True,6,0.0435,0,0,1,1.0,"orange, butter, coffee, pepper, apple",orange butter coffee pepper apple
+en,af_heart,small,clean,True,7,0.0385,0,0,1,1.0,"banana, lemon, melon, carrot, onions",banana lemon melon carrot onion
+en,af_heart,small,clean,True,8,0.0,0,0,0,1.0,"tiger, rabbit, monkey, turtle, eagle",tiger rabbit monkey turtle eagle
+en,af_heart,small,clean,True,9,0.0,0,0,0,1.0,"salmon, spider, donkey, camel, dolphin",salmon spider donkey camel dolphin
+es,ef_dora,small,clean,True,0,0.0,0,0,0,1.0,"agua, papel, musica, rio, mesa",agua papel musica rio mesa
+es,ef_dora,small,clean,True,1,0.0345,1,0,0,1.0,"piedra, luz, jardín, ventana, mercado",piedra luz jardin ventana mercado
+es,ef_dora,small,clean,True,2,0.0323,1,0,0,1.0,"plata, planeta, bosque, puente, invierno",plata planeta bosque puente invierno
+es,ef_dora,small,clean,True,3,0.0323,1,0,0,1.0,"verano, manana, sombra, espejo, botella",verano manana sombra espejo botella
+es,ef_dora,small,clean,True,4,0.0323,1,0,0,1.0,"martillo, canasta, vela, isla, castillo",martillo canasta vela isla castillo
+es,ef_dora,small,clean,True,5,0.0588,2,0,0,1.0,"desierto, bolsillo, escalera, boton, lapiz",desierto bolsillo escalera boton lapiz
+es,ef_dora,small,clean,True,6,0.0,0,0,0,1.0,"naranja, manteca, cafe, pimienta, manzana",naranja manteca cafe pimienta manzana
+es,ef_dora,small,clean,True,7,0.0,0,0,0,1.0,"platano, limón, melón, cebolla, tomate",platano limon melon cebolla tomate
+es,ef_dora,small,clean,True,8,0.0,0,0,0,1.0,"tigre, conejo, mono, tortuga, aguila",tigre conejo mono tortuga aguila
+es,ef_dora,small,clean,True,9,0.0357,1,0,0,1.0,"Salmon, arana, burro, camello, delfin",salmon arana burro camello delfin
+fr,ff_siwis,small,clean,True,0,0.0,0,0,0,1.0,"Soleil, papier, musique, riviere, table",soleil papier musique riviere table
+fr,ff_siwis,small,clean,True,1,0.0,0,0,0,1.0,"pierre, lumiere, jardin, fenetre, marche",pierre lumiere jardin fenetre marche
+fr,ff_siwis,small,clean,True,2,0.0,0,0,0,1.0,"argent, planete, foret, maison, hiver",argent planete foret maison hiver
+fr,ff_siwis,small,clean,True,3,0.0,0,0,0,1.0,"automne, matin, ombre, miroir, bouteille",automne matin ombre miroir bouteille
+fr,ff_siwis,small,clean,True,4,0.0,0,0,0,1.0,"marteau, panier, bougie, montagne, chateau",marteau panier bougie montagne chateau
+fr,ff_siwis,small,clean,True,5,0.0,0,0,0,1.0,"desert, poche, echelle, bouton, crayon",desert poche echelle bouton crayon
+fr,ff_siwis,small,clean,True,6,0.0,0,0,0,1.0,"orange, beurre, chocolat, poivre, pomme",orange beurre chocolat poivre pomme
+fr,ff_siwis,small,clean,True,7,0.0,0,0,0,1.0,"Banane, citron, melon, carotte, oignon",banane citron melon carotte oignon
+fr,ff_siwis,small,clean,True,8,0.0,0,0,0,1.0,"tigre, lapin, singe, tortue, aigle",tigre lapin singe tortue aigle
+fr,ff_siwis,small,clean,True,9,0.0,0,0,0,1.0,"saumon, cheval, mouton, chameau, dauphin",saumon cheval mouton chameau dauphin
+it,if_sara,small,clean,True,0,0.0,0,0,0,1.0,"acqua, carta, musica, fiume, tavolo",acqua carta musica fiume tavolo
+it,if_sara,small,clean,True,1,0.0,0,0,0,1.0,"pietra, luce, giardino, finestra, mercato",pietra luce giardino finestra mercato
+it,if_sara,small,clean,True,2,0.0,0,0,0,1.0,"argento, pianeta, foresta, ponte, inverno",argento pianeta foresta ponte inverno
+it,if_sara,small,clean,True,3,0.0,0,0,0,1.0,"estate, mattina, ombra, specchio, bottiglia",estate mattina ombra specchio bottiglia
+it,if_sara,small,clean,True,4,0.0,0,0,0,1.0,"martello, cestino, candela, isola, castello",martello cestino candela isola castello
+it,if_sara,small,clean,True,5,0.0,0,0,0,1.0,"deserto, tasca, scala, bottone, matita",deserto tasca scala bottone matita
+it,if_sara,small,clean,True,6,0.0,0,0,0,1.0,"arancia, burro, cioccolato, pepe, mela",arancia burro cioccolato pepe mela
+it,if_sara,small,clean,True,7,0.0,0,0,0,1.0,"banana, limone, melone, carota, cipolla",banana limone melone carota cipolla
+it,if_sara,small,clean,True,8,0.0,0,0,0,1.0,"tigre, coniglio, scimmia, tartaruga, aquila",tigre coniglio scimmia tartaruga aquila
+it,if_sara,small,clean,True,9,0.0,0,0,0,1.0,"salmone, cavallo, pecora, cammello, delfino",salmone cavallo pecora cammello delfino
+ja,jf_alpha,small,clean,True,0,0.0,0,0,0,1.0,"みず, かみ, おんがく, かわ, つくえ",みず かみ おんがく かわ つくえ
+ja,jf_alpha,small,clean,True,1,0.0455,1,0,0,1.0,"いしちかり, にわ, まど, いちば",いし ひかり にわ まど いちば
+ja,jf_alpha,small,clean,True,2,0.1053,0,0,2,1.0,"銀保, しもり, はし, ふゆ, は",ぎん ほし もり はし ふゆ
+ja,jf_alpha,small,clean,True,3,0.0476,0,0,1,1.0,"夏はさかげ, かがみ, びん",なつ あさ かげ かがみ びん
+ja,jf_alpha,small,clean,True,4,0.1852,2,0,3,1.0,"かなずぶち, かご, うおうそく, うしましよ",かなづち かご ろうそく しま しろ
+ja,jf_alpha,small,clean,True,5,0.1667,0,0,5,0.8,"さばく, ぽけっと, はしご, ぼたん, えんぴつ, みつ",さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,small,clean,True,6,0.2,2,1,2,1.0,"みかんばたー, こうちー, こしょう, ぶりんご",みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,small,clean,True,7,0.1379,3,0,1,1.0,バナナジェモンめそんにうじん たまねぎ,ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,small,clean,True,8,0.0476,1,0,0,1.0,"とら, うさぎ, さず, かめ, わし",とら うさぎ さる かめ わし
+ja,jf_alpha,small,clean,True,9,0.16,2,0,2,1.0,"さけ, うまち, つうじ, じゃく, うだ, いるか",さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,small,clean,True,0,7.875,10,0,242,0.0,"衰锅, 挿银月, 鸟, 猴子, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银月, 炒银",水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,small,clean,True,1,0.1765,2,1,3,0.8,"西叶透阳光, 外园, 窗户, 西厂",石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,small,clean,True,2,0.0833,3,0,0,1.0,"炎剂行星, 森林, 大桥, 冬天",银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,small,clean,True,3,8.3333,1,0,274,0.0,"夏天, 早晨, 银子, 镜子, 瓶子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子, 营子,",夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,small,clean,True,4,0.3636,8,3,1,0.4,"粗叶济兰济, 蜡烛, 蜡烛, 城堡",锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,small,clean,True,5,0.0,0,0,0,1.0,"沙漠, 口袋, 梯子, 纽扣, 签笔",沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,small,clean,True,6,0.2,2,5,0,0.8,狙击网友咖啡无较苹果,橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,small,clean,True,7,0.0,0,0,0,1.0,"香蕉, 柠檬, 西瓜, 萝卜, 洋葱",香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,small,clean,True,8,0.2414,3,4,0,0.6,"老乌突击欧几乌龟, 老鹰",老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,small,clean,True,9,0.1429,2,4,0,0.8,"三文鱼, 军骂, 绵羊, 鹿驼, 蜡腿",三文鱼 骏马 绵羊 骆驼 海豚
+en,af_heart,small,room_10db,False,0,0.0,0,0,0,1.0,"Water, Paper, Music, River, Table.",water paper music river table
+en,af_heart,small,room_10db,False,1,0.0,0,0,0,1.0,Stone Light Garden Window Market.,stone light garden window market
+en,af_heart,small,room_10db,False,2,0.0,0,0,0,1.0,Silver Planet Forest Bridge Winter.,silver planet forest bridge winter
+en,af_heart,small,room_10db,False,3,0.2692,4,0,3,0.8,Summer morning should only be your bottle.,summer morning shadow mirror bottle
+en,af_heart,small,room_10db,False,4,0.1071,1,0,2,0.8,"Hammerbasket, Candle Island, capital.",hammer basket candle island castle
+en,af_heart,small,room_10db,False,5,0.08,2,0,0,0.8,Desert Pocket Letter Button Pencil,desert pocket ladder button pencil
+en,af_heart,small,room_10db,False,6,0.0435,0,0,1,1.0,"Orange, butter, coffee, pepper, apple.",orange butter coffee pepper apple
+en,af_heart,small,room_10db,False,7,0.2308,5,1,0,0.6,Banana Lemon Mullet Curry Onion,banana lemon melon carrot onion
+en,af_heart,small,room_10db,False,8,0.04,1,0,0,1.0,Tiger Rebit Monkey Turtle Eagle.,tiger rabbit monkey turtle eagle
+en,af_heart,small,room_10db,False,9,0.25,2,0,5,1.0,"Semen, Spiders, Don't Keep Camel Dolphins.",salmon spider donkey camel dolphin
+es,ef_dora,small,room_10db,False,0,0.2727,4,0,2,0.6,Aguapá peluítica de Río Metá.,agua papel musica rio mesa
+es,ef_dora,small,room_10db,False,1,0.1034,2,1,0,1.0,"Tierra luz, jardín, ventana, mercado.",piedra luz jardin ventana mercado
+es,ef_dora,small,room_10db,False,2,0.2258,6,1,0,0.8,"Plaza Planeta, Bosque Puente Inquebro.",plata planeta bosque puente invierno
+es,ef_dora,small,room_10db,False,3,0.3226,7,2,1,0.4,Pirano manana con prates de hoboteca.,verano manana sombra espejo botella
+es,ef_dora,small,room_10db,False,4,0.2581,2,6,0,0.6,"Martillo, canasta, vela y placa.",martillo canasta vela isla castillo
+es,ef_dora,small,room_10db,False,5,0.1471,4,1,0,0.8,De cierto bolsillo escalera botonátil.,desierto bolsillo escalera boton lapiz
+es,ef_dora,small,room_10db,False,6,0.2121,5,1,1,0.8,Naranja Mantecas Café Dini en Tamaquena,naranja manteca cafe pimienta manzana
+es,ef_dora,small,room_10db,False,7,0.1333,4,0,0,0.8,"Platano, limón, veloz, debollato, mate.",platano limon melon cebolla tomate
+es,ef_dora,small,room_10db,False,8,0.2593,4,0,3,1.0,TIGRE CON EJOMO NO TORSUDA REALIDAD,tigre conejo mono tortuga aguila
+es,ef_dora,small,room_10db,False,9,0.3214,3,0,6,0.8,"Salmón Taraná, Burón Cabellos del Fíjaro.",salmon arana burro camello delfin
+fr,ff_siwis,small,room_10db,False,0,0.6667,13,0,3,0.6,"Soyez pas qu'il nous y crie, vous êtes d'accord ?",soleil papier musique riviere table
+fr,ff_siwis,small,room_10db,False,1,0.8261,14,5,0,0.0,et elle vit nier que la seule fois.,pierre lumiere jardin fenetre marche
+fr,ff_siwis,small,room_10db,False,2,0.5714,8,0,4,0.4,Argent plate pour réglation fous verte.,argent planete foret maison hiver
+fr,ff_siwis,small,room_10db,False,3,0.5455,9,0,3,0.8,Autonmatique on va y voir tout de suite.,automne matin ombre miroir bouteille
+fr,ff_siwis,small,room_10db,False,4,0.4167,6,4,0,0.2,"Martin Pény, Ujimote, Château.",marteau panier bougie montagne chateau
+fr,ff_siwis,small,room_10db,False,5,0.1429,2,0,1,1.0,Deux persos chez chez le bouton crayon,desert poche echelle bouton crayon
+fr,ff_siwis,small,room_10db,False,6,0.0476,1,0,0,0.8,"Orange verre chocolat, poivre, pomme",orange beurre chocolat poivre pomme
+fr,ff_siwis,small,room_10db,False,7,0.3043,5,2,0,0.6,"Banane du trou, mais en carotéon.",banane citron melon carotte oignon
+fr,ff_siwis,small,room_10db,False,8,0.4211,7,1,0,0.6,Vigre la pente à chocs et aigles.,tigre lapin singe tortue aigle
+fr,ff_siwis,small,room_10db,False,9,0.4762,9,0,1,0.4,Seulement cheval du tourchevaux de fin.,saumon cheval mouton chameau dauphin
+it,if_sara,small,room_10db,False,0,0.1154,3,0,0,1.0,Acqua carta musica più vetabolo.,acqua carta musica fiume tavolo
+it,if_sara,small,room_10db,False,1,0.1562,2,0,3,0.6,"Pietra Luce, giardino finestra del cartone.",pietra luce giardino finestra mercato
+it,if_sara,small,room_10db,False,2,0.0909,2,1,0,1.0,Agento pianeta poresta punte inverno,argento pianeta foresta ponte inverno
+it,if_sara,small,room_10db,False,3,0.3667,8,0,3,1.0,è stato immaginato un rastegio a bottiglia.,estate mattina ombra specchio bottiglia
+it,if_sara,small,room_10db,False,4,0.0,0,0,0,1.0,"Martello Cestino Candela, Isola Castello",martello cestino candela isola castello
+it,if_sara,small,room_10db,False,5,0.4483,7,0,6,0.6,Adesso è totale calcare la botte una matita.,deserto tasca scala bottone matita
+it,if_sara,small,room_10db,False,6,0.1852,5,0,0,0.8,"Arancia burro, cioccolato tetevene",arancia burro cioccolato pepe mela
+it,if_sara,small,room_10db,False,7,0.0,0,0,0,1.0,"banana limone, melone, carota cipolla",banana limone melone carota cipolla
+it,if_sara,small,room_10db,False,8,0.1515,3,2,0,1.0,TIGRE CON I GIOSHINI A TARTARUGA A QUINA,tigre coniglio scimmia tartaruga aquila
+it,if_sara,small,room_10db,False,9,0.3429,7,4,1,0.6,e non è che avrà lo che coracame lo destino.,salmone cavallo pecora cammello delfino
+ja,jf_alpha,small,room_10db,False,0,0.4167,9,0,1,0.6,水上に音楽変わってくれ,みず かみ おんがく かわ つくえ
+ja,jf_alpha,small,room_10db,False,1,0.2727,3,1,2,0.8,日誓いには窓一番,いし ひかり にわ まど いちば
+ja,jf_alpha,small,room_10db,False,2,0.6842,7,1,5,0.4,人口もりはきりつびは,ぎん ほし もり はし ふゆ
+ja,jf_alpha,small,room_10db,False,3,0.0476,0,0,1,1.0,夏はさかげ鏡びん,なつ あさ かげ かがみ びん
+ja,jf_alpha,small,room_10db,False,4,0.2222,4,1,1,0.6,花筋かごろうそくをしましょう。,かなづち かご ろうそく しま しろ
+ja,jf_alpha,small,room_10db,False,5,0.9,6,0,21,0.0,サバキューポケット8553に用意しています。,さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,small,room_10db,False,6,0.32,3,3,2,0.6,みかんぱたこちこちょうでりんご,みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,small,room_10db,False,7,0.6207,13,1,4,0.4,我々でもうえそ見事にさまねぎ,ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,small,room_10db,False,8,0.1905,3,0,1,0.8,とわふさぎさづかれわし,とら うさぎ さる かめ わし
+ja,jf_alpha,small,room_10db,False,9,0.32,6,0,2,0.8,さけんまつつに逆台行くか,さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,small,room_10db,False,0,0.3438,8,2,1,0.8,推过笔上里面和留过笔,水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,small,room_10db,False,1,0.2059,5,0,2,0.8,"接受陽光換圓,窗戶欣賞",石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,small,room_10db,False,2,0.1667,3,1,2,1.0,"沿地形径,分連大橋東線",银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,small,room_10db,False,3,0.3636,8,4,0,0.2,"夏天爆炭,經濟經濟停滯",夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,small,room_10db,False,4,0.4545,10,3,2,0.4,"出一地南地,落格再到滄保",锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,small,room_10db,False,5,0.3571,7,0,3,0.6,三目扣帶自己的優口天地,沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,small,room_10db,False,6,0.3714,8,5,0,0.8,"追溫油,它被補掉平補",橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,small,room_10db,False,7,0.4865,13,4,1,0.2,香蕉明朗奇卜 鱼窝窝羊窝,香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,small,room_10db,False,8,0.5172,12,1,2,0.2,老婆觸及後我頂不會老女,老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,small,room_10db,False,9,0.2381,5,4,1,0.8,"三文語,君茂年陽,若所待學",三文鱼 骏马 绵羊 骆驼 海豚
+en,af_heart,small,room_10db,True,0,0.0,0,0,0,1.0,"water, paper, music, river, table",water paper music river table
+en,af_heart,small,room_10db,True,1,0.0,0,0,0,1.0,"stone, light, garden, window, market",stone light garden window market
+en,af_heart,small,room_10db,True,2,0.0,0,0,0,1.0,"silver, planet, forest, bridge, winter",silver planet forest bridge winter
+en,af_heart,small,room_10db,True,3,0.0,0,0,0,1.0,"summer, morning, shadow, mirror, bottle",summer morning shadow mirror bottle
+en,af_heart,small,room_10db,True,4,0.0,0,0,0,1.0,"hammer, basket, candle, island, castle",hammer basket candle island castle
+en,af_heart,small,room_10db,True,5,0.0,0,0,0,1.0,"desert pocket, ladder, button, pencil",desert pocket ladder button pencil
+en,af_heart,small,room_10db,True,6,0.0435,0,0,1,1.0,"orange, butter, coffee, pepper, apple",orange butter coffee pepper apple
+en,af_heart,small,room_10db,True,7,0.0,0,0,0,1.0,"banana, lemon, melon, carrot, onion",banana lemon melon carrot onion
+en,af_heart,small,room_10db,True,8,0.0,0,0,0,1.0,"tiger, rabbit, monkey, turtle, eagle",tiger rabbit monkey turtle eagle
+en,af_heart,small,room_10db,True,9,0.0,0,0,0,1.0,"salmon, spider, donkey, camel, dolphin",salmon spider donkey camel dolphin
+es,ef_dora,small,room_10db,True,0,0.0,0,0,0,1.0,"agua, papel, musica, rio, mesa",agua papel musica rio mesa
+es,ef_dora,small,room_10db,True,1,0.0345,1,0,0,1.0,"piedra, luz, jardin, ventana, mercado",piedra luz jardin ventana mercado
+es,ef_dora,small,room_10db,True,2,0.0323,1,0,0,1.0,"plata, planeta, bosque, puente, invierno",plata planeta bosque puente invierno
+es,ef_dora,small,room_10db,True,3,0.0323,1,0,0,1.0,"verano, manana, sombra, espejo, botella",verano manana sombra espejo botella
+es,ef_dora,small,room_10db,True,4,0.0323,1,0,0,1.0,"martillo, canasta, vela, isla, castillo",martillo canasta vela isla castillo
+es,ef_dora,small,room_10db,True,5,0.0588,2,0,0,1.0,"desierto, bolsillo, escalera, boton, lapiz",desierto bolsillo escalera boton lapiz
+es,ef_dora,small,room_10db,True,6,0.0,0,0,0,1.0,"naranja, manteca, cafe, pimienta, manzana",naranja manteca cafe pimienta manzana
+es,ef_dora,small,room_10db,True,7,0.0333,1,0,0,1.0,"platano, limón, melos, cebolla, tomate",platano limon melon cebolla tomate
+es,ef_dora,small,room_10db,True,8,0.0,0,0,0,1.0,"tigre, conejo, mono, tortuga, aguila",tigre conejo mono tortuga aguila
+es,ef_dora,small,room_10db,True,9,0.0714,1,0,1,1.0,"salmón, tarana, burro, camello, delfin",salmon arana burro camello delfin
+fr,ff_siwis,small,room_10db,True,0,0.0,0,0,0,1.0,"soleil, papier, musique, riviere, table",soleil papier musique riviere table
+fr,ff_siwis,small,room_10db,True,1,0.6522,11,3,1,0.2,"vier, vignes, j'en ai plus que l'argent",pierre lumiere jardin fenetre marche
+fr,ff_siwis,small,room_10db,True,2,0.0,0,0,0,1.0,"argent, planete, foret, maison, hiver",argent planete foret maison hiver
+fr,ff_siwis,small,room_10db,True,3,0.1818,4,0,0,1.0,"automne matin, on va me voir bouteille",automne matin ombre miroir bouteille
+fr,ff_siwis,small,room_10db,True,4,0.0,0,0,0,1.0,"marteau, panier, bougie, montagne, chateau",marteau panier bougie montagne chateau
+fr,ff_siwis,small,room_10db,True,5,0.0,0,0,0,1.0,"desert, poche, echelle, bouton, crayon",desert poche echelle bouton crayon
+fr,ff_siwis,small,room_10db,True,6,0.0,0,0,0,1.0,"orange, beurre, chocolat, poivre, pomme",orange beurre chocolat poivre pomme
+fr,ff_siwis,small,room_10db,True,7,0.0,0,0,0,1.0,"banane, citron, melon, carotte, oignon",banane citron melon carotte oignon
+fr,ff_siwis,small,room_10db,True,8,0.0,0,0,0,1.0,"tigre, lapin, singe, tortue, aigle",tigre lapin singe tortue aigle
+fr,ff_siwis,small,room_10db,True,9,0.0,0,0,0,1.0,"saumon, cheval, mouton, chameau, dauphin",saumon cheval mouton chameau dauphin
+it,if_sara,small,room_10db,True,0,0.0,0,0,0,1.0,"acqua, carta, musica, fiume, tavolo",acqua carta musica fiume tavolo
+it,if_sara,small,room_10db,True,1,0.0,0,0,0,1.0,"pietra, luce, giardino, finestra, mercato",pietra luce giardino finestra mercato
+it,if_sara,small,room_10db,True,2,0.0,0,0,0,1.0,"argento, pianeta, foresta, ponte, inverno",argento pianeta foresta ponte inverno
+it,if_sara,small,room_10db,True,3,0.0,0,0,0,1.0,"estate, mattina, ombra, specchio, bottiglia",estate mattina ombra specchio bottiglia
+it,if_sara,small,room_10db,True,4,0.0,0,0,0,1.0,"martello, cestino, candela, isola, castello",martello cestino candela isola castello
+it,if_sara,small,room_10db,True,5,0.0,0,0,0,1.0,"deserto, tasca, scala, bottone, matita",deserto tasca scala bottone matita
+it,if_sara,small,room_10db,True,6,0.0,0,0,0,1.0,"arancia, burro, cioccolato, pepe, mela",arancia burro cioccolato pepe mela
+it,if_sara,small,room_10db,True,7,0.0,0,0,0,1.0,"banana, limone, melone, carota, cipolla",banana limone melone carota cipolla
+it,if_sara,small,room_10db,True,8,0.0,0,0,0,1.0,"tigre, coniglio, scimmia, tartaruga, aquila",tigre coniglio scimmia tartaruga aquila
+it,if_sara,small,room_10db,True,9,0.0,0,0,0,1.0,"salmone, cavallo, pecora, cammello, delfino",salmone cavallo pecora cammello delfino
+ja,jf_alpha,small,room_10db,True,0,0.0417,0,0,1,1.0,"みず, かみ, おんがく, かわ, つくめ",みず かみ おんがく かわ つくえ
+ja,jf_alpha,small,room_10db,True,1,0.0909,2,0,0,1.0,"いちじかり, にわ, まど, いちば",いし ひかり にわ まど いちば
+ja,jf_alpha,small,room_10db,True,2,0.2105,2,0,2,0.6,"りんご, ひもり, はし, ふゆ, ば",ぎん ほし もり はし ふゆ
+ja,jf_alpha,small,room_10db,True,3,0.0476,0,0,1,1.0,"夏はさかげ, かがみ, びん",なつ あさ かげ かがみ びん
+ja,jf_alpha,small,room_10db,True,4,0.0,0,0,0,1.0,"かなづち, かご,ろうそく, しま, しろ",かなづち かご ろうそく しま しろ
+ja,jf_alpha,small,room_10db,True,5,7.6333,0,0,229,0.0,"さばく, ぽけっと, はしご, ぼたん, えんぴつ, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みかん, ばたー, こしょう, みか",さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,small,room_10db,True,6,0.12,1,0,2,0.8,"みかん, ばたー, こうひー, こしょう, ひりんご",みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,small,room_10db,True,7,0.3103,8,0,1,0.8,"わながい, へもん, へと, みうじん, たまねぎ",ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,small,room_10db,True,8,1.1905,0,0,25,0.0,"とら, うさぎ, さる, かめ, わし, さけ, うま, ひつじ, らくだ, いるか",とら うさぎ さる かめ わし
+ja,jf_alpha,small,room_10db,True,9,0.08,0,0,2,1.0,"さけ, うまく, ひつじ, らくだ, いるか",さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,small,room_10db,True,0,0.3125,8,1,1,0.8,推锅底上泥面和流锅底,水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,small,room_10db,True,1,0.2353,4,0,4,0.8,"街头阳光, 幻源, 窗户, 星堂",石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,small,room_10db,True,2,0.1389,2,1,2,1.0,"沿地行星, 分连大桥冬天",银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,small,room_10db,True,3,0.3333,7,4,0,0.6,"夏天暴坦, 经济, 经济, 停滴",夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,small,room_10db,True,4,0.4545,10,3,2,0.6,"初一季兰地, 落泽, 再到昌堡",锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,small,room_10db,True,5,0.3214,5,0,4,0.6,"三文口袋, 梯子, 纽扣, 镜子",沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,small,room_10db,True,6,0.0,0,0,0,1.0,"橘子, 黄油, 咖啡, 胡椒, 苹果",橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,small,room_10db,True,7,0.1351,2,0,3,1.0,"香蕉, 凝王, 西瓜, 鱼, 萝卜, 洋葱",香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,small,room_10db,True,8,0.3448,7,3,0,0.4,"老虎, 处理后, 顶部, 卫老鱼",老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,small,room_10db,True,9,0.0,0,0,0,1.0,"三文鱼, 军骂, 绵羊, 骆驼, 海豚",三文鱼 骏马 绵羊 骆驼 海豚
+en,af_heart,large-v3-turbo,clean,False,0,0.0,0,0,0,1.0,"Water, paper, music, river table.",water paper music river table
+en,af_heart,large-v3-turbo,clean,False,1,0.0,0,0,0,1.0,Stone Light Garden Window Market.,stone light garden window market
+en,af_heart,large-v3-turbo,clean,False,2,0.0,0,0,0,1.0,Silver Planet Forest Bridge Winter,silver planet forest bridge winter
+en,af_heart,large-v3-turbo,clean,False,3,0.0,0,0,0,1.0,Summer Morning Shadow Mirror Bottle,summer morning shadow mirror bottle
+en,af_heart,large-v3-turbo,clean,False,4,0.0357,1,0,0,1.0,"Hammer Basket, Kindle Island Castle.",hammer basket candle island castle
+en,af_heart,large-v3-turbo,clean,False,5,0.08,2,0,0,0.8,Desert Pocket Letter Button Pencil,desert pocket ladder button pencil
+en,af_heart,large-v3-turbo,clean,False,6,0.0435,0,0,1,1.0,Orange Butter Coffee Pepper Apple.,orange butter coffee pepper apple
+en,af_heart,large-v3-turbo,clean,False,7,0.1154,1,0,2,1.0,"Banana, lemon melon currant onions.",banana lemon melon carrot onion
+en,af_heart,large-v3-turbo,clean,False,8,0.0,0,0,0,1.0,"Tiger, Rabbit, Monkey, Turtle, Eagle.",tiger rabbit monkey turtle eagle
+en,af_heart,large-v3-turbo,clean,False,9,0.0,0,0,0,1.0,"Salmon, spider, donkey, camel, dolphin.",salmon spider donkey camel dolphin
+es,ef_dora,large-v3-turbo,clean,False,0,0.0,0,0,0,1.0,Agua Papel Música Río Mesa,agua papel musica rio mesa
+es,ef_dora,large-v3-turbo,clean,False,1,0.0345,1,0,0,1.0,Piedra Luz Jardín Ventana Mercado.,piedra luz jardin ventana mercado
+es,ef_dora,large-v3-turbo,clean,False,2,0.0323,1,0,0,1.0,Plata Planeta Bosque Puente Invierno,plata planeta bosque puente invierno
+es,ef_dora,large-v3-turbo,clean,False,3,0.0968,1,0,2,1.0,"Verano, manana, sombra de espejo, botella.",verano manana sombra espejo botella
+es,ef_dora,large-v3-turbo,clean,False,4,0.0323,1,0,0,1.0,Martillo Canasta Vela Isla Castillo,martillo canasta vela isla castillo
+es,ef_dora,large-v3-turbo,clean,False,5,0.0588,2,0,0,1.0,"De cierto, bolsillo, escalera, botón, lápiz.",desierto bolsillo escalera boton lapiz
+es,ef_dora,large-v3-turbo,clean,False,6,0.0,0,0,0,1.0,"Naranja, manteca, café, pimienta, manzana.",naranja manteca cafe pimienta manzana
+es,ef_dora,large-v3-turbo,clean,False,7,0.0,0,0,0,1.0,"Plátano, limón, melón, cebolla, tomate.",platano limon melon cebolla tomate
+es,ef_dora,large-v3-turbo,clean,False,8,0.037,0,0,1,1.0,"Tigre, conejo, mono, tortugas, aguila.",tigre conejo mono tortuga aguila
+es,ef_dora,large-v3-turbo,clean,False,9,0.0714,1,0,1,1.0,Salmón Saraná Buró Camello Delfín,salmon arana burro camello delfin
+fr,ff_siwis,large-v3-turbo,clean,False,0,0.0833,1,0,1,1.0,Soleil papier musique rivière table.,soleil papier musique riviere table
+fr,ff_siwis,large-v3-turbo,clean,False,1,0.1304,1,0,2,1.0,Pierre Lumière Jardin Feuntromarche,pierre lumiere jardin fenetre marche
+fr,ff_siwis,large-v3-turbo,clean,False,2,0.1429,1,1,1,0.8,Argent pleine forêt maison qui verre.,argent planete foret maison hiver
+fr,ff_siwis,large-v3-turbo,clean,False,3,0.0455,0,0,1,1.0,Automne matin sombre miroir bouteille.,automne matin ombre miroir bouteille
+fr,ff_siwis,large-v3-turbo,clean,False,4,0.0833,1,0,1,1.0,Marteau-Pagnes et bougies Montaigne-Château,marteau panier bougie montagne chateau
+fr,ff_siwis,large-v3-turbo,clean,False,5,0.0476,0,0,1,1.0,2 airs poches échelle bouton crayon.,desert poche echelle bouton crayon
+fr,ff_siwis,large-v3-turbo,clean,False,6,0.0,0,0,0,1.0,Orange beurre chocolat poivre pomme.,orange beurre chocolat poivre pomme
+fr,ff_siwis,large-v3-turbo,clean,False,7,0.0,0,0,0,1.0,Banane citron melon carotte oignon.,banane citron melon carotte oignon
+fr,ff_siwis,large-v3-turbo,clean,False,8,0.0,0,0,0,1.0,Tigre-lapin-singe-tortue-aigle,tigre lapin singe tortue aigle
+fr,ff_siwis,large-v3-turbo,clean,False,9,0.0,0,0,0,1.0,Saumon cheval mouton chameau dauphin.,saumon cheval mouton chameau dauphin
+it,if_sara,large-v3-turbo,clean,False,0,0.0,0,0,0,1.0,Acqua carta musica fiume tavolo.,acqua carta musica fiume tavolo
+it,if_sara,large-v3-turbo,clean,False,1,0.0,0,0,0,1.0,Pietraluce Giardino Finestra Mercato,pietra luce giardino finestra mercato
+it,if_sara,large-v3-turbo,clean,False,2,0.0,0,0,0,1.0,Argento pianeta foresta ponte inverno.,argento pianeta foresta ponte inverno
+it,if_sara,large-v3-turbo,clean,False,3,0.0,0,0,0,1.0,Estate mattina ombra specchio bottiglia.,estate mattina ombra specchio bottiglia
+it,if_sara,large-v3-turbo,clean,False,4,0.0,0,0,0,1.0,Martello Cestino Candela Isola Castello.,martello cestino candela isola castello
+it,if_sara,large-v3-turbo,clean,False,5,0.0,0,0,0,1.0,Deserto tasca scala bottone matita.,deserto tasca scala bottone matita
+it,if_sara,large-v3-turbo,clean,False,6,0.0,0,0,0,1.0,"Arancia, burro, cioccolato, pepe, mela.",arancia burro cioccolato pepe mela
+it,if_sara,large-v3-turbo,clean,False,7,0.0,0,0,0,1.0,"Banana, limone, melone, carota, cipolla.",banana limone melone carota cipolla
+it,if_sara,large-v3-turbo,clean,False,8,0.0,0,0,0,1.0,Tigre coniglio scimmia tartaruga aquila.,tigre coniglio scimmia tartaruga aquila
+it,if_sara,large-v3-turbo,clean,False,9,0.0,0,0,0,1.0,Salmone cavallo pecora cammello delfino.,salmone cavallo pecora cammello delfino
+ja,jf_alpha,large-v3-turbo,clean,False,0,0.0417,0,0,1,1.0,水浮かみ音楽川机,みず かみ おんがく かわ つくえ
+ja,jf_alpha,large-v3-turbo,clean,False,1,0.5455,5,3,4,0.4,石地下には窓市場,いし ひかり にわ まど いちば
+ja,jf_alpha,large-v3-turbo,clean,False,2,0.3158,2,2,2,0.8,銀星森橋冬は、,ぎん ほし もり はし ふゆ
+ja,jf_alpha,large-v3-turbo,clean,False,3,0.1905,3,0,1,0.8,夏朝影鏡瓶,なつ あさ かげ かがみ びん
+ja,jf_alpha,large-v3-turbo,clean,False,4,0.2963,6,0,2,1.0,金ずるちかごうをうそくうしましよ。,かなづち かご ろうそく しま しろ
+ja,jf_alpha,large-v3-turbo,clean,False,5,0.2,2,1,3,0.6,さばくポケットはしごボタンAOP2,さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,large-v3-turbo,clean,False,6,0.08,1,0,1,1.0,みかんバターコーチーコショウウリンゴ,みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,large-v3-turbo,clean,False,7,0.2414,6,0,1,1.0,バナナジェモンメゾンニュージンタマネギ,ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,large-v3-turbo,clean,False,8,0.1429,2,0,1,1.0,とはううさぎさずかめわし,とら うさぎ さる かめ わし
+ja,jf_alpha,large-v3-turbo,clean,False,9,0.52,8,0,5,0.2,酒馬千鶴寺弱大伊豆深,さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,large-v3-turbo,clean,False,0,0.4062,9,0,4,0.4,碎鍋即藏銀樂和流錯即,水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,large-v3-turbo,clean,False,1,0.2647,4,1,4,0.8,西叶透阳光外缘窗屋西藏,石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,large-v3-turbo,clean,False,2,0.1389,3,1,1,1.0,燕地行性三連大橋洞片,银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,large-v3-turbo,clean,False,3,0.303,7,2,1,0.8,夏天早餐应激经济评价,夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,large-v3-turbo,clean,False,4,0.4242,8,4,2,0.4,搓椰季篮季蜡灰道倉包,锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,large-v3-turbo,clean,False,5,0.25,3,3,1,0.8,三木扣袋TG NIO扣铸币,沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,large-v3-turbo,clean,False,6,0.2,2,5,0,0.8,狙击网友咖啡不叫苹果,橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,large-v3-turbo,clean,False,7,0.0,0,0,0,1.0,香蕉柠檬西瓜萝卜洋葱,香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,large-v3-turbo,clean,False,8,0.2759,4,4,0,0.6,老屋突击欧击乌龟老瘾,老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,large-v3-turbo,clean,False,9,0.119,1,4,0,0.8,三文玉君骂绵羊入土盖屯,三文鱼 骏马 绵羊 骆驼 海豚
+en,af_heart,large-v3-turbo,clean,True,0,0.0,0,0,0,1.0,"water, paper, music, river, table.",water paper music river table
+en,af_heart,large-v3-turbo,clean,True,1,0.0,0,0,0,1.0,stone light garden window market.,stone light garden window market
+en,af_heart,large-v3-turbo,clean,True,2,0.0,0,0,0,1.0,"Silver, planet, forest, bridge, winter.",silver planet forest bridge winter
+en,af_heart,large-v3-turbo,clean,True,3,0.0,0,0,0,1.0,Summer Morning Shadow Mirror Bottle,summer morning shadow mirror bottle
+en,af_heart,large-v3-turbo,clean,True,4,0.0,0,0,0,1.0,"hammer, basket, candle, island, castle.",hammer basket candle island castle
+en,af_heart,large-v3-turbo,clean,True,5,0.08,2,0,0,0.8,desert pocket letter button pencil.,desert pocket ladder button pencil
+en,af_heart,large-v3-turbo,clean,True,6,0.0435,0,0,1,1.0,"orange, butter, coffee, pepper, apple.",orange butter coffee pepper apple
+en,af_heart,large-v3-turbo,clean,True,7,0.0385,0,0,1,1.0,"banana, lemon, melon, carrot, onions.",banana lemon melon carrot onion
+en,af_heart,large-v3-turbo,clean,True,8,0.0,0,0,0,1.0,"tiger, rabbit, monkey, turtle, eagle.",tiger rabbit monkey turtle eagle
+en,af_heart,large-v3-turbo,clean,True,9,0.0,0,0,0,1.0,"salmon, spider, donkey, camel, dolphin",salmon spider donkey camel dolphin
+es,ef_dora,large-v3-turbo,clean,True,0,0.0,0,0,0,1.0,"agua, papel, musica, rio, mesa.",agua papel musica rio mesa
+es,ef_dora,large-v3-turbo,clean,True,1,0.0345,1,0,0,1.0,Piedra Luz Jardín Ventana Mercado,piedra luz jardin ventana mercado
+es,ef_dora,large-v3-turbo,clean,True,2,0.0323,1,0,0,1.0,"plata, planeta, bosque, puente, invierno",plata planeta bosque puente invierno
+es,ef_dora,large-v3-turbo,clean,True,3,0.0323,1,0,0,1.0,"verano, manana, sombra, espejo, botella",verano manana sombra espejo botella
+es,ef_dora,large-v3-turbo,clean,True,4,0.0323,1,0,0,1.0,"Martillo, canasta, vela, isla, castillo",martillo canasta vela isla castillo
+es,ef_dora,large-v3-turbo,clean,True,5,0.0588,2,0,0,1.0,"Desierto, bolsillo, escalera, boton, lapiz",desierto bolsillo escalera boton lapiz
+es,ef_dora,large-v3-turbo,clean,True,6,0.0,0,0,0,1.0,"naranja, manteca, cafe, pimienta, manzana",naranja manteca cafe pimienta manzana
+es,ef_dora,large-v3-turbo,clean,True,7,0.0,0,0,0,1.0,"platano, limon, melon, cebolla, tomate",platano limon melon cebolla tomate
+es,ef_dora,large-v3-turbo,clean,True,8,0.0,0,0,0,1.0,"tigre, conejo, mono, tortuga, aguila",tigre conejo mono tortuga aguila
+es,ef_dora,large-v3-turbo,clean,True,9,0.0357,1,0,0,1.0,"Salmón, arana, burro, camello, delfin",salmon arana burro camello delfin
+fr,ff_siwis,large-v3-turbo,clean,True,0,0.0,0,0,0,1.0,"soleil, papier, musique, riviere, table",soleil papier musique riviere table
+fr,ff_siwis,large-v3-turbo,clean,True,1,0.0,0,0,0,1.0,"Pierre Lumiere Jardin, fenetre, marche",pierre lumiere jardin fenetre marche
+fr,ff_siwis,large-v3-turbo,clean,True,2,0.1429,1,1,1,0.8,Argent pleine forêt maison qui vert,argent planete foret maison hiver
+fr,ff_siwis,large-v3-turbo,clean,True,3,0.0,0,0,0,1.0,"Automne, matin, ombre, miroir, bouteille",automne matin ombre miroir bouteille
+fr,ff_siwis,large-v3-turbo,clean,True,4,0.0,0,0,0,1.0,"marteau, panier, bougie, montagne, chateau",marteau panier bougie montagne chateau
+fr,ff_siwis,large-v3-turbo,clean,True,5,0.0,0,0,0,1.0,2 air poche échelle bouton crayon,desert poche echelle bouton crayon
+fr,ff_siwis,large-v3-turbo,clean,True,6,0.0,0,0,0,1.0,Orange beurre chocolat poivre pomme,orange beurre chocolat poivre pomme
+fr,ff_siwis,large-v3-turbo,clean,True,7,0.0,0,0,0,1.0,"banane, citron, melon, carotte, oignon",banane citron melon carotte oignon
+fr,ff_siwis,large-v3-turbo,clean,True,8,0.0,0,0,0,1.0,"Tigre, lapin, singe, tortue, aigle",tigre lapin singe tortue aigle
+fr,ff_siwis,large-v3-turbo,clean,True,9,0.0,0,0,0,1.0,"saumon, cheval, mouton, chameau, dauphin",saumon cheval mouton chameau dauphin
+it,if_sara,large-v3-turbo,clean,True,0,0.0,0,0,0,1.0,"acqua, carta, musica, fiume, tavolo",acqua carta musica fiume tavolo
+it,if_sara,large-v3-turbo,clean,True,1,0.0,0,0,0,1.0,"Pietra, luce, giardino, finestra, mercato",pietra luce giardino finestra mercato
+it,if_sara,large-v3-turbo,clean,True,2,0.0,0,0,0,1.0,Argento pianeta foresta ponte inverno,argento pianeta foresta ponte inverno
+it,if_sara,large-v3-turbo,clean,True,3,0.0,0,0,0,1.0,Estate mattina ombra specchio bottiglia,estate mattina ombra specchio bottiglia
+it,if_sara,large-v3-turbo,clean,True,4,0.0,0,0,0,1.0,"Martello, cestino, candela, isola, castello",martello cestino candela isola castello
+it,if_sara,large-v3-turbo,clean,True,5,0.0,0,0,0,1.0,"deserto, tasca, scala, bottone, matita",deserto tasca scala bottone matita
+it,if_sara,large-v3-turbo,clean,True,6,0.0,0,0,0,1.0,"Arancia, burro, cioccolato, pepe, mela",arancia burro cioccolato pepe mela
+it,if_sara,large-v3-turbo,clean,True,7,0.0,0,0,0,1.0,"Banana, limone, melone, carota, cipolla",banana limone melone carota cipolla
+it,if_sara,large-v3-turbo,clean,True,8,0.0,0,0,0,1.0,"Tigre, coniglio, scimmia, tartaruga, aquila",tigre coniglio scimmia tartaruga aquila
+it,if_sara,large-v3-turbo,clean,True,9,0.0,0,0,0,1.0,"Salmone, cavallo, pecora, cammello, delfino",salmone cavallo pecora cammello delfino
+ja,jf_alpha,large-v3-turbo,clean,True,0,0.0417,0,0,1,1.0,みずうかみおんがくかわつくえ,みず かみ おんがく かわ つくえ
+ja,jf_alpha,large-v3-turbo,clean,True,1,0.0909,2,0,0,1.0,いしちかりにはまどいちば,いし ひかり にわ まど いちば
+ja,jf_alpha,large-v3-turbo,clean,True,2,0.1053,0,0,2,1.0,銀ほしもりはしふゆは,ぎん ほし もり はし ふゆ
+ja,jf_alpha,large-v3-turbo,clean,True,3,0.0476,0,0,1,1.0,なつわさかげ かがみびん,なつ あさ かげ かがみ びん
+ja,jf_alpha,large-v3-turbo,clean,True,4,0.037,1,0,0,1.0,"かなづちかご, ろうそく, しましよ",かなづち かご ろうそく しま しろ
+ja,jf_alpha,large-v3-turbo,clean,True,5,0.2,4,0,2,0.6,さばくポケットはしごボタンA4ピ2,さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,large-v3-turbo,clean,True,6,0.08,1,0,1,1.0,みかんバターコーチーコショウウリンゴ,みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,large-v3-turbo,clean,True,7,0.2069,5,0,1,1.0,バナナジェモンメゾンにゅうじんたまねぎ,ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,large-v3-turbo,clean,True,8,0.0952,1,0,1,1.0,とらううさぎさずかめわし,とら うさぎ さる かめ わし
+ja,jf_alpha,large-v3-turbo,clean,True,9,0.28,3,0,4,1.0,さけうまちつうじじゃくうだいすふか,さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,large-v3-turbo,clean,True,0,0.3438,7,1,3,0.8,碎过几藏饮乐和流错解,水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,large-v3-turbo,clean,True,1,0.2353,3,1,4,0.8,"西叶透阳光外缘, 窗户, 西藏",石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,large-v3-turbo,clean,True,2,0.0556,1,1,0,1.0,"燕迹行星, 森林, 大桥, 洞天",银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,large-v3-turbo,clean,True,3,0.303,7,2,1,0.8,夏天早餐应激经济评价,夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,large-v3-turbo,clean,True,4,0.5152,8,7,2,0.4,"搓椰季, 蓝剂, 带到, 仓宝",锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,large-v3-turbo,clean,True,5,0.3571,4,1,5,0.8,三文铬袋提起 尼欧扣铅笔,沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,large-v3-turbo,clean,True,6,0.2,2,5,0,0.8,狙计网友咖啡不叫苹果,橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,large-v3-turbo,clean,True,7,0.2703,0,0,10,0.8,"香蕉, 柠檬, 西瓜, 萝卜, 洋葱, 洋葱",香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,large-v3-turbo,clean,True,8,0.3793,7,3,1,0.6,"老虎, 突击, 欧桂, 老鹰, 老鹰",老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,large-v3-turbo,clean,True,9,0.0238,1,0,0,1.0,"三文鱼, 骏马, 绵羊, 骆驼, 赖囤",三文鱼 骏马 绵羊 骆驼 海豚
+en,af_heart,large-v3-turbo,room_10db,False,0,0.0,0,0,0,1.0,"Water, Paper, Music, River, Table.",water paper music river table
+en,af_heart,large-v3-turbo,room_10db,False,1,0.0,0,0,0,1.0,Stone Light Garden Window Market.,stone light garden window market
+en,af_heart,large-v3-turbo,room_10db,False,2,0.0,0,0,0,1.0,Silver Planet Forest Bridge Winter.,silver planet forest bridge winter
+en,af_heart,large-v3-turbo,room_10db,False,3,0.0,0,0,0,1.0,Summer morning shadow mirror bottle.,summer morning shadow mirror bottle
+en,af_heart,large-v3-turbo,room_10db,False,4,0.0,0,0,0,1.0,"Hammer Basket, Candle Island Castle.",hammer basket candle island castle
+en,af_heart,large-v3-turbo,room_10db,False,5,0.08,2,0,0,0.8,Desert Pocket Letter Button Pencil.,desert pocket ladder button pencil
+en,af_heart,large-v3-turbo,room_10db,False,6,0.0435,0,0,1,1.0,"orange butter, coffee, pepper, apple.",orange butter coffee pepper apple
+en,af_heart,large-v3-turbo,room_10db,False,7,0.1154,2,1,0,0.8,Banana lemon melon curry onion.,banana lemon melon carrot onion
+en,af_heart,large-v3-turbo,room_10db,False,8,0.0,0,0,0,1.0,"Tiger, Rabbit, Monkey, Turtle, Eagle.",tiger rabbit monkey turtle eagle
+en,af_heart,large-v3-turbo,room_10db,False,9,0.1429,2,0,2,0.8,Stem and spider donkey camel dolphin.,salmon spider donkey camel dolphin
+es,ef_dora,large-v3-turbo,room_10db,False,0,0.3636,4,0,4,0.8,Agua papel significa rio metal.,agua papel musica rio mesa
+es,ef_dora,large-v3-turbo,room_10db,False,1,0.069,1,0,1,1.0,"Piedra Luz, Jardín, Ventana Mercador.",piedra luz jardin ventana mercado
+es,ef_dora,large-v3-turbo,room_10db,False,2,0.1613,4,0,1,1.0,"Plaza, Planeta, Bosque, Puente e Inquierno.",plata planeta bosque puente invierno
+es,ef_dora,large-v3-turbo,room_10db,False,3,0.0645,1,0,1,1.0,"Verano, manana, sombra, despejo, botella.",verano manana sombra espejo botella
+es,ef_dora,large-v3-turbo,room_10db,False,4,0.0323,1,0,0,1.0,"Martillo, canasta de la Isla Castillo.",martillo canasta vela isla castillo
+es,ef_dora,large-v3-turbo,room_10db,False,5,0.1176,4,0,0,1.0,"De cierto, bolsillo, escalera, botón, latín.",desierto bolsillo escalera boton lapiz
+es,ef_dora,large-v3-turbo,room_10db,False,6,0.0,0,0,0,1.0,"Naranja, manteca, café, pimienta, manzana.",naranja manteca cafe pimienta manzana
+es,ef_dora,large-v3-turbo,room_10db,False,7,0.1,3,0,0,0.8,"Plátano, limón, veloz, cebolla, tomate.",platano limon melon cebolla tomate
+es,ef_dora,large-v3-turbo,room_10db,False,8,0.2222,2,0,4,1.0,"Tigre, Conejo o Mono, Tortuga, Realidad.",tigre conejo mono tortuga aguila
+es,ef_dora,large-v3-turbo,room_10db,False,9,0.1071,2,0,1,1.0,"Salmón Taraná, puro cabello del fin.",salmon arana burro camello delfin
+fr,ff_siwis,large-v3-turbo,room_10db,False,0,0.375,7,1,1,0.6,Soleil pas qui me dit très irritable.,soleil papier musique riviere table
+fr,ff_siwis,large-v3-turbo,room_10db,False,1,0.8261,13,2,4,0.2,"Je suis bien, je suis à la fin de mars.",pierre lumiere jardin fenetre marche
+fr,ff_siwis,large-v3-turbo,room_10db,False,2,0.2381,1,2,2,0.8,Argent plein forêt et maison d'hiver.,argent planete foret maison hiver
+fr,ff_siwis,large-v3-turbo,room_10db,False,3,0.5,7,3,1,0.4,"Automatis, on va aller voir où c'est.",automne matin ombre miroir bouteille
+fr,ff_siwis,large-v3-turbo,room_10db,False,4,0.0417,1,0,0,1.0,Marteau peigne et bougie montagne château.,marteau panier bougie montagne chateau
+fr,ff_siwis,large-v3-turbo,room_10db,False,5,0.0476,0,0,1,1.0,2 heures poches échelles bouton crayon.,desert poche echelle bouton crayon
+fr,ff_siwis,large-v3-turbo,room_10db,False,6,0.2381,4,0,1,0.8,"Orange, beurre chocolat, quoi vous donnez.",orange beurre chocolat poivre pomme
+fr,ff_siwis,large-v3-turbo,room_10db,False,7,0.0435,1,0,0,1.0,"banane, citron, melancarote, oignons.",banane citron melon carotte oignon
+fr,ff_siwis,large-v3-turbo,room_10db,False,8,0.1579,3,0,0,0.8,"Tigre lapantage, tortue aigle.",tigre lapin singe tortue aigle
+fr,ff_siwis,large-v3-turbo,room_10db,False,9,0.3333,6,0,1,0.4,Comme mon cheval de ton chabot de sein.,saumon cheval mouton chameau dauphin
+it,if_sara,large-v3-turbo,room_10db,False,0,0.0,0,0,0,1.0,Acqua carta musica fiume tavolo,acqua carta musica fiume tavolo
+it,if_sara,large-v3-turbo,room_10db,False,1,0.0,0,0,0,1.0,Pietra luce giardino finestra mercato,pietra luce giardino finestra mercato
+it,if_sara,large-v3-turbo,room_10db,False,2,0.0,0,0,0,1.0,Argento pianeta foresta ponte inverno.,argento pianeta foresta ponte inverno
+it,if_sara,large-v3-turbo,room_10db,False,3,0.2667,5,1,2,0.8,è stata di macchina ombra a tegio bottiglia,estate mattina ombra specchio bottiglia
+it,if_sara,large-v3-turbo,room_10db,False,4,0.0,0,0,0,1.0,Martello Cestino Candela Isola Castello.,martello cestino candela isola castello
+it,if_sara,large-v3-turbo,room_10db,False,5,0.0345,0,0,1,1.0,Deserto tasca a scala bottone matità.,deserto tasca scala bottone matita
+it,if_sara,large-v3-turbo,room_10db,False,6,0.1111,2,0,1,1.0,"arancia, burro, cioccolato, tepe e menà",arancia burro cioccolato pepe mela
+it,if_sara,large-v3-turbo,room_10db,False,7,0.0,0,0,0,1.0,"Banana, limone, melone, carota, cipolla.",banana limone melone carota cipolla
+it,if_sara,large-v3-turbo,room_10db,False,8,0.0606,0,0,2,1.0,"Tigre, coniglio, scimmia, tartaruga, aquilano.",tigre coniglio scimmia tartaruga aquila
+it,if_sara,large-v3-turbo,room_10db,False,9,0.1714,3,2,1,0.8,"Salmo nel cavallo, te coracame lo destino.",salmone cavallo pecora cammello delfino
+ja,jf_alpha,large-v3-turbo,room_10db,False,0,0.1667,1,1,2,1.0,水浮かみ音楽 川吹くね,みず かみ おんがく かわ つくえ
+ja,jf_alpha,large-v3-turbo,room_10db,False,1,0.5,4,1,6,0.8,1次階には窓1番,いし ひかり にわ まど いちば
+ja,jf_alpha,large-v3-turbo,room_10db,False,2,0.5789,5,0,6,0.2,りんごし盛り8つビューバー,ぎん ほし もり はし ふゆ
+ja,jf_alpha,large-v3-turbo,room_10db,False,3,0.2857,4,0,2,0.6,夏技影鏡瓶,なつ あさ かげ かがみ びん
+ja,jf_alpha,large-v3-turbo,room_10db,False,4,0.2593,6,0,1,0.6,花口かごろうそく打ちますと,かなづち かご ろうそく しま しろ
+ja,jf_alpha,large-v3-turbo,room_10db,False,5,0.3333,5,0,5,0.6,サバスポケットはしごボタンに表示する,さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,large-v3-turbo,room_10db,False,6,0.16,2,0,2,1.0,みかんバター、コーチー、コチョウグ、リンゴ。,みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,large-v3-turbo,room_10db,False,7,0.5517,10,1,5,0.0,バナナデモンウェゾン 優先さまできます,ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,large-v3-turbo,room_10db,False,8,0.2857,5,1,0,0.4,ドアグサギサルカネオシ,とら うさぎ さる かめ わし
+ja,jf_alpha,large-v3-turbo,room_10db,False,9,0.28,4,0,3,1.0,酒うまきつうに楽がいいですか?,さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,large-v3-turbo,room_10db,False,0,0.3125,6,3,1,0.8,推锅底上里面和流出底,水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,large-v3-turbo,room_10db,False,1,0.2059,3,1,3,0.8,接受阳光外援窗户居床,石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,large-v3-turbo,room_10db,False,2,0.2222,4,2,2,0.8,燃蒂行徑在蓮大橋洞天,银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,large-v3-turbo,room_10db,False,3,0.3939,8,3,2,0.6,夏天抱歎英帝经济停留,夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,large-v3-turbo,room_10db,False,4,0.3939,7,4,2,0.4,出一地南地辣椒再到汤包,锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,large-v3-turbo,room_10db,False,5,0.4643,10,1,2,0.2,专户扣袋自己尼扣片地,沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,large-v3-turbo,room_10db,False,6,0.2571,5,3,1,1.0,絕對網友咖啡不要停過,橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,large-v3-turbo,room_10db,False,7,0.1351,2,1,2,1.0,香蕉檸檬 西瓜如萝卜 羊頭,香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,large-v3-turbo,room_10db,False,8,0.4828,12,2,0,0.4,老母初期后也不会老母,老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,large-v3-turbo,room_10db,False,9,0.1905,3,5,0,0.6,三文語均罵綿羊入土待錢,三文鱼 骏马 绵羊 骆驼 海豚
+en,af_heart,large-v3-turbo,room_10db,True,0,0.0,0,0,0,1.0,"water, paper, music, river, table.",water paper music river table
+en,af_heart,large-v3-turbo,room_10db,True,1,0.0,0,0,0,1.0,stone light garden window market.,stone light garden window market
+en,af_heart,large-v3-turbo,room_10db,True,2,0.0,0,0,0,1.0,"silver, planet, forest, bridge, winter.",silver planet forest bridge winter
+en,af_heart,large-v3-turbo,room_10db,True,3,0.0,0,0,0,1.0,"Summer morning shadow, mirror, bottle.",summer morning shadow mirror bottle
+en,af_heart,large-v3-turbo,room_10db,True,4,0.0,0,0,0,1.0,"hammer, basket, candle, island, castle.",hammer basket candle island castle
+en,af_heart,large-v3-turbo,room_10db,True,5,0.08,2,0,0,0.8,desert pocket letter button pencil.,desert pocket ladder button pencil
+en,af_heart,large-v3-turbo,room_10db,True,6,0.0435,0,0,1,1.0,"orange, butter, coffee, pepper, apple.",orange butter coffee pepper apple
+en,af_heart,large-v3-turbo,room_10db,True,7,0.0,0,0,0,1.0,"banana, lemon melon, carrot, onion.",banana lemon melon carrot onion
+en,af_heart,large-v3-turbo,room_10db,True,8,0.0,0,0,0,1.0,"tiger, rabbit, monkey, turtle, eagle.",tiger rabbit monkey turtle eagle
+en,af_heart,large-v3-turbo,room_10db,True,9,0.1429,2,0,2,0.8,"stem and spider, donkey, camel, dolphin.",salmon spider donkey camel dolphin
+es,ef_dora,large-v3-turbo,room_10db,True,0,0.0909,1,1,0,1.0,"agua, papel, unica, rio, mesa,",agua papel musica rio mesa
+es,ef_dora,large-v3-turbo,room_10db,True,1,0.0345,1,0,0,1.0,"piedra, luz, jardín, ventana, mercado.",piedra luz jardin ventana mercado
+es,ef_dora,large-v3-turbo,room_10db,True,2,0.0645,2,0,0,1.0,"Plaza, planeta, bosque, puente, invierno",plata planeta bosque puente invierno
+es,ef_dora,large-v3-turbo,room_10db,True,3,0.0323,1,0,0,1.0,"verano, manana, sombra, espejo, botella",verano manana sombra espejo botella
+es,ef_dora,large-v3-turbo,room_10db,True,4,0.0323,1,0,0,1.0,"martillo, canasta, vela, isla, castillo",martillo canasta vela isla castillo
+es,ef_dora,large-v3-turbo,room_10db,True,5,0.0588,2,0,0,1.0,"desierto, bolsillo, escalera, boton, lapiz",desierto bolsillo escalera boton lapiz
+es,ef_dora,large-v3-turbo,room_10db,True,6,0.0,0,0,0,1.0,"naranja, manteca, cafe, pimienta, manzana",naranja manteca cafe pimienta manzana
+es,ef_dora,large-v3-turbo,room_10db,True,7,0.1,3,0,0,0.8,"platano, limon, velos, cebolla, tomate.",platano limon melon cebolla tomate
+es,ef_dora,large-v3-turbo,room_10db,True,8,0.1852,2,0,3,1.0,"tigre, conejo, mono, tortuga, realidad",tigre conejo mono tortuga aguila
+es,ef_dora,large-v3-turbo,room_10db,True,9,0.0714,1,0,1,1.0,"Salmón, taraná, burro, camello, delfin",salmon arana burro camello delfin
+fr,ff_siwis,large-v3-turbo,room_10db,True,0,0.0,0,0,0,1.0,"Soleil, papier, musique, riviere, table",soleil papier musique riviere table
+fr,ff_siwis,large-v3-turbo,room_10db,True,1,0.8696,18,0,2,0.0,"qui a lui mi a ženom, c'est un pobaccio.",pierre lumiere jardin fenetre marche
+fr,ff_siwis,large-v3-turbo,room_10db,True,2,0.1429,1,2,0,0.8,"argent plein, foret, maison, hiver",argent planete foret maison hiver
+fr,ff_siwis,large-v3-turbo,room_10db,True,3,0.0,0,0,0,1.0,"Automne matin, ombre, miroir, bouteille",automne matin ombre miroir bouteille
+fr,ff_siwis,large-v3-turbo,room_10db,True,4,0.0417,1,0,0,1.0,"marteau, peigne et bougie, montagne, chateau",marteau panier bougie montagne chateau
+fr,ff_siwis,large-v3-turbo,room_10db,True,5,0.0,0,0,0,1.0,"Deux heures, poche, echelle, bouton, crayon",desert poche echelle bouton crayon
+fr,ff_siwis,large-v3-turbo,room_10db,True,6,0.0,0,0,0,1.0,"orange, beurre, chocolat, poivre, pomme,",orange beurre chocolat poivre pomme
+fr,ff_siwis,large-v3-turbo,room_10db,True,7,0.0,0,0,0,1.0,"banane, citron, melon, carotte, oignon",banane citron melon carotte oignon
+fr,ff_siwis,large-v3-turbo,room_10db,True,8,0.0,0,0,0,1.0,"tigre, lapin, singe, tortue, aigle",tigre lapin singe tortue aigle
+fr,ff_siwis,large-v3-turbo,room_10db,True,9,0.2857,6,0,0,0.4,comme un cheval de ton chameau de sein,saumon cheval mouton chameau dauphin
+it,if_sara,large-v3-turbo,room_10db,True,0,0.0,0,0,0,1.0,"acqua, carta, musica, fiume, tavolo",acqua carta musica fiume tavolo
+it,if_sara,large-v3-turbo,room_10db,True,1,0.0,0,0,0,1.0,"pietra, luce, giardino, finestra, mercato",pietra luce giardino finestra mercato
+it,if_sara,large-v3-turbo,room_10db,True,2,0.0,0,0,0,1.0,"Argento, pianeta, foresta, ponte, inverno",argento pianeta foresta ponte inverno
+it,if_sara,large-v3-turbo,room_10db,True,3,0.0,0,0,0,1.0,"estate, mattina, ombra, specchio, bottiglia",estate mattina ombra specchio bottiglia
+it,if_sara,large-v3-turbo,room_10db,True,4,0.0,0,0,0,1.0,"martello, cestino, candela, isola, castello",martello cestino candela isola castello
+it,if_sara,large-v3-turbo,room_10db,True,5,0.0,0,0,0,1.0,"deserto, tasca, scala, bottone, matita",deserto tasca scala bottone matita
+it,if_sara,large-v3-turbo,room_10db,True,6,0.0,0,0,0,1.0,"arancia, burro, cioccolato, pepe, mela",arancia burro cioccolato pepe mela
+it,if_sara,large-v3-turbo,room_10db,True,7,0.0,0,0,0,1.0,"banana, limone, melone, carota, cipolla",banana limone melone carota cipolla
+it,if_sara,large-v3-turbo,room_10db,True,8,0.0,0,0,0,1.0,"tigre, coniglio, scimmia, tartaruga, aquila",tigre coniglio scimmia tartaruga aquila
+it,if_sara,large-v3-turbo,room_10db,True,9,0.0,0,0,0,1.0,"salmone, cavallo, pecora, cammello, delfino",salmone cavallo pecora cammello delfino
+ja,jf_alpha,large-v3-turbo,room_10db,True,0,0.0417,0,0,1,1.0,"みずうかみ, おんがく, かわ つくえ,",みず かみ おんがく かわ つくえ
+ja,jf_alpha,large-v3-turbo,room_10db,True,1,0.1818,4,0,0,1.0,いちじかりにはまどいちが,いし ひかり にわ まど いちば
+ja,jf_alpha,large-v3-turbo,room_10db,True,2,0.4737,6,0,3,0.4,りんごしもりはきいつみは,ぎん ほし もり はし ふゆ
+ja,jf_alpha,large-v3-turbo,room_10db,True,3,0.0476,0,0,1,1.0,"なつわさかげ かがみ, びん",なつ あさ かげ かがみ びん
+ja,jf_alpha,large-v3-turbo,room_10db,True,4,11.6667,2,0,313,0.0,"あなづちかごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひつじ, かごろうそく, しま, しろ, ひ",かなづち かご ろうそく しま しろ
+ja,jf_alpha,large-v3-turbo,room_10db,True,5,0.3,4,0,5,0.6,さばくポケットはしごボタンによってくる,さばく ぽけっと はしご ぼたん えんぴつ
+ja,jf_alpha,large-v3-turbo,room_10db,True,6,0.12,1,0,2,1.0,みかんバター、コーチー、こしょうぐりんご,みかん ばたー こーひー こしょう りんご
+ja,jf_alpha,large-v3-turbo,room_10db,True,7,0.1379,3,1,0,0.8,バナナ れもんべとん りんじん たまねぎ,ばなな れもん めろん にんじん たまねぎ
+ja,jf_alpha,large-v3-turbo,room_10db,True,8,0.1429,2,0,1,0.8,とわぐさぎさるかねわし,とら うさぎ さる かめ わし
+ja,jf_alpha,large-v3-turbo,room_10db,True,9,0.24,3,2,1,0.6,さけうまつつに楽だいいか,さけ うま ひつじ らくだ いるか
+zh,zf_xiaobei,large-v3-turbo,room_10db,True,0,0.3125,6,3,1,0.8,推锅底上里面和流出底,水果 纸张 音乐 河流 桌子
+zh,zf_xiaobei,large-v3-turbo,room_10db,True,1,0.3529,6,0,6,0.8,"接受阳光幻源窗户, 虚拔, 虚拔",石头 阳光 花园 窗户 市场
+zh,zf_xiaobei,large-v3-turbo,room_10db,True,2,0.0833,1,1,1,1.0,"烟蒂行星, 分连大桥洞天",银子 行星 森林 大桥 冬天
+zh,zf_xiaobei,large-v3-turbo,room_10db,True,3,0.3939,7,3,3,0.6,"夏天报寒, 英帝经济停留",夏天 早晨 影子 镜子 瓶子
+zh,zf_xiaobei,large-v3-turbo,room_10db,True,4,0.4848,9,4,3,0.4,"出一地南地, 纳子和, 带到汤包",锤子 篮子 蜡烛 海岛 城堡
+zh,zf_xiaobei,large-v3-turbo,room_10db,True,5,0.5357,9,0,6,0.0,"三文扣带自己, 尼亚扣遍地",沙漠 口袋 梯子 纽扣 铅笔
+zh,zf_xiaobei,large-v3-turbo,room_10db,True,6,0.3143,6,4,1,0.8,绝对网友咖啡不要停住,橘子 黄油 咖啡 胡椒 苹果
+zh,zf_xiaobei,large-v3-turbo,room_10db,True,7,0.1351,2,1,2,1.0,"香蕉, 柠檬, 西瓜, 如萝卜, 羊头",香蕉 柠檬 西瓜 萝卜 洋葱
+zh,zf_xiaobei,large-v3-turbo,room_10db,True,8,0.3793,6,4,1,0.4,"老虎, 出击后, 底部部位老虎",老虎 兔子 猴子 乌龟 老鹰
+zh,zf_xiaobei,large-v3-turbo,room_10db,True,9,4.6667,7,0,189,0.0,"三文鱼, 骏马, 绵羊, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼, 骆驼,",三文鱼 骏马 绵羊 骆驼 海豚

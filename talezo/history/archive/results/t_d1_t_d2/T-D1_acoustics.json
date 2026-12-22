@@ -1,0 +1,3193 @@
+{
+  "ticket": "T-D1",
+  "tts_model": "hexgrad/Kokoro-82M (af_heart, am_michael, ef_dora)",
+  "asr_model": "openai/whisper-large-v3-turbo",
+  "channel": "room_10db",
+  "meta": {
+    "generated_at_utc": "2026-12-14T01:00:57.696312+00:00",
+    "senders": [
+      "af_heart",
+      "am_michael",
+      "ef_dora"
+    ],
+    "receivers": [
+      "en",
+      "es",
+      "fr",
+      "it",
+      "ja",
+      "zh"
+    ],
+    "smoke_test": false
+  },
+  "part_a_roots": {
+    "trials": 1620,
+    "exact_recovery_rate": 0.5519,
+    "wer": 0.4481,
+    "cer": 0.6259,
+    "per_root": {
+      "bihachu": {
+        "exact_recovery_rate": 0.6667,
+        "wer": 0.3333,
+        "cer": 0.6018,
+        "top_confusions": [
+          {
+            "hyp": "biniche",
+            "count": 2
+          },
+          {
+            "hyp": "dawecho",
+            "count": 1
+          },
+          {
+            "hyp": "vibohi",
+            "count": 1
+          }
+        ]
+      },
+      "biniche": {
+        "exact_recovery_rate": 0.4444,
+        "wer": 0.5556,
+        "cer": 0.6945,
+        "top_confusions": [
+          {
+            "hyp": "vomi",
+            "count": 2
+          },
+          {
+            "hyp": "winiwo",
+            "count": 2
+          },
+          {
+            "hyp": "wetofa",
+            "count": 2
+          }
+        ]
+      },
+      "bipame": {
+        "exact_recovery_rate": 0.6667,
+        "wer": 0.3333,
+        "cer": 0.6204,
+        "top_confusions": [
+          {
+            "hyp": "shidami",
+            "count": 1
+          },
+          {
+            "hyp": "rekaga",
+            "count": 1
+          },
+          {
+            "hyp": "vemaka",
+            "count": 1
+          }
+        ]
+      },
+      "chadeche": {
+        "exact_recovery_rate": 0.2222,
+        "wer": 0.7778,
+        "cer": 0.8519,
+        "top_confusions": [
+          {
+            "hyp": "shunidu",
+            "count": 2
+          },
+          {
+            "hyp": "shipitu",
+            "count": 1
+          },
+          {
+            "hyp": "sezoche",
+            "count": 1
+          }
+        ]
+      },
+      "chafucho": {
+        "exact_recovery_rate": 0.7222,
+        "wer": 0.2778,
+        "cer": 0.6481,
+        "top_confusions": [
+          {
+            "hyp": "cheyaze",
+            "count": 2
+          },
+          {
+            "hyp": "cheyuro",
+            "count": 2
+          },
+          {
+            "hyp": "kivucho",
+            "count": 1
+          }
+        ]
+      },
+      "chariga": {
+        "exact_recovery_rate": 0.6111,
+        "wer": 0.3889,
+        "cer": 0.5648,
+        "top_confusions": [
+          {
+            "hyp": "doyumo",
+            "count": 2
+          },
+          {
+            "hyp": "hoyoku",
+            "count": 1
+          },
+          {
+            "hyp": "tano",
+            "count": 1
+          }
+        ]
+      },
+      "chashuma": {
+        "exact_recovery_rate": 0.3889,
+        "wer": 0.6111,
+        "cer": 0.6944,
+        "top_confusions": [
+          {
+            "hyp": "yelima",
+            "count": 3
+          },
+          {
+            "hyp": "tusiye",
+            "count": 2
+          },
+          {
+            "hyp": "hufoha",
+            "count": 1
+          }
+        ]
+      },
+      "chasude": {
+        "exact_recovery_rate": 0.3889,
+        "wer": 0.6111,
+        "cer": 0.8519,
+        "top_confusions": [
+          {
+            "hyp": "yahuchi",
+            "count": 3
+          },
+          {
+            "hyp": "chularo",
+            "count": 1
+          },
+          {
+            "hyp": "sikuze",
+            "count": 1
+          }
+        ]
+      },
+      "chegepo": {
+        "exact_recovery_rate": 0.4444,
+        "wer": 0.5556,
+        "cer": 0.713,
+        "top_confusions": [
+          {
+            "hyp": "chivibo",
+            "count": 3
+          },
+          {
+            "hyp": "sochibu",
+            "count": 3
+          },
+          {
+            "hyp": "cheyuro",
+            "count": 1
+          }
+        ]
+      },
+      "cheshofe": {
+        "exact_recovery_rate": 0.4444,
+        "wer": 0.5556,
+        "cer": 0.8241,
+        "top_confusions": [
+          {
+            "hyp": "kishabi",
+            "count": 3
+          },
+          {
+            "hyp": "zishome",
+            "count": 2
+          },
+          {
+            "hyp": "gisupi",
+            "count": 2
+          }
+        ]
+      },
+      "cheyuro": {
+        "exact_recovery_rate": 0.7222,
+        "wer": 0.2778,
+        "cer": 0.6296,
+        "top_confusions": [
+          {
+            "hyp": "shegiwi",
+            "count": 1
+          },
+          {
+            "hyp": "gaviwo",
+            "count": 1
+          },
+          {
+            "hyp": "hechusa",
+            "count": 1
+          }
+        ]
+      },
+      "chobala": {
+        "exact_recovery_rate": 0.2778,
+        "wer": 0.7222,
+        "cer": 0.8704,
+        "top_confusions": [
+          {
+            "hyp": "chivibo",
+            "count": 6
+          },
+          {
+            "hyp": "shidami",
+            "count": 2
+          },
+          {
+            "hyp": "shoyubi",
+            "count": 2
+          }
+        ]
+      },
+      "choredi": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.4074,
+        "top_confusions": [
+          {
+            "hyp": "foriwa",
+            "count": 2
+          },
+          {
+            "hyp": "gori",
+            "count": 1
+          }
+        ]
+      },
+      "chufishu": {
+        "exact_recovery_rate": 0.6111,
+        "wer": 0.3889,
+        "cer": 0.7037,
+        "top_confusions": [
+          {
+            "hyp": "hupifo",
+            "count": 1
+          },
+          {
+            "hyp": "lifiko",
+            "count": 1
+          },
+          {
+            "hyp": "chivibo",
+            "count": 1
+          }
+        ]
+      },
+      "chularo": {
+        "exact_recovery_rate": 0.3333,
+        "wer": 0.6667,
+        "cer": 0.6019,
+        "top_confusions": [
+          {
+            "hyp": "tivaru",
+            "count": 3
+          },
+          {
+            "hyp": "zumigo",
+            "count": 2
+          },
+          {
+            "hyp": "vizago",
+            "count": 2
+          }
+        ]
+      },
+      "chunecho": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.75,
+        "top_confusions": [
+          {
+            "hyp": "rubuhe",
+            "count": 2
+          },
+          {
+            "hyp": "bunawi",
+            "count": 1
+          },
+          {
+            "hyp": "yahuchi",
+            "count": 1
+          }
+        ]
+      },
+      "churuse": {
+        "exact_recovery_rate": 0.5,
+        "wer": 0.5,
+        "cer": 0.6481,
+        "top_confusions": [
+          {
+            "hyp": "cheyuro",
+            "count": 2
+          },
+          {
+            "hyp": "shipitu",
+            "count": 1
+          },
+          {
+            "hyp": "dohoze",
+            "count": 1
+          }
+        ]
+      },
+      "fipocha": {
+        "exact_recovery_rate": 0.3889,
+        "wer": 0.6111,
+        "cer": 0.8148,
+        "top_confusions": [
+          {
+            "hyp": "lufopi",
+            "count": 5
+          },
+          {
+            "hyp": "lehiyu",
+            "count": 1
+          },
+          {
+            "hyp": "lohosha",
+            "count": 1
+          }
+        ]
+      },
+      "fopazu": {
+        "exact_recovery_rate": 0.5,
+        "wer": 0.5,
+        "cer": 0.7222,
+        "top_confusions": [
+          {
+            "hyp": "pawavo",
+            "count": 2
+          },
+          {
+            "hyp": "zonadu",
+            "count": 2
+          },
+          {
+            "hyp": "shovide",
+            "count": 1
+          }
+        ]
+      },
+      "gedavu": {
+        "exact_recovery_rate": 0.3889,
+        "wer": 0.6111,
+        "cer": 0.6759,
+        "top_confusions": [
+          {
+            "hyp": "kishabi",
+            "count": 2
+          },
+          {
+            "hyp": "chegepo",
+            "count": 1
+          },
+          {
+            "hyp": "nidaza",
+            "count": 1
+          }
+        ]
+      },
+      "gepena": {
+        "exact_recovery_rate": 0.7222,
+        "wer": 0.2778,
+        "cer": 0.6296,
+        "top_confusions": [
+          {
+            "hyp": "kidire",
+            "count": 2
+          },
+          {
+            "hyp": "hupifo",
+            "count": 1
+          },
+          {
+            "hyp": "shipitu",
+            "count": 1
+          }
+        ]
+      },
+      "giyapa": {
+        "exact_recovery_rate": 0.3889,
+        "wer": 0.6111,
+        "cer": 0.6481,
+        "top_confusions": [
+          {
+            "hyp": "dashilu",
+            "count": 2
+          },
+          {
+            "hyp": "shabuvu",
+            "count": 1
+          },
+          {
+            "hyp": "yawope",
+            "count": 1
+          }
+        ]
+      },
+      "gopeyu": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.6018,
+        "top_confusions": [
+          {
+            "hyp": "kofuvi",
+            "count": 4
+          },
+          {
+            "hyp": "gori",
+            "count": 1
+          },
+          {
+            "hyp": "noviyu",
+            "count": 1
+          }
+        ]
+      },
+      "gulaya": {
+        "exact_recovery_rate": 0.7222,
+        "wer": 0.2778,
+        "cer": 0.537,
+        "top_confusions": [
+          {
+            "hyp": "yelevi",
+            "count": 3
+          },
+          {
+            "hyp": "hulihe",
+            "count": 1
+          },
+          {
+            "hyp": "buyulo",
+            "count": 1
+          }
+        ]
+      },
+      "hachahe": {
+        "exact_recovery_rate": 0.3333,
+        "wer": 0.6667,
+        "cer": 0.6019,
+        "top_confusions": [
+          {
+            "hyp": "vachavi",
+            "count": 3
+          },
+          {
+            "hyp": "haruvi",
+            "count": 1
+          },
+          {
+            "hyp": "kamo",
+            "count": 1
+          }
+        ]
+      },
+      "hekuye": {
+        "exact_recovery_rate": 0.7222,
+        "wer": 0.2778,
+        "cer": 0.5278,
+        "top_confusions": [
+          {
+            "hyp": "leko",
+            "count": 2
+          },
+          {
+            "hyp": "chipuwa",
+            "count": 2
+          },
+          {
+            "hyp": "vigewa",
+            "count": 1
+          }
+        ]
+      },
+      "henozi": {
+        "exact_recovery_rate": 0.6667,
+        "wer": 0.3333,
+        "cer": 0.6019,
+        "top_confusions": [
+          {
+            "hyp": "kishabi",
+            "count": 1
+          },
+          {
+            "hyp": "kavoshi",
+            "count": 1
+          },
+          {
+            "hyp": "wayuna",
+            "count": 1
+          }
+        ]
+      },
+      "hesari": {
+        "exact_recovery_rate": 0.3333,
+        "wer": 0.6667,
+        "cer": 0.75,
+        "top_confusions": [
+          {
+            "hyp": "lozowo",
+            "count": 2
+          },
+          {
+            "hyp": "zori",
+            "count": 2
+          },
+          {
+            "hyp": "henozi",
+            "count": 1
+          }
+        ]
+      },
+      "hiloho": {
+        "exact_recovery_rate": 0.3889,
+        "wer": 0.6111,
+        "cer": 0.6944,
+        "top_confusions": [
+          {
+            "hyp": "hira",
+            "count": 3
+          },
+          {
+            "hyp": "kereho",
+            "count": 2
+          },
+          {
+            "hyp": "lufopi",
+            "count": 1
+          }
+        ]
+      },
+      "hishodu": {
+        "exact_recovery_rate": 0.1667,
+        "wer": 0.8333,
+        "cer": 0.75,
+        "top_confusions": [
+          {
+            "hyp": "bekoru",
+            "count": 2
+          },
+          {
+            "hyp": "fushelu",
+            "count": 2
+          },
+          {
+            "hyp": "cheyuro",
+            "count": 2
+          }
+        ]
+      },
+      "hituchi": {
+        "exact_recovery_rate": 0.3333,
+        "wer": 0.6667,
+        "cer": 0.6852,
+        "top_confusions": [
+          {
+            "hyp": "badusa",
+            "count": 3
+          },
+          {
+            "hyp": "vihoshe",
+            "count": 2
+          },
+          {
+            "hyp": "zuguhi",
+            "count": 1
+          }
+        ]
+      },
+      "hiweto": {
+        "exact_recovery_rate": 0.6111,
+        "wer": 0.3889,
+        "cer": 0.6852,
+        "top_confusions": [
+          {
+            "hyp": "wetofa",
+            "count": 1
+          },
+          {
+            "hyp": "zishizo",
+            "count": 1
+          },
+          {
+            "hyp": "fashoki",
+            "count": 1
+          }
+        ]
+      },
+      "hizula": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.7222,
+        "top_confusions": [
+          {
+            "hyp": "buyulo",
+            "count": 1
+          },
+          {
+            "hyp": "rowafa",
+            "count": 1
+          },
+          {
+            "hyp": "cheyuro",
+            "count": 1
+          }
+        ]
+      },
+      "huzacho": {
+        "exact_recovery_rate": 0.3333,
+        "wer": 0.6667,
+        "cer": 0.8148,
+        "top_confusions": [
+          {
+            "hyp": "puvaho",
+            "count": 3
+          },
+          {
+            "hyp": "yushapu",
+            "count": 2
+          },
+          {
+            "hyp": "wahoso",
+            "count": 1
+          }
+        ]
+      },
+      "kahafe": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.6852,
+        "top_confusions": [
+          {
+            "hyp": "kecheke",
+            "count": 2
+          },
+          {
+            "hyp": "gimivi",
+            "count": 1
+          },
+          {
+            "hyp": "nevawi",
+            "count": 1
+          }
+        ]
+      },
+      "kecheke": {
+        "exact_recovery_rate": 0.7778,
+        "wer": 0.2222,
+        "cer": 0.5463,
+        "top_confusions": [
+          {
+            "hyp": "pichowi",
+            "count": 2
+          },
+          {
+            "hyp": "kishabi",
+            "count": 1
+          },
+          {
+            "hyp": "zesuya",
+            "count": 1
+          }
+        ]
+      },
+      "kicholu": {
+        "exact_recovery_rate": 0.4444,
+        "wer": 0.5556,
+        "cer": 0.7685,
+        "top_confusions": [
+          {
+            "hyp": "kelo",
+            "count": 2
+          },
+          {
+            "hyp": "shezelo",
+            "count": 2
+          },
+          {
+            "hyp": "vimolo",
+            "count": 2
+          }
+        ]
+      },
+      "laditi": {
+        "exact_recovery_rate": 0.7778,
+        "wer": 0.2222,
+        "cer": 0.4722,
+        "top_confusions": [
+          {
+            "hyp": "bileti",
+            "count": 3
+          },
+          {
+            "hyp": "lufopi",
+            "count": 1
+          }
+        ]
+      },
+      "lakushe": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.4537,
+        "top_confusions": [
+          {
+            "hyp": "lehiyu",
+            "count": 3
+          }
+        ]
+      },
+      "lavoza": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.4537,
+        "top_confusions": [
+          {
+            "hyp": "bevuke",
+            "count": 2
+          },
+          {
+            "hyp": "lakushe",
+            "count": 2
+          },
+          {
+            "hyp": "laditi",
+            "count": 1
+          }
+        ]
+      },
+      "levaku": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.25,
+        "top_confusions": [
+          {
+            "hyp": "lehiyu",
+            "count": 3
+          }
+        ]
+      },
+      "lewochi": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.4722,
+        "top_confusions": [
+          {
+            "hyp": "lazeye",
+            "count": 3
+          }
+        ]
+      },
+      "loshadi": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.6018,
+        "top_confusions": [
+          {
+            "hyp": "lesivi",
+            "count": 2
+          },
+          {
+            "hyp": "luchofo",
+            "count": 1
+          },
+          {
+            "hyp": "lozowo",
+            "count": 1
+          }
+        ]
+      },
+      "lukuyu": {
+        "exact_recovery_rate": 0.8889,
+        "wer": 0.1111,
+        "cer": 0.4907,
+        "top_confusions": [
+          {
+            "hyp": "yuwehi",
+            "count": 1
+          },
+          {
+            "hyp": "leko",
+            "count": 1
+          }
+        ]
+      },
+      "mabara": {
+        "exact_recovery_rate": 0.3333,
+        "wer": 0.6667,
+        "cer": 0.6111,
+        "top_confusions": [
+          {
+            "hyp": "muhebi",
+            "count": 3
+          },
+          {
+            "hyp": "pabiyo",
+            "count": 2
+          },
+          {
+            "hyp": "fevese",
+            "count": 1
+          }
+        ]
+      },
+      "mavenu": {
+        "exact_recovery_rate": 0.8889,
+        "wer": 0.1111,
+        "cer": 0.5093,
+        "top_confusions": [
+          {
+            "hyp": "wayuna",
+            "count": 1
+          },
+          {
+            "hyp": "muzuve",
+            "count": 1
+          }
+        ]
+      },
+      "misowa": {
+        "exact_recovery_rate": 0.7778,
+        "wer": 0.2222,
+        "cer": 0.537,
+        "top_confusions": [
+          {
+            "hyp": "vugoma",
+            "count": 1
+          },
+          {
+            "hyp": "gedavu",
+            "count": 1
+          },
+          {
+            "hyp": "mudeyo",
+            "count": 1
+          }
+        ]
+      },
+      "moneki": {
+        "exact_recovery_rate": 0.7222,
+        "wer": 0.2778,
+        "cer": 0.4722,
+        "top_confusions": [
+          {
+            "hyp": "kuvuki",
+            "count": 2
+          },
+          {
+            "hyp": "chivibo",
+            "count": 1
+          },
+          {
+            "hyp": "biniche",
+            "count": 1
+          }
+        ]
+      },
+      "mopafi": {
+        "exact_recovery_rate": 0.8889,
+        "wer": 0.1111,
+        "cer": 0.4444,
+        "top_confusions": [
+          {
+            "hyp": "muvipa",
+            "count": 1
+          },
+          {
+            "hyp": "gimivi",
+            "count": 1
+          }
+        ]
+      },
+      "mudeyo": {
+        "exact_recovery_rate": 0.4444,
+        "wer": 0.5556,
+        "cer": 0.7037,
+        "top_confusions": [
+          {
+            "hyp": "murizu",
+            "count": 2
+          },
+          {
+            "hyp": "yuhive",
+            "count": 1
+          },
+          {
+            "hyp": "yuchogu",
+            "count": 1
+          }
+        ]
+      },
+      "muvipa": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.4537,
+        "top_confusions": [
+          {
+            "hyp": "ruchipi",
+            "count": 1
+          },
+          {
+            "hyp": "movoli",
+            "count": 1
+          },
+          {
+            "hyp": "futuva",
+            "count": 1
+          }
+        ]
+      },
+      "nevawi": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.5093,
+        "top_confusions": [
+          {
+            "hyp": "lufopi",
+            "count": 6
+          },
+          {
+            "hyp": "vebedi",
+            "count": 1
+          },
+          {
+            "hyp": "hivisha",
+            "count": 1
+          }
+        ]
+      },
+      "pezapa": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.6389,
+        "top_confusions": [
+          {
+            "hyp": "pawavo",
+            "count": 2
+          },
+          {
+            "hyp": "buzefe",
+            "count": 2
+          },
+          {
+            "hyp": "nidaza",
+            "count": 1
+          }
+        ]
+      },
+      "pichowi": {
+        "exact_recovery_rate": 0.6111,
+        "wer": 0.3889,
+        "cer": 0.6944,
+        "top_confusions": [
+          {
+            "hyp": "lihuri",
+            "count": 1
+          },
+          {
+            "hyp": "felo",
+            "count": 1
+          },
+          {
+            "hyp": "chunecho",
+            "count": 1
+          }
+        ]
+      },
+      "pugule": {
+        "exact_recovery_rate": 0.7778,
+        "wer": 0.2222,
+        "cer": 0.4815,
+        "top_confusions": [
+          {
+            "hyp": "pigihu",
+            "count": 1
+          },
+          {
+            "hyp": "hucheli",
+            "count": 1
+          },
+          {
+            "hyp": "yegeye",
+            "count": 1
+          }
+        ]
+      },
+      "pulumi": {
+        "exact_recovery_rate": 0.6111,
+        "wer": 0.3889,
+        "cer": 0.5648,
+        "top_confusions": [
+          {
+            "hyp": "lumashe",
+            "count": 1
+          },
+          {
+            "hyp": "hulihe",
+            "count": 1
+          },
+          {
+            "hyp": "pichowi",
+            "count": 1
+          }
+        ]
+      },
+      "pumoya": {
+        "exact_recovery_rate": 0.7778,
+        "wer": 0.2222,
+        "cer": 0.4815,
+        "top_confusions": [
+          {
+            "hyp": "pohuta",
+            "count": 1
+          },
+          {
+            "hyp": "fenumo",
+            "count": 1
+          },
+          {
+            "hyp": "futuva",
+            "count": 1
+          }
+        ]
+      },
+      "raguwa": {
+        "exact_recovery_rate": 0.5,
+        "wer": 0.5,
+        "cer": 0.6389,
+        "top_confusions": [
+          {
+            "hyp": "pugule",
+            "count": 1
+          },
+          {
+            "hyp": "hagasu",
+            "count": 1
+          },
+          {
+            "hyp": "rawilo",
+            "count": 1
+          }
+        ]
+      },
+      "raharu": {
+        "exact_recovery_rate": 0.5,
+        "wer": 0.5,
+        "cer": 0.5,
+        "top_confusions": [
+          {
+            "hyp": "yahuchi",
+            "count": 2
+          },
+          {
+            "hyp": "lehiyu",
+            "count": 2
+          },
+          {
+            "hyp": "hagasu",
+            "count": 1
+          }
+        ]
+      },
+      "redale": {
+        "exact_recovery_rate": 0.4444,
+        "wer": 0.5556,
+        "cer": 0.7222,
+        "top_confusions": [
+          {
+            "hyp": "lazeye",
+            "count": 2
+          },
+          {
+            "hyp": "dagize",
+            "count": 1
+          },
+          {
+            "hyp": "kereho",
+            "count": 1
+          }
+        ]
+      },
+      "rekaga": {
+        "exact_recovery_rate": 0.3889,
+        "wer": 0.6111,
+        "cer": 0.6389,
+        "top_confusions": [
+          {
+            "hyp": "vihoshe",
+            "count": 1
+          },
+          {
+            "hyp": "mekachi",
+            "count": 1
+          },
+          {
+            "hyp": "hekuye",
+            "count": 1
+          }
+        ]
+      },
+      "renoyu": {
+        "exact_recovery_rate": 0.5,
+        "wer": 0.5,
+        "cer": 0.7407,
+        "top_confusions": [
+          {
+            "hyp": "remano",
+            "count": 2
+          },
+          {
+            "hyp": "raguwa",
+            "count": 1
+          },
+          {
+            "hyp": "rehemo",
+            "count": 1
+          }
+        ]
+      },
+      "riluma": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.4259,
+        "top_confusions": [
+          {
+            "hyp": "yelevi",
+            "count": 1
+          },
+          {
+            "hyp": "yuwehi",
+            "count": 1
+          },
+          {
+            "hyp": "pulumi",
+            "count": 1
+          }
+        ]
+      },
+      "ruchipi": {
+        "exact_recovery_rate": 0.6111,
+        "wer": 0.3889,
+        "cer": 0.6944,
+        "top_confusions": [
+          {
+            "hyp": "vachavi",
+            "count": 1
+          },
+          {
+            "hyp": "notiho",
+            "count": 1
+          },
+          {
+            "hyp": "verivo",
+            "count": 1
+          }
+        ]
+      },
+      "ruyane": {
+        "exact_recovery_rate": 0.6667,
+        "wer": 0.3333,
+        "cer": 0.5,
+        "top_confusions": [
+          {
+            "hyp": "yuwehi",
+            "count": 3
+          },
+          {
+            "hyp": "rafo",
+            "count": 1
+          },
+          {
+            "hyp": "rochewo",
+            "count": 1
+          }
+        ]
+      },
+      "sezoche": {
+        "exact_recovery_rate": 0.2778,
+        "wer": 0.7222,
+        "cer": 0.7685,
+        "top_confusions": [
+          {
+            "hyp": "chadeche",
+            "count": 2
+          },
+          {
+            "hyp": "seto",
+            "count": 2
+          },
+          {
+            "hyp": "zisafu",
+            "count": 1
+          }
+        ]
+      },
+      "shachoshu": {
+        "exact_recovery_rate": 0.0,
+        "wer": 1.0,
+        "cer": 0.8889,
+        "top_confusions": [
+          {
+            "hyp": "zorosho",
+            "count": 5
+          },
+          {
+            "hyp": "kovefu",
+            "count": 1
+          },
+          {
+            "hyp": "nocharu",
+            "count": 1
+          }
+        ]
+      },
+      "shazuki": {
+        "exact_recovery_rate": 0.8889,
+        "wer": 0.1111,
+        "cer": 0.3611,
+        "top_confusions": [
+          {
+            "hyp": "cheduhi",
+            "count": 2
+          }
+        ]
+      },
+      "shichimo": {
+        "exact_recovery_rate": 0.6667,
+        "wer": 0.3333,
+        "cer": 0.5648,
+        "top_confusions": [
+          {
+            "hyp": "sovemi",
+            "count": 2
+          },
+          {
+            "hyp": "zishizo",
+            "count": 1
+          },
+          {
+            "hyp": "suzimu",
+            "count": 1
+          }
+        ]
+      },
+      "shifechi": {
+        "exact_recovery_rate": 0.7222,
+        "wer": 0.2778,
+        "cer": 0.6389,
+        "top_confusions": [
+          {
+            "hyp": "lebehe",
+            "count": 1
+          },
+          {
+            "hyp": "fevese",
+            "count": 1
+          },
+          {
+            "hyp": "vebedi",
+            "count": 1
+          }
+        ]
+      },
+      "sochibu": {
+        "exact_recovery_rate": 0.3889,
+        "wer": 0.6111,
+        "cer": 0.6574,
+        "top_confusions": [
+          {
+            "hyp": "chivibo",
+            "count": 11
+          }
+        ]
+      },
+      "tizechu": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.6944,
+        "top_confusions": [
+          {
+            "hyp": "hesari",
+            "count": 2
+          },
+          {
+            "hyp": "pigihu",
+            "count": 2
+          },
+          {
+            "hyp": "shezelo",
+            "count": 1
+          }
+        ]
+      },
+      "tohinu": {
+        "exact_recovery_rate": 0.1667,
+        "wer": 0.8333,
+        "cer": 0.7037,
+        "top_confusions": [
+          {
+            "hyp": "buyulo",
+            "count": 3
+          },
+          {
+            "hyp": "showino",
+            "count": 3
+          },
+          {
+            "hyp": "cheyuro",
+            "count": 1
+          }
+        ]
+      },
+      "vachavi": {
+        "exact_recovery_rate": 0.6111,
+        "wer": 0.3889,
+        "cer": 0.5,
+        "top_confusions": [
+          {
+            "hyp": "bunawi",
+            "count": 3
+          },
+          {
+            "hyp": "lesivi",
+            "count": 2
+          },
+          {
+            "hyp": "fushelu",
+            "count": 1
+          }
+        ]
+      },
+      "vaguchu": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.6018,
+        "top_confusions": [
+          {
+            "hyp": "tafacha",
+            "count": 1
+          },
+          {
+            "hyp": "laruyo",
+            "count": 1
+          },
+          {
+            "hyp": "lakushe",
+            "count": 1
+          }
+        ]
+      },
+      "verashu": {
+        "exact_recovery_rate": 0.7222,
+        "wer": 0.2778,
+        "cer": 0.5555,
+        "top_confusions": [
+          {
+            "hyp": "bihachu",
+            "count": 3
+          },
+          {
+            "hyp": "yelevi",
+            "count": 1
+          },
+          {
+            "hyp": "lehiyu",
+            "count": 1
+          }
+        ]
+      },
+      "vigewa": {
+        "exact_recovery_rate": 0.4444,
+        "wer": 0.5556,
+        "cer": 0.6574,
+        "top_confusions": [
+          {
+            "hyp": "veka",
+            "count": 3
+          },
+          {
+            "hyp": "makewe",
+            "count": 1
+          },
+          {
+            "hyp": "vapune",
+            "count": 1
+          }
+        ]
+      },
+      "voyage": {
+        "exact_recovery_rate": 0.3889,
+        "wer": 0.6111,
+        "cer": 0.6667,
+        "top_confusions": [
+          {
+            "hyp": "vomi",
+            "count": 3
+          },
+          {
+            "hyp": "vazishu",
+            "count": 1
+          },
+          {
+            "hyp": "muyavu",
+            "count": 1
+          }
+        ]
+      },
+      "wasegi": {
+        "exact_recovery_rate": 0.4444,
+        "wer": 0.5556,
+        "cer": 0.7408,
+        "top_confusions": [
+          {
+            "hyp": "bugadu",
+            "count": 2
+          },
+          {
+            "hyp": "waduli",
+            "count": 1
+          },
+          {
+            "hyp": "gulaya",
+            "count": 1
+          }
+        ]
+      },
+      "watachu": {
+        "exact_recovery_rate": 0.7222,
+        "wer": 0.2778,
+        "cer": 0.5463,
+        "top_confusions": [
+          {
+            "hyp": "kamo",
+            "count": 1
+          },
+          {
+            "hyp": "wayuna",
+            "count": 1
+          },
+          {
+            "hyp": "yuchogu",
+            "count": 1
+          }
+        ]
+      },
+      "wichato": {
+        "exact_recovery_rate": 0.7778,
+        "wer": 0.2222,
+        "cer": 0.5926,
+        "top_confusions": [
+          {
+            "hyp": "yuchogu",
+            "count": 2
+          },
+          {
+            "hyp": "veluze",
+            "count": 1
+          },
+          {
+            "hyp": "hishodu",
+            "count": 1
+          }
+        ]
+      },
+      "wivoga": {
+        "exact_recovery_rate": 0.3889,
+        "wer": 0.6111,
+        "cer": 0.7593,
+        "top_confusions": [
+          {
+            "hyp": "lufopi",
+            "count": 5
+          },
+          {
+            "hyp": "gowiba",
+            "count": 1
+          },
+          {
+            "hyp": "weveyo",
+            "count": 1
+          }
+        ]
+      },
+      "wizoni": {
+        "exact_recovery_rate": 0.5,
+        "wer": 0.5,
+        "cer": 0.5833,
+        "top_confusions": [
+          {
+            "hyp": "zudari",
+            "count": 1
+          },
+          {
+            "hyp": "wivoga",
+            "count": 1
+          },
+          {
+            "hyp": "wogari",
+            "count": 1
+          }
+        ]
+      },
+      "wochida": {
+        "exact_recovery_rate": 0.6111,
+        "wer": 0.3889,
+        "cer": 0.6852,
+        "top_confusions": [
+          {
+            "hyp": "wichato",
+            "count": 1
+          },
+          {
+            "hyp": "watachu",
+            "count": 1
+          },
+          {
+            "hyp": "buwala",
+            "count": 1
+          }
+        ]
+      },
+      "yakemi": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.3056,
+        "top_confusions": [
+          {
+            "hyp": "chegepo",
+            "count": 1
+          },
+          {
+            "hyp": "wasegi",
+            "count": 1
+          },
+          {
+            "hyp": "kemilo",
+            "count": 1
+          }
+        ]
+      },
+      "yegeye": {
+        "exact_recovery_rate": 0.2222,
+        "wer": 0.7778,
+        "cer": 0.7408,
+        "top_confusions": [
+          {
+            "hyp": "chogoya",
+            "count": 3
+          },
+          {
+            "hyp": "zechile",
+            "count": 3
+          },
+          {
+            "hyp": "lufopi",
+            "count": 2
+          }
+        ]
+      },
+      "yepugu": {
+        "exact_recovery_rate": 0.2222,
+        "wer": 0.7778,
+        "cer": 0.8704,
+        "top_confusions": [
+          {
+            "hyp": "shafegu",
+            "count": 3
+          },
+          {
+            "hyp": "bevuke",
+            "count": 3
+          },
+          {
+            "hyp": "bozugo",
+            "count": 2
+          }
+        ]
+      },
+      "yushapu": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.5463,
+        "top_confusions": [
+          {
+            "hyp": "ruchipi",
+            "count": 2
+          },
+          {
+            "hyp": "vuyechu",
+            "count": 1
+          }
+        ]
+      },
+      "yuwehi": {
+        "exact_recovery_rate": 0.3333,
+        "wer": 0.6667,
+        "cer": 0.6944,
+        "top_confusions": [
+          {
+            "hyp": "bayobe",
+            "count": 3
+          },
+          {
+            "hyp": "churuse",
+            "count": 1
+          },
+          {
+            "hyp": "bevuke",
+            "count": 1
+          }
+        ]
+      },
+      "zuchema": {
+        "exact_recovery_rate": 0.1667,
+        "wer": 0.8333,
+        "cer": 0.713,
+        "top_confusions": [
+          {
+            "hyp": "kamo",
+            "count": 3
+          },
+          {
+            "hyp": "zofave",
+            "count": 2
+          },
+          {
+            "hyp": "gozuma",
+            "count": 2
+          }
+        ]
+      }
+    }
+  },
+  "part_a_names": {
+    "trials": 540,
+    "exact_recovery_rate": 0.5574,
+    "wer": 0.4426,
+    "cer": 0.569,
+    "per_name": {
+      "bavu": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.7917,
+        "top_confusions": [
+          {
+            "hyp": "vebedi",
+            "count": 2
+          },
+          {
+            "hyp": "viwibe",
+            "count": 2
+          },
+          {
+            "hyp": "bayobe",
+            "count": 2
+          }
+        ]
+      },
+      "chira": {
+        "exact_recovery_rate": 0.5,
+        "wer": 0.5,
+        "cer": 0.6111,
+        "top_confusions": [
+          {
+            "hyp": "chivibo",
+            "count": 3
+          },
+          {
+            "hyp": "kidire",
+            "count": 2
+          },
+          {
+            "hyp": "chegepo",
+            "count": 1
+          }
+        ]
+      },
+      "dola": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.4306,
+        "top_confusions": [
+          {
+            "hyp": "dohoze",
+            "count": 1
+          },
+          {
+            "hyp": "vimudi",
+            "count": 1
+          },
+          {
+            "hyp": "yelevi",
+            "count": 1
+          }
+        ]
+      },
+      "fani": {
+        "exact_recovery_rate": 0.7222,
+        "wer": 0.2778,
+        "cer": 0.3889,
+        "top_confusions": [
+          {
+            "hyp": "fupeni",
+            "count": 2
+          },
+          {
+            "hyp": "fushelu",
+            "count": 1
+          },
+          {
+            "hyp": "fevese",
+            "count": 1
+          }
+        ]
+      },
+      "felo": {
+        "exact_recovery_rate": 0.6667,
+        "wer": 0.3333,
+        "cer": 0.6806,
+        "top_confusions": [
+          {
+            "hyp": "piruzu",
+            "count": 2
+          },
+          {
+            "hyp": "falive",
+            "count": 1
+          },
+          {
+            "hyp": "sahovu",
+            "count": 1
+          }
+        ]
+      },
+      "gori": {
+        "exact_recovery_rate": 0.5,
+        "wer": 0.5,
+        "cer": 0.4167,
+        "top_confusions": [
+          {
+            "hyp": "zori",
+            "count": 5
+          },
+          {
+            "hyp": "gulaya",
+            "count": 1
+          },
+          {
+            "hyp": "choredi",
+            "count": 1
+          }
+        ]
+      },
+      "hale": {
+        "exact_recovery_rate": 0.6667,
+        "wer": 0.3333,
+        "cer": 0.4861,
+        "top_confusions": [
+          {
+            "hyp": "zalu",
+            "count": 2
+          },
+          {
+            "hyp": "zechile",
+            "count": 2
+          },
+          {
+            "hyp": "felo",
+            "count": 1
+          }
+        ]
+      },
+      "hira": {
+        "exact_recovery_rate": 0.3333,
+        "wer": 0.6667,
+        "cer": 0.625,
+        "top_confusions": [
+          {
+            "hyp": "tivu",
+            "count": 4
+          },
+          {
+            "hyp": "kidire",
+            "count": 3
+          },
+          {
+            "hyp": "sava",
+            "count": 3
+          }
+        ]
+      },
+      "kamo": {
+        "exact_recovery_rate": 0.5556,
+        "wer": 0.4444,
+        "cer": 0.6111,
+        "top_confusions": [
+          {
+            "hyp": "kelo",
+            "count": 5
+          },
+          {
+            "hyp": "sovemi",
+            "count": 2
+          },
+          {
+            "hyp": "kemilo",
+            "count": 1
+          }
+        ]
+      },
+      "kelo": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.3333,
+        "top_confusions": [
+          {
+            "hyp": "kemilo",
+            "count": 3
+          }
+        ]
+      },
+      "leko": {
+        "exact_recovery_rate": 0.8889,
+        "wer": 0.1111,
+        "cer": 0.3611,
+        "top_confusions": [
+          {
+            "hyp": "lifiko",
+            "count": 1
+          },
+          {
+            "hyp": "litobu",
+            "count": 1
+          }
+        ]
+      },
+      "lida": {
+        "exact_recovery_rate": 0.7778,
+        "wer": 0.2222,
+        "cer": 0.3333,
+        "top_confusions": [
+          {
+            "hyp": "laditi",
+            "count": 3
+          },
+          {
+            "hyp": "nira",
+            "count": 1
+          }
+        ]
+      },
+      "mavo": {
+        "exact_recovery_rate": 0.4444,
+        "wer": 0.5556,
+        "cer": 0.6944,
+        "top_confusions": [
+          {
+            "hyp": "mavenu",
+            "count": 2
+          },
+          {
+            "hyp": "mabara",
+            "count": 2
+          },
+          {
+            "hyp": "viwibe",
+            "count": 2
+          }
+        ]
+      },
+      "mira": {
+        "exact_recovery_rate": 1.0,
+        "wer": 0.0,
+        "cer": 0.3333,
+        "top_confusions": []
+      },
+      "nira": {
+        "exact_recovery_rate": 0.0,
+        "wer": 1.0,
+        "cer": 0.5417,
+        "top_confusions": [
+          {
+            "hyp": "mira",
+            "count": 18
+          }
+        ]
+      },
+      "nubo": {
+        "exact_recovery_rate": 0.4444,
+        "wer": 0.5556,
+        "cer": 0.7639,
+        "top_confusions": [
+          {
+            "hyp": "lufopi",
+            "count": 6
+          },
+          {
+            "hyp": "nevawi",
+            "count": 1
+          },
+          {
+            "hyp": "lida",
+            "count": 1
+          }
+        ]
+      },
+      "palo": {
+        "exact_recovery_rate": 0.2222,
+        "wer": 0.7778,
+        "cer": 0.7083,
+        "top_confusions": [
+          {
+            "hyp": "muhebi",
+            "count": 3
+          },
+          {
+            "hyp": "geraza",
+            "count": 3
+          },
+          {
+            "hyp": "felo",
+            "count": 3
+          }
+        ]
+      },
+      "pemu": {
+        "exact_recovery_rate": 0.1667,
+        "wer": 0.8333,
+        "cer": 0.8889,
+        "top_confusions": [
+          {
+            "hyp": "fuvime",
+            "count": 2
+          },
+          {
+            "hyp": "palo",
+            "count": 2
+          },
+          {
+            "hyp": "pugule",
+            "count": 1
+          }
+        ]
+      },
+      "rafo": {
+        "exact_recovery_rate": 0.3333,
+        "wer": 0.6667,
+        "cer": 0.8333,
+        "top_confusions": [
+          {
+            "hyp": "gasazi",
+            "count": 2
+          },
+          {
+            "hyp": "gabuye",
+            "count": 2
+          },
+          {
+            "hyp": "furafe",
+            "count": 2
+          }
+        ]
+      },
+      "sava": {
+        "exact_recovery_rate": 0.6111,
+        "wer": 0.3889,
+        "cer": 0.5139,
+        "top_confusions": [
+          {
+            "hyp": "zashepo",
+            "count": 2
+          },
+          {
+            "hyp": "giyapa",
+            "count": 2
+          },
+          {
+            "hyp": "lesivi",
+            "count": 2
+          }
+        ]
+      },
+      "seto": {
+        "exact_recovery_rate": 0.5,
+        "wer": 0.5,
+        "cer": 0.6944,
+        "top_confusions": [
+          {
+            "hyp": "kicholu",
+            "count": 2
+          },
+          {
+            "hyp": "fiwonu",
+            "count": 1
+          },
+          {
+            "hyp": "misowa",
+            "count": 1
+          }
+        ]
+      },
+      "shona": {
+        "exact_recovery_rate": 0.6111,
+        "wer": 0.3889,
+        "cer": 0.6528,
+        "top_confusions": [
+          {
+            "hyp": "showino",
+            "count": 2
+          },
+          {
+            "hyp": "shotumu",
+            "count": 1
+          },
+          {
+            "hyp": "simagi",
+            "count": 1
+          }
+        ]
+      },
+      "tano": {
+        "exact_recovery_rate": 0.6667,
+        "wer": 0.3333,
+        "cer": 0.2917,
+        "top_confusions": [
+          {
+            "hyp": "kamo",
+            "count": 3
+          },
+          {
+            "hyp": "tivu",
+            "count": 2
+          },
+          {
+            "hyp": "kemilo",
+            "count": 1
+          }
+        ]
+      },
+      "tivu": {
+        "exact_recovery_rate": 0.1667,
+        "wer": 0.8333,
+        "cer": 0.8194,
+        "top_confusions": [
+          {
+            "hyp": "chivibo",
+            "count": 11
+          },
+          {
+            "hyp": "tano",
+            "count": 1
+          },
+          {
+            "hyp": "chira",
+            "count": 1
+          }
+        ]
+      },
+      "veka": {
+        "exact_recovery_rate": 0.6111,
+        "wer": 0.3889,
+        "cer": 0.6389,
+        "top_confusions": [
+          {
+            "hyp": "weshiku",
+            "count": 2
+          },
+          {
+            "hyp": "vugoma",
+            "count": 2
+          },
+          {
+            "hyp": "viwibe",
+            "count": 1
+          }
+        ]
+      },
+      "vomi": {
+        "exact_recovery_rate": 0.7222,
+        "wer": 0.2778,
+        "cer": 0.5833,
+        "top_confusions": [
+          {
+            "hyp": "yelima",
+            "count": 2
+          },
+          {
+            "hyp": "lugimi",
+            "count": 1
+          },
+          {
+            "hyp": "bileti",
+            "count": 1
+          }
+        ]
+      },
+      "wera": {
+        "exact_recovery_rate": 0.2222,
+        "wer": 0.7778,
+        "cer": 0.8611,
+        "top_confusions": [
+          {
+            "hyp": "megiha",
+            "count": 2
+          },
+          {
+            "hyp": "bipame",
+            "count": 1
+          },
+          {
+            "hyp": "poshere",
+            "count": 1
+          }
+        ]
+      },
+      "yoma": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.3472,
+        "top_confusions": [
+          {
+            "hyp": "wodeve",
+            "count": 2
+          },
+          {
+            "hyp": "shoheme",
+            "count": 1
+          }
+        ]
+      },
+      "zalu": {
+        "exact_recovery_rate": 0.5,
+        "wer": 0.5,
+        "cer": 0.5694,
+        "top_confusions": [
+          {
+            "hyp": "kicholu",
+            "count": 3
+          },
+          {
+            "hyp": "vigewa",
+            "count": 1
+          },
+          {
+            "hyp": "zabahu",
+            "count": 1
+          }
+        ]
+      },
+      "zori": {
+        "exact_recovery_rate": 0.8333,
+        "wer": 0.1667,
+        "cer": 0.2639,
+        "top_confusions": [
+          {
+            "hyp": "dola",
+            "count": 2
+          },
+          {
+            "hyp": "misowa",
+            "count": 1
+          }
+        ]
+      }
+    }
+  },
+  "top_30_risk_pairs_empirical": [
+    {
+      "word_a": "lavoza",
+      "word_b": "wovozo",
+      "status_a": "Beta 1.6",
+      "status_b": "original",
+      "type_a": "N",
+      "type_b": "M",
+      "safety_critical_a": true,
+      "safety_critical_b": false,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.0393,
+      "e1_dist_mean": 2.5693,
+      "ipa_a": "lavˈoza",
+      "ipa_b": "wovˈozo",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.5556,
+      "empirical_exact_b": 0.0
+    },
+    {
+      "word_a": "bihachu",
+      "word_b": "nimachu",
+      "status_a": "Beta 1.4",
+      "status_b": "original",
+      "type_a": "V",
+      "type_b": "NV",
+      "safety_critical_a": true,
+      "safety_critical_b": false,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.0455,
+      "e1_dist_mean": 2.4218,
+      "ipa_a": "bihˈaʧu",
+      "ipa_b": "nimˈaʧu",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.6667,
+      "empirical_exact_b": 0.7222
+    },
+    {
+      "word_a": "chafucho",
+      "word_b": "tafacha",
+      "status_a": "Beta 1.5",
+      "status_b": "original",
+      "type_a": "N",
+      "type_b": "NV",
+      "safety_critical_a": true,
+      "safety_critical_b": true,
+      "any_safety_critical": true,
+      "both_safety_critical": true,
+      "same_type": false,
+      "e1_dist_min": 2.1046,
+      "e1_dist_mean": 2.5369,
+      "ipa_a": "ʧafˈuʧo",
+      "ipa_b": "tafˈaʧa",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.7222,
+      "empirical_exact_b": 0.3889
+    },
+    {
+      "word_a": "chashuma",
+      "word_b": "chasude",
+      "status_a": "Beta 1.5",
+      "status_b": "Beta 1.6",
+      "type_a": "V",
+      "type_b": "M",
+      "safety_critical_a": true,
+      "safety_critical_b": true,
+      "any_safety_critical": true,
+      "both_safety_critical": true,
+      "same_type": false,
+      "e1_dist_min": 2.2678,
+      "e1_dist_mean": 2.6667,
+      "ipa_a": "ʧaʃˈuma",
+      "ipa_b": "ʧasˈude",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.3889,
+      "empirical_exact_b": 0.3889
+    },
+    {
+      "word_a": "hishodu",
+      "word_b": "kicholu",
+      "status_a": "Beta 1.6",
+      "status_b": "Beta 1.5",
+      "type_a": "V",
+      "type_b": "M",
+      "safety_critical_a": true,
+      "safety_critical_b": true,
+      "any_safety_critical": true,
+      "both_safety_critical": true,
+      "same_type": false,
+      "e1_dist_min": 2.273,
+      "e1_dist_mean": 2.677,
+      "ipa_a": "hiʃˈodu",
+      "ipa_b": "kiʧˈolu",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.1667,
+      "empirical_exact_b": 0.4444
+    },
+    {
+      "word_a": "mavenu",
+      "word_b": "movutu",
+      "status_a": "Beta 1.3",
+      "status_b": "original",
+      "type_a": "N",
+      "type_b": "V",
+      "safety_critical_a": true,
+      "safety_critical_b": false,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.2953,
+      "e1_dist_mean": 2.6267,
+      "ipa_a": "mavˈenu",
+      "ipa_b": "movˈutu",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.8889,
+      "empirical_exact_b": 0.2778
+    },
+    {
+      "word_a": "mudeyo",
+      "word_b": "mudohu",
+      "status_a": "Beta 1.5",
+      "status_b": "original",
+      "type_a": "N",
+      "type_b": "N",
+      "safety_critical_a": true,
+      "safety_critical_b": false,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": true,
+      "e1_dist_min": 2.3579,
+      "e1_dist_mean": 2.6954,
+      "ipa_a": "mudˈejo",
+      "ipa_b": "mudˈohu",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0556,
+      "empirical_exact_a": 0.4444,
+      "empirical_exact_b": 0.1111
+    },
+    {
+      "word_a": "bihachu",
+      "word_b": "biniche",
+      "status_a": "Beta 1.4",
+      "status_b": "Beta 1.3",
+      "type_a": "V",
+      "type_b": "V",
+      "safety_critical_a": true,
+      "safety_critical_b": false,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": true,
+      "e1_dist_min": 2.446,
+      "e1_dist_mean": 2.9489,
+      "ipa_a": "bihˈaʧu",
+      "ipa_b": "binˈiʧe",
+      "empirical_a_as_b_rate": 0.1111,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.6667,
+      "empirical_exact_b": 0.4444
+    },
+    {
+      "word_a": "riluma",
+      "word_b": "yelima",
+      "status_a": "Beta 1.5",
+      "status_b": "original",
+      "type_a": "V",
+      "type_b": "M",
+      "safety_critical_a": true,
+      "safety_critical_b": false,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.4577,
+      "e1_dist_mean": 2.6053,
+      "ipa_a": "rilˈuma",
+      "ipa_b": "jelˈima",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.8333,
+      "empirical_exact_b": 0.2778
+    },
+    {
+      "word_a": "laditi",
+      "word_b": "lesivi",
+      "status_a": "Beta 1.3",
+      "status_b": "original",
+      "type_a": "N",
+      "type_b": "N",
+      "safety_critical_a": false,
+      "safety_critical_b": false,
+      "any_safety_critical": false,
+      "both_safety_critical": false,
+      "same_type": true,
+      "e1_dist_min": 2.465,
+      "e1_dist_mean": 2.6338,
+      "ipa_a": "ladˈiti",
+      "ipa_b": "lesˈivi",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.7778,
+      "empirical_exact_b": 0.7778
+    },
+    {
+      "word_a": "moneki",
+      "word_b": "muhebi",
+      "status_a": "Beta 1.1",
+      "status_b": "original",
+      "type_a": "M",
+      "type_b": "N",
+      "safety_critical_a": false,
+      "safety_critical_b": false,
+      "any_safety_critical": false,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.4665,
+      "e1_dist_mean": 2.9905,
+      "ipa_a": "monˈeki",
+      "ipa_b": "muhˈebi",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.7222,
+      "empirical_exact_b": 0.5
+    },
+    {
+      "word_a": "chafucho",
+      "word_b": "chasude",
+      "status_a": "Beta 1.5",
+      "status_b": "Beta 1.6",
+      "type_a": "N",
+      "type_b": "M",
+      "safety_critical_a": true,
+      "safety_critical_b": true,
+      "any_safety_critical": true,
+      "both_safety_critical": true,
+      "same_type": false,
+      "e1_dist_min": 2.4674,
+      "e1_dist_mean": 2.7644,
+      "ipa_a": "ʧafˈuʧo",
+      "ipa_b": "ʧasˈude",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.7222,
+      "empirical_exact_b": 0.3889
+    },
+    {
+      "word_a": "dezohu",
+      "word_b": "sezoche",
+      "status_a": "original",
+      "status_b": "Beta 1.5",
+      "type_a": "M",
+      "type_b": "M",
+      "safety_critical_a": true,
+      "safety_critical_b": false,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": true,
+      "e1_dist_min": 2.4803,
+      "e1_dist_mean": 2.9695,
+      "ipa_a": "dezˈohu",
+      "ipa_b": "sezˈoʧe",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.1111,
+      "empirical_exact_b": 0.2778
+    },
+    {
+      "word_a": "yuchogu",
+      "word_b": "yushapu",
+      "status_a": "original",
+      "status_b": "Beta 1.3",
+      "type_a": "N",
+      "type_b": "N",
+      "safety_critical_a": true,
+      "safety_critical_b": true,
+      "any_safety_critical": true,
+      "both_safety_critical": true,
+      "same_type": true,
+      "e1_dist_min": 2.5097,
+      "e1_dist_mean": 2.6373,
+      "ipa_a": "juʧˈoɡu",
+      "ipa_b": "juʃˈapu",
+      "empirical_a_as_b_rate": 0.1667,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.3333,
+      "empirical_exact_b": 0.8333
+    },
+    {
+      "word_a": "buyulo",
+      "word_b": "pugule",
+      "status_a": "original",
+      "status_b": "Beta 1.5",
+      "type_a": "N",
+      "type_b": "M",
+      "safety_critical_a": false,
+      "safety_critical_b": false,
+      "any_safety_critical": false,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.516,
+      "e1_dist_mean": 2.805,
+      "ipa_a": "bujˈulo",
+      "ipa_b": "puɡˈule",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.4444,
+      "empirical_exact_b": 0.7778
+    },
+    {
+      "word_a": "hishodu",
+      "word_b": "rishunu",
+      "status_a": "Beta 1.6",
+      "status_b": "original",
+      "type_a": "V",
+      "type_b": "F",
+      "safety_critical_a": true,
+      "safety_critical_b": false,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.5272,
+      "e1_dist_mean": 2.7965,
+      "ipa_a": "hiʃˈodu",
+      "ipa_b": "riʃˈunu",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.1667,
+      "empirical_exact_b": 0.5
+    },
+    {
+      "word_a": "chadeche",
+      "word_b": "chafucho",
+      "status_a": "Beta 1.1",
+      "status_b": "Beta 1.5",
+      "type_a": "N",
+      "type_b": "N",
+      "safety_critical_a": false,
+      "safety_critical_b": true,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": true,
+      "e1_dist_min": 2.5312,
+      "e1_dist_mean": 3.048,
+      "ipa_a": "ʧadˈeʧe",
+      "ipa_b": "ʧafˈuʧo",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.2222,
+      "empirical_exact_b": 0.7222
+    },
+    {
+      "word_a": "mushihi",
+      "word_b": "ruchipi",
+      "status_a": "original",
+      "status_b": "Beta 1.6",
+      "type_a": "M",
+      "type_b": "N",
+      "safety_critical_a": false,
+      "safety_critical_b": false,
+      "any_safety_critical": false,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.5603,
+      "e1_dist_mean": 2.834,
+      "ipa_a": "muʃˈihi",
+      "ipa_b": "ruʧˈipi",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.1667,
+      "empirical_exact_b": 0.6111
+    },
+    {
+      "word_a": "gepena",
+      "word_b": "gopeyu",
+      "status_a": "Beta 1.1",
+      "status_b": "Beta 1.3",
+      "type_a": "M",
+      "type_b": "V",
+      "safety_critical_a": false,
+      "safety_critical_b": false,
+      "any_safety_critical": false,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.5612,
+      "e1_dist_mean": 2.9686,
+      "ipa_a": "ɡepˈena",
+      "ipa_b": "ɡopˈeju",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.7222,
+      "empirical_exact_b": 0.5556
+    },
+    {
+      "word_a": "laditi",
+      "word_b": "waduli",
+      "status_a": "Beta 1.3",
+      "status_b": "original",
+      "type_a": "N",
+      "type_b": "F",
+      "safety_critical_a": false,
+      "safety_critical_b": false,
+      "any_safety_critical": false,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.5633,
+      "e1_dist_mean": 3.0547,
+      "ipa_a": "ladˈiti",
+      "ipa_b": "wadˈuli",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.7778,
+      "empirical_exact_b": 0.5556
+    },
+    {
+      "word_a": "mekachi",
+      "word_b": "mopafi",
+      "status_a": "original",
+      "status_b": "Beta 1.1",
+      "type_a": "NV",
+      "type_b": "V",
+      "safety_critical_a": true,
+      "safety_critical_b": false,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.5874,
+      "e1_dist_mean": 3.086,
+      "ipa_a": "mekˈaʧi",
+      "ipa_b": "mopˈafi",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.7222,
+      "empirical_exact_b": 0.8889
+    },
+    {
+      "word_a": "hekuye",
+      "word_b": "yegeye",
+      "status_a": "Beta 1.1",
+      "status_b": "Beta 1.1",
+      "type_a": "V",
+      "type_b": "V",
+      "safety_critical_a": false,
+      "safety_critical_b": false,
+      "any_safety_critical": false,
+      "both_safety_critical": false,
+      "same_type": true,
+      "e1_dist_min": 2.5921,
+      "e1_dist_mean": 2.7245,
+      "ipa_a": "hekˈuje",
+      "ipa_b": "jeɡˈeje",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.7222,
+      "empirical_exact_b": 0.2222
+    },
+    {
+      "word_a": "kicholu",
+      "word_b": "yegolu",
+      "status_a": "Beta 1.5",
+      "status_b": "original",
+      "type_a": "M",
+      "type_b": "N",
+      "safety_critical_a": true,
+      "safety_critical_b": false,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.5943,
+      "e1_dist_mean": 2.7104,
+      "ipa_a": "kiʧˈolu",
+      "ipa_b": "jeɡˈolu",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0556,
+      "empirical_exact_a": 0.4444,
+      "empirical_exact_b": 0.3333
+    },
+    {
+      "word_a": "wetofa",
+      "word_b": "wivoga",
+      "status_a": "original",
+      "status_b": "Beta 1.6",
+      "type_a": "N",
+      "type_b": "N",
+      "safety_critical_a": false,
+      "safety_critical_b": true,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": true,
+      "e1_dist_min": 2.5953,
+      "e1_dist_mean": 2.8749,
+      "ipa_a": "wetˈofa",
+      "ipa_b": "wivˈoɡa",
+      "empirical_a_as_b_rate": 0.1111,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.4444,
+      "empirical_exact_b": 0.3889
+    },
+    {
+      "word_a": "giyapa",
+      "word_b": "giyegu",
+      "status_a": "Beta 1.1",
+      "status_b": "original",
+      "type_a": "NV",
+      "type_b": "N",
+      "safety_critical_a": false,
+      "safety_critical_b": true,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.5956,
+      "e1_dist_mean": 2.7909,
+      "ipa_a": "ɡijˈapa",
+      "ipa_b": "ɡijˈeɡu",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.3889,
+      "empirical_exact_b": 0.3889
+    },
+    {
+      "word_a": "davage",
+      "word_b": "voyage",
+      "status_a": "original",
+      "status_b": "Beta 1.1",
+      "type_a": "N",
+      "type_b": "M",
+      "safety_critical_a": false,
+      "safety_critical_b": false,
+      "any_safety_critical": false,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.6003,
+      "e1_dist_mean": 2.8294,
+      "ipa_a": "davˈaɡe",
+      "ipa_b": "vojˈaɡe",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.3889,
+      "empirical_exact_b": 0.3889
+    },
+    {
+      "word_a": "chadeche",
+      "word_b": "lazeye",
+      "status_a": "Beta 1.1",
+      "status_b": "original",
+      "type_a": "N",
+      "type_b": "M",
+      "safety_critical_a": false,
+      "safety_critical_b": true,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.6129,
+      "e1_dist_mean": 2.9867,
+      "ipa_a": "ʧadˈeʧe",
+      "ipa_b": "lazˈeje",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.2222,
+      "empirical_exact_b": 0.3333
+    },
+    {
+      "word_a": "kecheke",
+      "word_b": "kereho",
+      "status_a": "Beta 1.6",
+      "status_b": "original",
+      "type_a": "V",
+      "type_b": "N",
+      "safety_critical_a": true,
+      "safety_critical_b": false,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.6145,
+      "e1_dist_mean": 2.9879,
+      "ipa_a": "keʧˈeke",
+      "ipa_b": "kerˈeho",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.7778,
+      "empirical_exact_b": 0.3889
+    },
+    {
+      "word_a": "lewochi",
+      "word_b": "mekachi",
+      "status_a": "Beta 1.5",
+      "status_b": "original",
+      "type_a": "N",
+      "type_b": "NV",
+      "safety_critical_a": false,
+      "safety_critical_b": true,
+      "any_safety_critical": true,
+      "both_safety_critical": false,
+      "same_type": false,
+      "e1_dist_min": 2.6159,
+      "e1_dist_mean": 2.8718,
+      "ipa_a": "lewˈoʧi",
+      "ipa_b": "mekˈaʧi",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.8333,
+      "empirical_exact_b": 0.7222
+    },
+    {
+      "word_a": "lavoza",
+      "word_b": "zavuzi",
+      "status_a": "Beta 1.6",
+      "status_b": "original",
+      "type_a": "N",
+      "type_b": "V",
+      "safety_critical_a": true,
+      "safety_critical_b": true,
+      "any_safety_critical": true,
+      "both_safety_critical": true,
+      "same_type": false,
+      "e1_dist_min": 2.617,
+      "e1_dist_mean": 2.8308,
+      "ipa_a": "lavˈoza",
+      "ipa_b": "zavˈuzi",
+      "empirical_a_as_b_rate": 0.0,
+      "empirical_b_as_a_rate": 0.0,
+      "empirical_exact_a": 0.5556,
+      "empirical_exact_b": 0.5556
+    }
+  ],
+  "part_b_numeric_shootout": {
+    "base10": {
+      "trials": 2160,
+      "exact_recovery_rate": 0.3477,
+      "wer": 0.3841,
+      "cer": 0.4572,
+      "bit_error_rate": 0.2754,
+      "mean_duration_sec": 4.5569,
+      "bits_per_sec": 1.76,
+      "without_checksum": {
+        "trials": 1080,
+        "exact_recovery_rate": 0.4537,
+        "wer": 0.2841,
+        "cer": 0.4505,
+        "bit_error_rate": 0.2145,
+        "mean_duration_sec": 4.4567,
+        "bits_per_sec": 2.36
+      },
+      "with_checksum": {
+        "trials": 1080,
+        "exact_recovery_rate": 0.2417,
+        "wer": 0.4841,
+        "cer": 0.4639,
+        "bit_error_rate": 0.3363,
+        "mean_duration_sec": 4.6572,
+        "bits_per_sec": 1.19
+      }
+    },
+    "base16": {
+      "trials": 2160,
+      "exact_recovery_rate": 0.1269,
+      "wer": 0.4663,
+      "cer": 0.5439,
+      "bit_error_rate": 0.2699,
+      "mean_duration_sec": 1.894,
+      "bits_per_sec": 1.41,
+      "without_checksum": {
+        "trials": 1080,
+        "exact_recovery_rate": 0.1204,
+        "wer": 0.4715,
+        "cer": 0.5453,
+        "bit_error_rate": 0.2783,
+        "mean_duration_sec": 1.8153,
+        "bits_per_sec": 1.44
+      },
+      "with_checksum": {
+        "trials": 1080,
+        "exact_recovery_rate": 0.1333,
+        "wer": 0.4611,
+        "cer": 0.5426,
+        "bit_error_rate": 0.2615,
+        "mean_duration_sec": 1.9726,
+        "bits_per_sec": 1.38
+      }
+    },
+    "base16_roots": {
+      "trials": 2160,
+      "exact_recovery_rate": 0.5847,
+      "wer": 0.2458,
+      "cer": 0.4163,
+      "bit_error_rate": 0.1243,
+      "mean_duration_sec": 3.9003,
+      "bits_per_sec": 3.61,
+      "without_checksum": {
+        "trials": 1080,
+        "exact_recovery_rate": 0.5769,
+        "wer": 0.241,
+        "cer": 0.4166,
+        "bit_error_rate": 0.1288,
+        "mean_duration_sec": 3.634,
+        "bits_per_sec": 3.86
+      },
+      "with_checksum": {
+        "trials": 1080,
+        "exact_recovery_rate": 0.5926,
+        "wer": 0.2506,
+        "cer": 0.416,
+        "bit_error_rate": 0.1198,
+        "mean_duration_sec": 4.1667,
+        "bits_per_sec": 3.4
+      }
+    },
+    "base64_cv": {
+      "trials": 2160,
+      "exact_recovery_rate": 0.0352,
+      "wer": 0.7043,
+      "cer": 0.592,
+      "bit_error_rate": 0.3601,
+      "mean_duration_sec": 1.6097,
+      "bits_per_sec": 0.43,
+      "without_checksum": {
+        "trials": 1080,
+        "exact_recovery_rate": 0.0333,
+        "wer": 0.6935,
+        "cer": 0.5816,
+        "bit_error_rate": 0.3661,
+        "mean_duration_sec": 1.5371,
+        "bits_per_sec": 0.38
+      },
+      "with_checksum": {
+        "trials": 1080,
+        "exact_recovery_rate": 0.037,
+        "wer": 0.7152,
+        "cer": 0.6024,
+        "bit_error_rate": 0.3542,
+        "mean_duration_sec": 1.6824,
+        "bits_per_sec": 0.48
+      }
+    },
+    "checksum_metrics": {
+      "checksum_overhead_syllables": 1,
+      "tested_trials": 4320,
+      "single_syllable_detection_rate": 1.0,
+      "acoustic_error_detection_rate": 0.9935,
+      "undetected_error_rate": 0.0065
+    },
+    "breakdown_by_bit_width_and_checksum": [
+      {
+        "base": "base10",
+        "with_checksum": false,
+        "bit_width": 16,
+        "trials": 540,
+        "exact_recovery_rate": 0.4981,
+        "wer": 0.2774,
+        "cer": 0.449,
+        "bit_error_rate": 0.1819,
+        "mean_duration_sec": 3.1547,
+        "bits_per_sec": 2.53,
+        "n_whisper_errors": 271,
+        "checksum_catch_rate": null
+      },
+      {
+        "base": "base10",
+        "with_checksum": false,
+        "bit_width": 32,
+        "trials": 540,
+        "exact_recovery_rate": 0.4093,
+        "wer": 0.2907,
+        "cer": 0.452,
+        "bit_error_rate": 0.247,
+        "mean_duration_sec": 5.7586,
+        "bits_per_sec": 2.27,
+        "n_whisper_errors": 319,
+        "checksum_catch_rate": null
+      },
+      {
+        "base": "base10",
+        "with_checksum": true,
+        "bit_width": 16,
+        "trials": 540,
+        "exact_recovery_rate": 0.2741,
+        "wer": 0.491,
+        "cer": 0.4681,
+        "bit_error_rate": 0.3059,
+        "mean_duration_sec": 3.3472,
+        "bits_per_sec": 1.31,
+        "n_whisper_errors": 392,
+        "checksum_catch_rate": 1.0
+      },
+      {
+        "base": "base10",
+        "with_checksum": true,
+        "bit_width": 32,
+        "trials": 540,
+        "exact_recovery_rate": 0.2093,
+        "wer": 0.4771,
+        "cer": 0.4598,
+        "bit_error_rate": 0.3668,
+        "mean_duration_sec": 5.9672,
+        "bits_per_sec": 1.12,
+        "n_whisper_errors": 427,
+        "checksum_catch_rate": 1.0
+      },
+      {
+        "base": "base16",
+        "with_checksum": false,
+        "bit_width": 16,
+        "trials": 540,
+        "exact_recovery_rate": 0.1556,
+        "wer": 0.4889,
+        "cer": 0.5678,
+        "bit_error_rate": 0.2547,
+        "mean_duration_sec": 1.5269,
+        "bits_per_sec": 1.63,
+        "n_whisper_errors": 456,
+        "checksum_catch_rate": null
+      },
+      {
+        "base": "base16",
+        "with_checksum": false,
+        "bit_width": 32,
+        "trials": 540,
+        "exact_recovery_rate": 0.0852,
+        "wer": 0.4542,
+        "cer": 0.5228,
+        "bit_error_rate": 0.3019,
+        "mean_duration_sec": 2.1036,
+        "bits_per_sec": 1.3,
+        "n_whisper_errors": 494,
+        "checksum_catch_rate": null
+      },
+      {
+        "base": "base16",
+        "with_checksum": true,
+        "bit_width": 16,
+        "trials": 540,
+        "exact_recovery_rate": 0.1926,
+        "wer": 0.45,
+        "cer": 0.5422,
+        "bit_error_rate": 0.2403,
+        "mean_duration_sec": 1.6711,
+        "bits_per_sec": 1.84,
+        "n_whisper_errors": 436,
+        "checksum_catch_rate": 0.9748
+      },
+      {
+        "base": "base16",
+        "with_checksum": true,
+        "bit_width": 32,
+        "trials": 540,
+        "exact_recovery_rate": 0.0741,
+        "wer": 0.4722,
+        "cer": 0.5429,
+        "bit_error_rate": 0.2828,
+        "mean_duration_sec": 2.2742,
+        "bits_per_sec": 1.04,
+        "n_whisper_errors": 500,
+        "checksum_catch_rate": 0.99
+      },
+      {
+        "base": "base16_roots",
+        "with_checksum": false,
+        "bit_width": 16,
+        "trials": 540,
+        "exact_recovery_rate": 0.5537,
+        "wer": 0.263,
+        "cer": 0.436,
+        "bit_error_rate": 0.131,
+        "mean_duration_sec": 2.6169,
+        "bits_per_sec": 3.39,
+        "n_whisper_errors": 241,
+        "checksum_catch_rate": null
+      },
+      {
+        "base": "base16_roots",
+        "with_checksum": false,
+        "bit_width": 32,
+        "trials": 540,
+        "exact_recovery_rate": 0.6,
+        "wer": 0.219,
+        "cer": 0.3971,
+        "bit_error_rate": 0.1266,
+        "mean_duration_sec": 4.6511,
+        "bits_per_sec": 4.13,
+        "n_whisper_errors": 216,
+        "checksum_catch_rate": null
+      },
+      {
+        "base": "base16_roots",
+        "with_checksum": true,
+        "bit_width": 16,
+        "trials": 540,
+        "exact_recovery_rate": 0.6,
+        "wer": 0.2759,
+        "cer": 0.4347,
+        "bit_error_rate": 0.1176,
+        "mean_duration_sec": 3.1311,
+        "bits_per_sec": 3.07,
+        "n_whisper_errors": 216,
+        "checksum_catch_rate": 1.0
+      },
+      {
+        "base": "base16_roots",
+        "with_checksum": true,
+        "bit_width": 32,
+        "trials": 540,
+        "exact_recovery_rate": 0.5852,
+        "wer": 0.2253,
+        "cer": 0.3972,
+        "bit_error_rate": 0.122,
+        "mean_duration_sec": 5.2022,
+        "bits_per_sec": 3.6,
+        "n_whisper_errors": 224,
+        "checksum_catch_rate": 1.0
+      },
+      {
+        "base": "base64_cv",
+        "with_checksum": false,
+        "bit_width": 16,
+        "trials": 540,
+        "exact_recovery_rate": 0.0611,
+        "wer": 0.7,
+        "cer": 0.6052,
+        "bit_error_rate": 0.3449,
+        "mean_duration_sec": 1.33,
+        "bits_per_sec": 0.74,
+        "n_whisper_errors": 507,
+        "checksum_catch_rate": null
+      },
+      {
+        "base": "base64_cv",
+        "with_checksum": false,
+        "bit_width": 32,
+        "trials": 540,
+        "exact_recovery_rate": 0.0056,
+        "wer": 0.687,
+        "cer": 0.558,
+        "bit_error_rate": 0.3872,
+        "mean_duration_sec": 1.7442,
+        "bits_per_sec": 0.1,
+        "n_whisper_errors": 537,
+        "checksum_catch_rate": null
+      },
+      {
+        "base": "base64_cv",
+        "with_checksum": true,
+        "bit_width": 16,
+        "trials": 540,
+        "exact_recovery_rate": 0.0481,
+        "wer": 0.7486,
+        "cer": 0.6449,
+        "bit_error_rate": 0.3587,
+        "mean_duration_sec": 1.4786,
+        "bits_per_sec": 0.52,
+        "n_whisper_errors": 514,
+        "checksum_catch_rate": 0.9942
+      },
+      {
+        "base": "base64_cv",
+        "with_checksum": true,
+        "bit_width": 32,
+        "trials": 540,
+        "exact_recovery_rate": 0.0259,
+        "wer": 0.6817,
+        "cer": 0.5599,
+        "bit_error_rate": 0.3497,
+        "mean_duration_sec": 1.8861,
+        "bits_per_sec": 0.44,
+        "n_whisper_errors": 526,
+        "checksum_catch_rate": 0.9962
+      }
+    ]
+  },
+  "recommendation": {
+    "recommended_base": "base10",
+    "rationale": "Recommended 'base10': base10 recovery=34.8% (1.76 bps), base16 recovery=12.7% (1.41 bps), base64_cv recovery=3.5% (0.43 bps); base16_roots recovery=58.5% (3.61 bps). 1-syllable GF checksum caught 99.4% of real Whisper acoustic errors.",
+    "decision_metrics": {
+      "bits_per_sec": 1.76,
+      "exact_recovery_rate": 0.3477
+    }
+  }
+}

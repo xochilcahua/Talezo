@@ -1,0 +1,4 @@
+cond,concept_acc_all6,ci95_all6,concept_acc_4lat,ci95_4lat,or_recall_all6,concept_dur_s,ir_raw_bps,ir_pen_bps
+distinct_pair,0.8178,"[0.789, 0.845]",0.8625,"[0.833, 0.891]",0.760,1.483,4.392,3.931
+repeated_twice,0.6144,"[0.581, 0.647]",0.6933,"[0.658, 0.728]",0.675,1.482,3.302,2.655
+single_shielded,0.5700,"[0.539, 0.602]",0.5892,"[0.552, 0.627]",0.570,0.804,5.650,4.427

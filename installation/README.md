@@ -1,0 +1,37 @@
+# Talking Sculptures: Installation
+
+This folder holds the design, domain model, architecture decisions, and milestone roadmap for the **Talking Sculptures** ("After the Last Voice") gallery installation.
+
+It is a sibling project to [`../talezo/`](../talezo/). The Talezo v1.0 language specification, lexicon, datasets, and evaluation suite live in `talezo/` as a frozen upstream dependency. Everything about how the 6 sculptures run on local hardware, develop emergent personalities, schedule multi-speaker conversations, undergo progressive disappearance, manage 6 to 8 hour daily sessions, and render real-time spatial speech lives here.
+
+## Roadmap and Workstreams
+
+See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling targets, and exit checks.
+
+| Workstream | Owner | Sequence & Scope |
+|---|---|---|
+| **A1. Talezo Language LoRA & Base Merge** | Teo | Train Talezo v1.0 Language LoRA, merge into static **Talezo Base**, verify with `../talezo/evaluation/` (Stages 1-8). |
+| **A2. Physical Sculptures & Audio Hardware** | Teo | Sculpture fabrication, loudspeakers, amplifiers, and 6-channel physical audio routing. |
+| **B1. Multi-Agent Layer (TinyTroupe) & 6h Profile** | Alan | 6-agent conversation layer in TinyTroupe + full 6-hour run on a single `Qwen3.5-9B` (8-bit) with VRAM, RAM, and context memory profiling for RTX 4060 Ti (16 GB). |
+| **B2. Arbiter Decision Model** | Alan | Lightweight local decision model (**Arbiter**) for turn selection, **True Cut-Off** **Interruptions**, off-turn **Compaction**, anti-collapse, and **Lead-Time Buffer**. |
+| **B3. TTS Evaluation (Kokoro vs MOSS-TTS)** | Alan | Benchmark replacing Kokoro-82M with MOSS-TTS (naturalness, latency, VRAM/RAM fit) after B1 and B2 pass. |
+| **B4. Personality LoRAs & Full Integration** | TBD (likely Alan) | Big Five **Personality LoRAs** + **Peer Primers** + full 6-hour TinyTroupe test with merged **Talezo Base** (after B1-B3 and A1). |
+
+## Folder Map
+
+- [`CONTEXT.md`](CONTEXT.md): Installation vision, design principles, and boundary with `../talezo/`.
+- [`ROADMAP.md`](ROADMAP.md): Sequenced milestones, component explanations, memory profiling targets, and exit checks.
+- [`GLOSSARY.md`](GLOSSARY.md): Canonical domain terms for the installation.
+- [`AGENTS.md`](AGENTS.md): Working rules for agents and design sessions in this folder.
+- [`docs/adr/`](docs/adr/): Architecture Decision Records (`0001` through `0008`) locking the installation architecture:
+  - [`0001`](docs/adr/0001-text-to-text-agents-with-tts-only-room-output.md): Text-to-text agents with TTS-only room output
+  - [`0002`](docs/adr/0002-shared-talezo-base-with-swapped-personality-loras.md): Shared Talezo Base with swapped Personality LoRAs
+  - [`0003`](docs/adr/0003-daily-resets-and-mid-term-window-coherence.md): Daily Resets (zero carry-over) and Arbiter-scheduled Compaction
+  - [`0004`](docs/adr/0004-async-arbiter-lead-time-buffer-and-true-cutoff.md): Async Arbiter, Lead-Time Buffer, and True Cut-Off Interruptions
+  - [`0005`](docs/adr/0005-progressive-disappearance-after-the-last-voice.md): Progressive Disappearance ("After the Last Voice")
+  - [`0006`](docs/adr/0006-big-five-personality-seed-and-rl-loop.md): Big Five Personality Seed and self-reinforcement loop
+  - [`0007`](docs/adr/0007-structural-arbiter-anti-collapse.md): Structural-only Arbiter anti-collapse guardrails
+  - [`0008`](docs/adr/0008-hardware-audio-routing-and-tts.md): Exhibition hardware (RTX 4060 Ti 16 GB), 6-channel audio routing, and TTS stack
+- [`research/`](research/): Adapted multi-agent loop research and failure-mode notes for the live room.
+
+Implementation folders (`runtime/`, `language_training/`, `personality_training/`, `hardware/`) will be created as concrete code and schematics are added.

@@ -1,0 +1,13 @@
+gid,n_sylls,mean_acc,worst_rx,worst_tx,worst_marginal,meets_floor,info_rate_bps,beat_strength
+C_V_nasal_assim,2,0.6324,ja (0.0%),jf_alpha (52.8%),0.0,False,9.658,3.724
+CL_V_nasal_assim,2,0.6921,ja (0.0%),jf_alpha (59.7%),0.0,False,9.607,5.402
+C_V_none,3,0.712,ja (0.8%),jf_alpha (63.1%),0.008,False,9.552,3.553
+CL_V_none,2,0.6093,ja (0.0%),ff_siwis (47.2%),0.0,False,9.172,4.788
+C_V_nasal_lrs,2,0.5861,ja (0.0%),jf_alpha (43.3%),0.0,False,8.148,6.098
+C_VV_nasal_assim,2,0.5611,ja (0.3%),jf_alpha (42.8%),0.003,False,7.941,4.44
+CL_VV_none,2,0.5694,ja (0.0%),jf_alpha (36.4%),0.0,False,7.928,5.376
+CL_VV_nasal_assim,2,0.6074,ja (0.0%),jf_alpha (47.8%),0.0,False,7.878,5.791
+C_VV_nasal_lrs,2,0.5806,ja (0.0%),jf_alpha (45.6%),0.0,False,7.622,5.052
+CL_V_nasal_lrs,2,0.55,ja (0.0%),jf_alpha (29.2%),0.0,False,7.076,6.184
+CL_VV_nasal_lrs,2,0.5287,ja (0.0%),jf_alpha (29.2%),0.0,False,6.449,6.331
+C_VV_none,3,0.5051,ja (0.0%),jf_alpha (31.1%),0.0,False,6.123,4.234

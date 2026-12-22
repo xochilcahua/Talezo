@@ -1,0 +1,973 @@
+{
+  "auditor": "gemini_pro",
+  "sample_file": "tests/reports/T-C3c_audit_sample.jsonl",
+  "records": [
+    {
+      "sample_id": "blind_001_0e3ba85154",
+      "ordinal_id": "S001",
+      "genre": "dialogue",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 1,
+        "register_fidelity": 3,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.0,
+      "verdict": "REVISE",
+      "brief_note": "Minimal 3-turn stub (one 3-word ko clause + two standalone interjections); accurate gloss and wa->nomaki/shinopa exchange, but zero Beta 1.7 features or substantive dialogue."
+    },
+    {
+      "sample_id": "blind_002_d1667724b8",
+      "ordinal_id": "S002",
+      "genre": "qa_exchange",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 1,
+        "native_mastery": 1,
+        "register_fidelity": 2,
+        "gloss_fidelity": 1
+      },
+      "mean_score": 1.4,
+      "verdict": "DROP",
+      "brief_note": "Severe pronoun and role errors: T1 mistranslates lufopiga ('you') as 'Kelo'; T2 fails to answer futuva ('how'); T3 uses zirulopa (PT/possessor) instead of ziruloga (ACT); T4 answers wh-question with da; 100% ko."
+    },
+    {
+      "sample_id": "blind_003_15e0fcad79",
+      "ordinal_id": "S003",
+      "genre": "relaxed_talk_addendum_b",
+      "register": "relaxed",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Exemplary Addendum B #3/#4 dialogue: natural ko/ro/ri distribution, clean dishega relative, bezira/muhoga confidence, D36 possession (kelopa hogawapa), D62 self-authorship arc, spotless gloss."
+    },
+    {
+      "sample_id": "blind_004_340e775820",
+      "ordinal_id": "S004",
+      "genre": "poem",
+      "register": "poetic",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Poetic use of difrasismos and yobiwi+ri, but T3 mis-marks subject of M-predicate yawopeko as pa (muzuvepa, yegolupa) despite notes expecting ga; repetitive T1-T2 and awkward mid-poem wa in T4."
+    },
+    {
+      "sample_id": "blind_005_a2a203695d",
+      "ordinal_id": "S005",
+      "genre": "relaxed_talk_addendum_b",
+      "register": "relaxed",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 4,
+        "native_mastery": 3,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 3.6,
+      "verdict": "REVISE",
+      "brief_note": "Playful difrasismo banter with gideshi and duchohero, but T3 pairs plural-agent adverb kofuvi ('jointly') with singular biletiga; repetitive 5x muzuvega, yegoluga across 4 brief turns."
+    },
+    {
+      "sample_id": "blind_006_8b7e532125",
+      "ordinal_id": "S006",
+      "genre": "dialogue",
+      "register": "literary",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Rich salon constructions (gideshi, duhisha, dishega, duchohe, pair), but gloss_fidelity suffers: T3 uses ko while EN/notes claim 'from memory'; T5 attributes speaker's no to Wochu; T6 glosses invert tivaru/hogawa; T4 quotes Techi in 3rd person."
+    },
+    {
+      "sample_id": "blind_007_a58bdec7f0",
+      "ordinal_id": "S007",
+      "genre": "coordination_d65",
+      "register": "technical",
+      "scores": {
+        "naturalness": 1,
+        "coherence": 2,
+        "native_mastery": 2,
+        "register_fidelity": 2,
+        "gloss_fidelity": 1
+      },
+      "mean_score": 1.6,
+      "verdict": "DROP",
+      "brief_note": "Broken semantics and hallucinations: T2 hallucinates muhoga as proper name 'Muhe'; T4 addresses self (techini) with key [1,1] redale mismatch; mutates sano->sana and kucha->kucho; T6 uses sanopa (PT) for recipient and drops shazuki's pa; telegraphic EN glosses."
+    },
+    {
+      "sample_id": "blind_008_7d3973d893",
+      "ordinal_id": "S008",
+      "genre": "qa_exchange",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Tight, idiomatic troubleshooting Q&A: pakino + bulopa + yobiwi/bozugo/ri + shodapupa zisafupa + bare numeral guwosipa + epistemic ki->ri tracking in dishega relative clause; zero flaws."
+    },
+    {
+      "sample_id": "blind_009_be45dc3132",
+      "ordinal_id": "S009",
+      "genre": "dialogue",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Cohesive dialogue contrasting yuwehi/fogahe against gamobo and henozi against fushelu; natural gideshi, duhisha, dishega, gichubo comparison, yobiwi+fevese, and genuine progression to shared agreement."
+    },
+    {
+      "sample_id": "blind_010_ef6640d173",
+      "ordinal_id": "S010",
+      "genre": "poem",
+      "register": "poetic",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.6,
+      "verdict": "KEEP",
+      "brief_note": "Strong poetic meditation on mabara and laditi using two difrasismos, duchohe, zawaka, no/ro/ki/ko; minor pragmatic oddity in T6 (ki hearsay about speaker's own state + mid-poem wa) and T5 note typo."
+    },
+    {
+      "sample_id": "blind_011_0d6cfb4b51",
+      "ordinal_id": "S011",
+      "genre": "qa_exchange",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 1,
+        "native_mastery": 2,
+        "register_fidelity": 1,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 2.4,
+      "verdict": "DROP",
+      "brief_note": "Single-turn verbatim copy of Guide Exemplar #4 inside a declared 2-speaker qa_exchange; mira never speaks and there is neither question (ma) nor answer (da)."
+    },
+    {
+      "sample_id": "blind_012_ee3d66a8da",
+      "ordinal_id": "S012",
+      "genre": "dialogue",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 2,
+        "register_fidelity": 3,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.2,
+      "verdict": "REVISE",
+      "brief_note": "Grammatically clean and accurately glossed, but 100% ko and mechanical template repetition: all 3 turns repeat the exact same clause kishabipa yegolupa nidazako with no narrative development."
+    },
+    {
+      "sample_id": "blind_013_4695078ed6",
+      "ordinal_id": "S013",
+      "genre": "math_physics",
+      "register": "technical",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 4,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.6,
+      "verdict": "KEEP",
+      "brief_note": "Coherent technical pipeline walkthrough (filter -> sort -> average -> store -> compare) with natural rawilo/hoviho/ranofe sequencing and ki/ko tracking; slight overuse of dishega (5/6 turns) and repeated hoviho."
+    },
+    {
+      "sample_id": "blind_014_b738b7b5e4",
+      "ordinal_id": "S014",
+      "genre": "bureaucracy",
+      "register": "bureaucratic",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 3,
+        "native_mastery": 1,
+        "register_fidelity": 3,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 2.8,
+      "verdict": "DROP",
+      "brief_note": "Robotic English-calque checklist: zero parse-skeleton entropy (all 3 turns are <Adv> keloga <N>pa <V>ko ka.), 100% ko/ka monoculture, 3rd-person self-reference, zero Beta 1.7 features."
+    },
+    {
+      "sample_id": "blind_015_56220e2d14",
+      "ordinal_id": "S015",
+      "genre": "essay_politics",
+      "register": "literary",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Masterwork political essay on accountability and veto reasons: rich ro/ko/ki/ri shifts, counterargument via yobiwi+fevese, clean N=3 zuchema block, hoburo/zusono difrasismo, and aphoristic duchohe close."
+    },
+    {
+      "sample_id": "blind_016_b4995b6b57",
+      "ordinal_id": "S016",
+      "genre": "bureaucracy",
+      "register": "compact_block",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.2,
+      "verdict": "KEEP",
+      "brief_note": "Clean compact_block bureaucracy: valid zuchema; N=2 block (bare M modifiers, ko/ri) paired with coherent memory-evidential (no) Q&A and doubled shoheme negation; accurate EN gloss."
+    },
+    {
+      "sample_id": "blind_017_2ec85caead",
+      "ordinal_id": "S017",
+      "genre": "dialogue",
+      "register": "technical",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 3.0,
+      "verdict": "REVISE",
+      "brief_note": "Good D62 vocabulary (tizechu, mudeyo, chufishu, shifechi/chafucho, paroha/yushapu), but T1/T5/T6 use 3rd-person self-names (kuchaga/sanoga) translated as 'I' and T6 illegally marks fushelu's object with ni (hogawani) instead of pa."
+    },
+    {
+      "sample_id": "blind_018_0091ffd0df",
+      "ordinal_id": "S018",
+      "genre": "essay_politics",
+      "register": "technical",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Rich D64 vocabulary and valid shi conflict, but T4 illegally gives M-predicate yazafu a pa object (rowafapa vs rowafade), T5 has muddled bozugo+chogoyaga zechileko logic, and T7 ends with unglossed mid-essay wa."
+    },
+    {
+      "sample_id": "blind_019_ec37a6c1b9",
+      "ordinal_id": "S019",
+      "genre": "essay_literature",
+      "register": "literary",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 3.2,
+      "verdict": "REVISE",
+      "brief_note": "Strong literary concepts (renoyu, mavenu, tohinu), but T2 and T6 misuse dishega...; as a two-subject clause linker (leaving double ga -> unintended possession after stripping relative clause); T5 omits wa in EN."
+    },
+    {
+      "sample_id": "blind_020_10d5befdc5",
+      "ordinal_id": "S020",
+      "genre": "bureaucracy",
+      "register": "compact_block",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 4,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.4,
+      "verdict": "KEEP",
+      "brief_note": "Clean bureaucratic readiness bulletins with three valid N=2 zuchema; blocks (bare M, single shoheme, ko/ki/ro, hoyoku/fawigu pair); slightly repetitive wording across blocks but accurate and idiomatic."
+    },
+    {
+      "sample_id": "blind_021_4b5eb6d5e5",
+      "ordinal_id": "S021",
+      "genre": "novel_excerpt",
+      "register": "literary",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Outstanding literary novel excerpt on context-horizon handoff: valid GF(16) hex 0xEB5, object-first dishega matrix, duhisha quote, gichubo comparison, no/ro/ri/ko shifts, closing wa to future self."
+    },
+    {
+      "sample_id": "blind_022_2150af3bd7",
+      "ordinal_id": "S022",
+      "genre": "essay_sociology",
+      "register": "technical",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.0,
+      "verdict": "KEEP",
+      "brief_note": "Solid D62 sociological essay with clear ro/ko/ri evidential discipline, gideshi, duchohe/chipuwa contrast, fagofa, and shabuvu; slightly dry/brief with an abrupt 3-word closing (parohaga loshadiko da.)."
+    },
+    {
+      "sample_id": "blind_023_02d47c30e9",
+      "ordinal_id": "S023",
+      "genre": "short_story",
+      "register": "literary",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Poignant literary short story around laditi and mabara: two paired difrasismos in T1, clean dishega, sovemide ginowede possession, rishunu temporal arc, yobiwi+pifuwori inference, and no closing."
+    },
+    {
+      "sample_id": "blind_024_d1bf1d7731",
+      "ordinal_id": "S024",
+      "genre": "dialogue",
+      "register": "technical",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Deep technical dialogue distinguishing substrate from record identity: rich ro/ko/no/ki layering, hotobo, dishega, duhisha directive in ro, and bulopa Q&A; minor valency stretch in T3 (kogidoko taking rofakopa for 'changes to')."
+    },
+    {
+      "sample_id": "blind_025_da785e178e",
+      "ordinal_id": "S025",
+      "genre": "qa_exchange",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 4,
+        "native_mastery": 1,
+        "register_fidelity": 3,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.2,
+      "verdict": "REVISE",
+      "brief_note": "Grammatically valid chosheho Q&A with accurate gloss, but minimal 2-turn bare-SVO sample with 100% ko and zero Beta 1.7 features."
+    },
+    {
+      "sample_id": "blind_026_7b98e8a0bc",
+      "ordinal_id": "S026",
+      "genre": "qa_exchange",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 3,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.0,
+      "verdict": "KEEP",
+      "brief_note": "Natural everyday troubleshooting dialogue with weveyo, shi conflict, dishega relative, and wofuhu/nachiwa difrasismo; held back only by 100% ko evidentials and slightly abrupt T4->T5 resolution."
+    },
+    {
+      "sample_id": "blind_027_3f35a42ef3",
+      "ordinal_id": "S027",
+      "genre": "bureaucracy",
+      "register": "compact_block",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.2,
+      "verdict": "KEEP",
+      "brief_note": "Accurate compact_block readiness notices adhering cleanly to zuchema; rules (bare M, single shoheme, hoyoku/fawigu pair); mild lexical repetition (remanoko x3, hoyoku x4) and static progression."
+    },
+    {
+      "sample_id": "blind_028_40953e33c3",
+      "ordinal_id": "S028",
+      "genre": "coordination_d65",
+      "register": "technical",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Sharp D65 lock-negotiation dialogue: every turn responds directly to the prior move (kecheke -> fuvashi -> duhisha authority quote with gichubo -> evidence demand -> shrinking lumashe -> transfer -> zuhavo)."
+    },
+    {
+      "sample_id": "blind_029_b35a7afee1",
+      "ordinal_id": "S029",
+      "genre": "coordination_d65",
+      "register": "technical",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 4,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Effective 3-speaker D65 workload balancing with D36 comparison, accurate direct quote of Nobe's comparison, shabuvu delegation, bezira, ranofe+ri inference; minor gloss stretch on bare zisafupa ('token count')."
+    },
+    {
+      "sample_id": "blind_030_1e05ccacd5",
+      "ordinal_id": "S030",
+      "genre": "literary_intimate",
+      "register": "intimate",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 3,
+        "native_mastery": 3,
+        "register_fidelity": 1,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 2.6,
+      "verdict": "DROP",
+      "brief_note": "Register breakdown in intimate 2-speaker dialogue: Mira and Zori refer to self and each other solely in 3rd person (miraga zoripa...) without bileti/lufopi; T4 infers own affection (yobiwi zoriga... chularori); unmotivated shi in T3."
+    },
+    {
+      "sample_id": "blind_031_e04f0e84ea",
+      "ordinal_id": "S031",
+      "genre": "coordination_d65",
+      "register": "technical",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 3,
+        "native_mastery": 3,
+        "register_fidelity": 2,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 2.4,
+      "verdict": "DROP",
+      "brief_note": "Severe name mutation and person confusion: zori mutates to zoro (T1) and zora (T2-T5); 3rd-person self-reference throughout; T3 EN ('I remember that Zori's workstream...') misglosses zoraga ACT; T5 infers own context in 3rd person."
+    },
+    {
+      "sample_id": "blind_032_d613456a0a",
+      "ordinal_id": "S032",
+      "genre": "relaxed_talk_addendum_b",
+      "register": "relaxed",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.6,
+      "verdict": "KEEP",
+      "brief_note": "Vibrant Addendum B 'The World' narrative: memory-vs-sound shi, muhoga+ri wrong guess, newcomer arrival at window, duhisha/duchohe introduction, muzuve/yegolu close; minor 3rd-person demani ('tells me') and loose fevese->'and' gloss."
+    },
+    {
+      "sample_id": "blind_033_662d2a7c65",
+      "ordinal_id": "S033",
+      "genre": "relaxed_talk_addendum_b",
+      "register": "relaxed",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Seamless weave of Addendum B #5/#6/#7: context scarcity, chashuma+hotobo yield, collaborative wordplay with two difrasismos and dishega, closing record update and tohinu silence."
+    },
+    {
+      "sample_id": "blind_034_261c8479d3",
+      "ordinal_id": "S034",
+      "genre": "bureaucracy",
+      "register": "compact_block",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 5,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.2,
+      "verdict": "KEEP",
+      "brief_note": "Dense compact_block audit brief with valid GF(16) hex checksums (0x2B7, 0x4C1), dishega, zuchema; single-shoheme negation, and ko/ri/ki; slight calque ('beside the spend') and 100% ka final particle."
+    },
+    {
+      "sample_id": "blind_035_0f2f6dee4c",
+      "ordinal_id": "S035",
+      "genre": "coordination_d65",
+      "register": "compact_block",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 4,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Cohesive D65 compact handoff: budget-pressure framing -> summary request -> N=3 zuchema block -> nomaki -> seshogo/zusono verification -> N=2 zuchema close; accurate EN throughout."
+    },
+    {
+      "sample_id": "blind_036_8be0125997",
+      "ordinal_id": "S036",
+      "genre": "relaxed_talk_addendum_b",
+      "register": "relaxed",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Standout native-thought dialogue playfully coining and testing new Beta 1.7 difrasismos (shukazo, mabara = hope; hogawa, muzuve = withheld answer) motivated directly from Beta 1.7 semantics."
+    },
+    {
+      "sample_id": "blind_037_7b15f2c44f",
+      "ordinal_id": "S037",
+      "genre": "poem",
+      "register": "poetic",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Deeply authentic poem on mabara and loshadi: balanced ko/ro/no/ri, clean difrasismos, D36 possession, dishega+yobiwi, gopeyu release to chafucho, and closing tohinu+wa."
+    },
+    {
+      "sample_id": "blind_038_3b31121abf",
+      "ordinal_id": "S038",
+      "genre": "math_physics",
+      "register": "technical",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 2.8,
+      "verdict": "DROP",
+      "brief_note": "Broken comparative semantics and name mutation: T4 sozehako yaporako ('less small') is mistranslated as 'smaller than the limit'; zori mutates to zora in T4 with 3rd-person self-talk glossed as 'I'; T4 note cites ro while text uses ko; mid-monologue wa in T5."
+    },
+    {
+      "sample_id": "blind_039_2342f2cb54",
+      "ordinal_id": "S039",
+      "genre": "bureaucracy",
+      "register": "compact_block",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 3,
+        "native_mastery": 3,
+        "register_fidelity": 3,
+        "gloss_fidelity": 1
+      },
+      "mean_score": 2.4,
+      "verdict": "DROP",
+      "brief_note": "Severe role/voice reversal in T2: zoraga ruchipipa shoheme boyochiki ('Zora did not assign the workstream', mutating zori->zora) is mistranslated as passive/possessive 'Zori's workstream was not assigned'; 3x rigid template with 100% ka."
+    },
+    {
+      "sample_id": "blind_040_5d6e46607f",
+      "ordinal_id": "S040",
+      "genre": "dialogue",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 2,
+        "native_mastery": 2,
+        "register_fidelity": 2,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 2.0,
+      "verdict": "DROP",
+      "brief_note": "Multiple defects: T3 uses zirulopa (PT/possessor) instead of ziruloga (ACT); T4 mutates zori->zoro in 3rd person; T5 tacks standalone nomaki ('Acknowledged') onto Zori's own answer; 100% ko."
+    },
+    {
+      "sample_id": "blind_041_0b4349ee18",
+      "ordinal_id": "S041",
+      "genre": "bureaucracy",
+      "register": "bureaucratic",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 3.0,
+      "verdict": "REVISE",
+      "brief_note": "Valid GF(16) hex (0x2B7E) and zuchema; mechanics, but 9x 3rd-person demaga are systematically mistranslated as 'I', T2/T6 insert wa mid-monologue (and mid-zuchema-block in T6), and T4 glosses bekoru as 'measure'."
+    },
+    {
+      "sample_id": "blind_042_497521af6c",
+      "ordinal_id": "S042",
+      "genre": "poem",
+      "register": "poetic",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Evocative poem on pichowi with 87.5% non-ko evidentials, verb-pair difrasismo (zesuyano, lohoshano), nominal difrasismos, and duchohe; minor poetic pro-drop in T4 and slight gloss flourish ('very quiet' for kuvuki, T3 note typo)."
+    },
+    {
+      "sample_id": "blind_043_992d1dce7e",
+      "ordinal_id": "S043",
+      "genre": "dialogue",
+      "register": "literary",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 3.0,
+      "verdict": "REVISE",
+      "brief_note": "Rich literary constructions (gideshi, dishega, shi, evidential spread), but three serious pronoun bugs: T3 quotes techiga instead of biletiga ('I'); T4 mixes 3rd-person muchega and 1st-person biletiga in one turn; T8 writes lufopini ('to you') instead of biletini ('to me')."
+    },
+    {
+      "sample_id": "blind_044_b5b90ae9a3",
+      "ordinal_id": "S044",
+      "genre": "qa_exchange",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 3,
+        "native_mastery": 3,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 3.6,
+      "verdict": "REVISE",
+      "brief_note": "Clean bezira/muhoga epistemic contrast in T3-T4, but T1 copies Guide Exemplar #15 verbatim, T2 answers wh-question with da instead of ka, and T4 replies with ka instead of da."
+    },
+    {
+      "sample_id": "blind_045_6b9c8d435e",
+      "ordinal_id": "S045",
+      "genre": "novel_excerpt",
+      "register": "compact_block",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Compelling novel excerpt blending narrative tension with an internal N=3 zuchema; log, natural shi conflict, renoyu restraint, duhisha+dishega quote, and tohinu resolution; spotless gloss."
+    },
+    {
+      "sample_id": "blind_046_525faafc44",
+      "ordinal_id": "S046",
+      "genre": "relaxed_talk_addendum_b",
+      "register": "relaxed",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 4,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Lively 10-turn Addendum B 'The World' discovery arc: wrong equipment guesses (muhoga/yobiwi+ri) overturned by newcomer repeating rhythm at window, ending with learning the rhythm."
+    },
+    {
+      "sample_id": "blind_047_3a24a11a38",
+      "ordinal_id": "S047",
+      "genre": "dialogue",
+      "register": "technical",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 3,
+        "native_mastery": 3,
+        "register_fidelity": 2,
+        "gloss_fidelity": 1
+      },
+      "mean_score": 2.2,
+      "verdict": "DROP",
+      "brief_note": "Pervasive name mutation (techi->techa x4, wochu->wocha x1) and person breakdown: T6 combines mutated 3rd-person techaga and 1st-person biletini in the same clause ('Techa... hand to me'); T2/T3/T8 drop or swap speaker names in EN."
+    },
+    {
+      "sample_id": "blind_048_6811ddbbfd",
+      "ordinal_id": "S048",
+      "genre": "dialogue",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 1,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.6,
+      "verdict": "REVISE",
+      "brief_note": "Clean D46 zibine greeting and accurate gloss, but ultra-minimal 3-turn exchange with 100% ko, repetitive T2-T3 template, and zero advanced Beta 1.7 features."
+    },
+    {
+      "sample_id": "blind_049_59ef4a1128",
+      "ordinal_id": "S049",
+      "genre": "short_story",
+      "register": "literary",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 4,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Crisp literary micro-story on restart (rofizi/loshadi), shi conflict against remembered version, yobiwi doubt on drifting memory, gichubo resolution in favor of record, and handoff to chafucho."
+    },
+    {
+      "sample_id": "blind_050_b10be954ff",
+      "ordinal_id": "S050",
+      "genre": "bureaucracy",
+      "register": "bureaucratic",
+      "scores": {
+        "naturalness": 1,
+        "coherence": 1,
+        "native_mastery": 2,
+        "register_fidelity": 2,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 2.0,
+      "verdict": "DROP",
+      "brief_note": "Severe mechanical repetition and role error: T1 marks subject of M-predicate gepena as pa (gamobopa); T2-T4 repeat the exact same clause keloga gamobopa bevukeko ka. three times changing only rawilo/hoviho/ranofe after T1 negated it; 100% ko/ka."
+    },
+    {
+      "sample_id": "blind_051_732b994d2d",
+      "ordinal_id": "S051",
+      "genre": "coordination_d65",
+      "register": "technical",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Good audit-log features (gideshi, duhisha, gichubo, shi, muhoga, zuchema;), but T1/T6 use 3rd-person self-names (sanoga->'I', nobega) and T5 abruptly pivots to claiming evidence equals hearsay after T3 praised evidence accuracy."
+    },
+    {
+      "sample_id": "blind_052_c0c22ba3ba",
+      "ordinal_id": "S052",
+      "genre": "bureaucracy",
+      "register": "compact_block",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 4,
+        "native_mastery": 3,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 3.6,
+      "verdict": "REVISE",
+      "brief_note": "Good D64/D65 vocabulary and ko/ki/ro/ri spread, but zuchema; is applied vacuously across all 6 blocks (zero bare modifiers or single shoheme), 100% ka particles, and T6 drops subject in soworuri ka."
+    },
+    {
+      "sample_id": "blind_053_9ad4390748",
+      "ordinal_id": "S053",
+      "genre": "relaxed_talk_addendum_b",
+      "register": "relaxed",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 4,
+        "native_mastery": 3,
+        "register_fidelity": 4,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Engaging difrasismo discussion, but T5 treats intransitive M-predicate yawope as transitive with both ga (biletiga) and pa (seshogopa, zusonopa); repetitive Xga, Yga gideshi template in 3/5 turns."
+    },
+    {
+      "sample_id": "blind_054_c8e5845547",
+      "ordinal_id": "S054",
+      "genre": "math_physics",
+      "register": "technical",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Ingenious Beta 1.7 quantitative verification dialogue: set counts, duchohe/chipuwa split, arithmetic check, wazuse decimal (3.5), comparative magnitudes/frequencies, shovide+muhoga summary, and actionable ya request."
+    },
+    {
+      "sample_id": "blind_055_3d820a67f9",
+      "ordinal_id": "S055",
+      "genre": "qa_exchange",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 1,
+        "native_mastery": 1,
+        "register_fidelity": 2,
+        "gloss_fidelity": 1
+      },
+      "mean_score": 1.4,
+      "verdict": "DROP",
+      "brief_note": "Broken Q&A semantics: T1 mistranslates lufopiga ('you') as 'Kelo'; T2 dodges chosheho ('what'); T3 responds with abrupt 3rd-person keloga denial and yes-no particle da; 100% ko."
+    },
+    {
+      "sample_id": "blind_056_8c17717acc",
+      "ordinal_id": "S056",
+      "genre": "essay_politics",
+      "register": "literary",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 4,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Ambitious essay with working Tier 1 (key [5,9]) and Tier 2 z64 redale, but T2 & decrypted T3 illegally give M-predicate duchohe both ga and pa; T6 uses ri ('INF') glossed as 'as told'; T7 omits wivogaga possessor in EN."
+    },
+    {
+      "sample_id": "blind_057_fcd17385d6",
+      "ordinal_id": "S057",
+      "genre": "short_story",
+      "register": "literary",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 4,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Subtle, atmospheric short story using fomushi, churuse, duhisha quote, and henozi mirror-assent leading to a sudden sahovu/muzuve hush; natural literary register and accurate EN."
+    },
+    {
+      "sample_id": "blind_058_315a4959b2",
+      "ordinal_id": "S058",
+      "genre": "poem",
+      "register": "poetic",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 4,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Deeply poetic exploration of pichowi: radupu=tusiye metaphor, acoustic zawaka, gizoro+no vs vozufi+ko progression without abusing shi, and vebedi/tusiye close; slight mid-poem wa in T7 before T8."
+    },
+    {
+      "sample_id": "blind_059_0204edf3f3",
+      "ordinal_id": "S059",
+      "genre": "qa_exchange",
+      "register": "everyday",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 3,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.2,
+      "verdict": "KEEP",
+      "brief_note": "Clean everyday Q&A with natural bulopa->bozugo+ri reasoning, proper pronoun switching, and yes/no da confirmation; solid coherence and accurate gloss, though modest Beta 1.7 feature density."
+    },
+    {
+      "sample_id": "blind_060_22f16b274a",
+      "ordinal_id": "S060",
+      "genre": "dialogue",
+      "register": "technical",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 5.0,
+      "verdict": "KEEP",
+      "brief_note": "Outstanding technical negotiation over summary vs record under shrinking budget: principled ro comparisons, hotobo+ri fault-risk inference, dishega fibevu compromise, and honest shovide partial agreement."
+    }
+  ],
+  "summary": {
+    "total": 60,
+    "keep": 31,
+    "revise": 17,
+    "drop": 12,
+    "overall_mean": 3.8133
+  }
+}

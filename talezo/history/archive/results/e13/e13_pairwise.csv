@@ -1,0 +1,4 @@
+pair,delta_acc_ci95,delta_ir_pen_ci95,delta_dur_s
+repeated_twice - single_shielded,"+0.0444 [+0.0106, +0.0794]","-1.772 [-2.068, -1.478]",0.679
+distinct_pair - single_shielded,"+0.2478 [+0.2122, +0.2833]","-0.499 [-0.817, -0.171]",0.680
+distinct_pair - repeated_twice,"+0.2033 [+0.1683, +0.2372]","+1.273 [+1.060, +1.492]",0.001

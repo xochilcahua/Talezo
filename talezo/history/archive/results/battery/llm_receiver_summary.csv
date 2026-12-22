@@ -1,0 +1,2 @@
+n,llm_exact,llm_tok_acc,llm_root_acc,llm_role_acc,llm_source_acc,llm_particle_acc
+100,0.04,0.2831,0.5001,0.7623,0.0372,0.4944

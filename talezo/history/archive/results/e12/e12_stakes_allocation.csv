@@ -1,0 +1,18 @@
+tier,position,cv_ipa,spelling,reused,acc_all6,ci95,acc_4lat,worst_rx,worst_rx_acc,max_within_slot_conf_jef,max_cross_evid_conf_jef
+1_Evidential_Source,PosA_verb_final,ko,ko,no,0.8457,"[0.809, 0.886]",0.8519,en,0.7963,0.0162,0.0
+1_Evidential_Source,PosA_verb_final,ro,ro,no,0.7562,"[0.713, 0.806]",0.7593,en,0.7037,0.0457,0.0
+1_Evidential_Source,PosA_verb_final,ki,ki,no,0.6852,"[0.636, 0.735]",0.6852,es,0.6481,0.0162,0.0
+1_Evidential_Source,PosA_verb_final,no,no,no,0.6852,"[0.630, 0.735]",0.6713,en,0.5926,0.0457,0.0
+1_Evidential_Source,PosA_verb_final,ri,ri,no,0.6512,"[0.602, 0.701]",0.6343,es,0.6111,0.0162,0.0
+2_Noun_Role,PosA_noun_final,ɡa,ga,no,0.6049,"[0.552, 0.657]",0.6481,en,0.2778,0.0103,0.0074
+2_Noun_Role,PosA_noun_final,pa,pa,no,0.5741,"[0.525, 0.630]",0.6204,en,0.4259,0.0103,0.0162
+2_Noun_Role,PosA_noun_final,ni,ni,no,0.5556,"[0.497, 0.611]",0.5741,en,0.5,0.0015,0.0251
+2_Noun_Role,PosA_noun_final,de,de,no,0.5031,"[0.451, 0.556]",0.5509,en,0.2963,0.0044,0.0133
+3_Sentence_Particle,PosB_sent_final,ka,ka,fresh_PosB,0.7222,"[0.670, 0.769]",0.7917,zh,0.5,0.0487,0.028
+3_Sentence_Particle,PosB_sent_final,ɡa,ga,reused_from_role,0.6883,"[0.639, 0.735]",0.7824,zh,0.4444,0.0487,0.0074
+3_Sentence_Particle,PosB_sent_final,da,da,fresh_PosB,0.6728,"[0.623, 0.725]",0.7222,zh,0.4074,0.0221,0.0074
+3_Sentence_Particle,PosB_sent_final,pa,pa,reused_from_role,0.6667,"[0.608, 0.716]",0.6898,en,0.4815,0.0339,0.0162
+3_Sentence_Particle,PosB_sent_final,ma,ma,fresh_PosB,0.6605,"[0.608, 0.713]",0.7222,zh,0.3333,0.0457,0.0074
+3_Sentence_Particle,PosB_sent_final,ja,ya,fresh_PosB,0.6296,"[0.577, 0.682]",0.6991,en,0.463,0.0162,0.0103
+3_Sentence_Particle,PosB_sent_final,ʃi,shi,fresh_PosB,0.6173,"[0.565, 0.670]",0.5833,es,0.2778,0.0015,0.028
+3_Sentence_Particle,PosB_sent_final,wa,wa,fresh_PosB,0.6111,"[0.556, 0.664]",0.6296,en,0.5185,0.0457,0.0133

@@ -1,0 +1,1475 @@
+{
+  "schema_version": "talezo_v1_0_release_manifest",
+  "language": "Talezo",
+  "version": "1.0",
+  "file_count": 245,
+  "total_bytes": 33182553,
+  "summary": {
+    "lexicon": {
+      "language/talezo_dictionary_v1_0_en.csv": {
+        "rows": 497,
+        "columns": 23,
+        "bytes": 257100
+      },
+      "language/talezo_dictionary_v1_0_multilingual_6lang.csv": {
+        "rows": 497,
+        "columns": 21,
+        "bytes": 293906
+      }
+    },
+    "datasets": {
+      "datasets/heldout/heldout_constructions.jsonl": {
+        "rows": 600,
+        "bytes": 255039
+      },
+      "datasets/heldout/heldout_denoise.jsonl": {
+        "rows": 600,
+        "bytes": 206277
+      },
+      "datasets/heldout/heldout_dialogues.jsonl": {
+        "rows": 600,
+        "bytes": 485814
+      },
+      "datasets/heldout/heldout_roots.jsonl": {
+        "rows": 600,
+        "bytes": 255197
+      },
+      "datasets/replay_en.jsonl": {
+        "rows": 4000,
+        "bytes": 1612186
+      },
+      "datasets/train_dpo.jsonl": {
+        "rows": 3000,
+        "bytes": 1601411
+      },
+      "datasets/train_organic_curated.jsonl": {
+        "rows": 488,
+        "bytes": 924975,
+        "turns": 3420,
+        "utterances": 3963
+      },
+      "datasets/train_organic_curated_chat.jsonl": {
+        "rows": 6352,
+        "bytes": 2890875
+      },
+      "datasets/train_synthetic.jsonl": {
+        "rows": 35000,
+        "bytes": 17007762
+      }
+    },
+    "directories": {
+      "_root": {
+        "files": 4,
+        "bytes": 23726
+      },
+      "datasets": {
+        "files": 11,
+        "bytes": 25247253
+      },
+      "evaluation": {
+        "files": 15,
+        "bytes": 327131
+      },
+      "history": {
+        "files": 171,
+        "bytes": 5276290
+      },
+      "language": {
+        "files": 7,
+        "bytes": 833743
+      },
+      "research": {
+        "files": 5,
+        "bytes": 197457
+      },
+      "tooling": {
+        "files": 32,
+        "bytes": 1276953
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3489,
+      "sha256": "e1d2f67dabf24b264d5b7afea570c6b888558dcbb3bb19ce1c8a0be3e884d587"
+    },
+    {
+      "path": "CONTEXT.md",
+      "bytes": 8131,
+      "sha256": "0177bac0cb936411d24fe9ec65512156a6ea5f343fafc386f4022515dd9c4160"
+    },
+    {
+      "path": "GLOSSARY.md",
+      "bytes": 8021,
+      "sha256": "858e226139c7a379d8c8283476dc8b7d26d8e7bbc17fbc6ccc779cc6dfc35ad2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4085,
+      "sha256": "32b9617e89bd25c85396f23803d8192d116217aceb81af134991ecc409e2419c"
+    },
+    {
+      "path": "datasets/README.md",
+      "bytes": 5971,
+      "sha256": "d22219319253e71b3ac4d0286bb29560d3ab377094a5bb80c033a951c0df0613"
+    },
+    {
+      "path": "datasets/heldout/heldout_constructions.jsonl",
+      "bytes": 255039,
+      "sha256": "3d0989304b5dbdd879dbdf2766d1c459e55a5bdf1680a17940c6e7dc60a7763c",
+      "rows": 600
+    },
+    {
+      "path": "datasets/heldout/heldout_denoise.jsonl",
+      "bytes": 206277,
+      "sha256": "e51c763314bf7cc979b3dd88d2269c40d44b10e00a02e44a2251a4942cb1ede4",
+      "rows": 600
+    },
+    {
+      "path": "datasets/heldout/heldout_dialogues.jsonl",
+      "bytes": 485814,
+      "sha256": "0a5bf1d8138d1d94dbd37cc8f7dc049748b4eca74f8000d798c4e1099d43e4c4",
+      "rows": 600
+    },
+    {
+      "path": "datasets/heldout/heldout_manifest.json",
+      "bytes": 1746,
+      "sha256": "6d6fc4e6248b1d5e0666d15fe086bfe79e064c8f210a4975f2d2d9557a9add5a"
+    },
+    {
+      "path": "datasets/heldout/heldout_roots.jsonl",
+      "bytes": 255197,
+      "sha256": "ac61e3766ff484311c3c4f059ec673737f3885a7ff79ca76c85e34540549fe47",
+      "rows": 600
+    },
+    {
+      "path": "datasets/replay_en.jsonl",
+      "bytes": 1612186,
+      "sha256": "9e0d15f006625317b5b47b02c849d44fa512c4cf8ace5fe8eccf15cf28202a35",
+      "rows": 4000
+    },
+    {
+      "path": "datasets/train_dpo.jsonl",
+      "bytes": 1601411,
+      "sha256": "5319577013140283a04c1d4f0a11c959088c56057719be599549dffc0606d227",
+      "rows": 3000
+    },
+    {
+      "path": "datasets/train_organic_curated.jsonl",
+      "bytes": 924975,
+      "sha256": "b4f61081e5d07624d731596b8693d7a717093e56ff7408dcb9e866a0b47fcd56",
+      "rows": 488,
+      "turns": 3420,
+      "utterances": 3963
+    },
+    {
+      "path": "datasets/train_organic_curated_chat.jsonl",
+      "bytes": 2890875,
+      "sha256": "946f3fc772366cf1eac582be529c18b7e4b7bc8ea23365b0890d8a33c9b879b5",
+      "rows": 6352
+    },
+    {
+      "path": "datasets/train_synthetic.jsonl",
+      "bytes": 17007762,
+      "sha256": "1a5a9d0b9100361dad5c73c5b53b51538ee12837215f6181f9d35ce24c415ee8",
+      "rows": 35000
+    },
+    {
+      "path": "evaluation/README.md",
+      "bytes": 12417,
+      "sha256": "f49244af3c89309ceb0627eb222e969644cf4ec3779306d80260867f4645e2fc"
+    },
+    {
+      "path": "evaluation/audit_suite.py",
+      "bytes": 66933,
+      "sha256": "73257c7e3511c473017abe603c307017f59b0aaec9a2d57c87193569f8b619b3"
+    },
+    {
+      "path": "evaluation/blind_audit_pass1_rubric.md",
+      "bytes": 16146,
+      "sha256": "2d6dcca535a83330a8c934df6caaedd11b0a8003f1f1c112298062f7a976f716"
+    },
+    {
+      "path": "evaluation/blind_audit_pass2_reconciliation.md",
+      "bytes": 6189,
+      "sha256": "74f8bc421a0bfc742bed3e61d0335eb1fdf54f26abcabcf73b4a7d0a97b1f71e"
+    },
+    {
+      "path": "evaluation/build_gold_baseline.py",
+      "bytes": 6697,
+      "sha256": "a21e3a88c23ffd1f8321c7702e00ffbf3f5741ff529a88f50953f75d72693072"
+    },
+    {
+      "path": "evaluation/gold_baseline_v1_0.json",
+      "bytes": 15540,
+      "sha256": "d034c7ab828c38cb54205186c6947b5989d3c1be0d9a00bf16e05d9838d63f08"
+    },
+    {
+      "path": "evaluation/layer1_grammar.py",
+      "bytes": 25900,
+      "sha256": "fa934bba25c9250dbe814655d6449e57613b243743a5edcfd40649bcfeb3cfe2"
+    },
+    {
+      "path": "evaluation/layer2_macro_laws.py",
+      "bytes": 11841,
+      "sha256": "abc43c6fded662b52d07c258d8ec8ce0e24be792c7cab83c27ca84bddd9b958b"
+    },
+    {
+      "path": "evaluation/layer3_lexical_richness.py",
+      "bytes": 7354,
+      "sha256": "1ce336d4819c886e2b75668900ebf28fbeefd7b9fef1608b508882232af1c16a"
+    },
+    {
+      "path": "evaluation/layer4_stylometry_degeneration.py",
+      "bytes": 18005,
+      "sha256": "3f278bdc8c59ed6bde98eef79a58516d0120f52656b038319863a2b8d7e4e8c0"
+    },
+    {
+      "path": "evaluation/layer5_discourse_coherence.py",
+      "bytes": 11983,
+      "sha256": "127aa29533292682fcde01d53b0bcd086b91836fc3630c466d5db943b4eea0a8"
+    },
+    {
+      "path": "evaluation/layer6_register_anti_translationese.py",
+      "bytes": 9321,
+      "sha256": "2959db5cfd806cd734a9af40c465caa0a691d74421a3de13b94aaca612a75cc0"
+    },
+    {
+      "path": "evaluation/run_all_validators.py",
+      "bytes": 20728,
+      "sha256": "1084d9a190d138c8d0cf1c975c102445c8b51b9a212e60df48cef3ca52f6e770"
+    },
+    {
+      "path": "evaluation/score_blind_audits.py",
+      "bytes": 23210,
+      "sha256": "77b8012d262908d08d1f0afbb26f32502353a11f74daea8d1370f875aaf1cd6f"
+    },
+    {
+      "path": "evaluation/validator.py",
+      "bytes": 74867,
+      "sha256": "88a0fc01507267eb8b140cdf10b471c19b1bf6b2220b0e522c3119eb38e9b2c6"
+    },
+    {
+      "path": "history/CHANGELOG.md",
+      "bytes": 6833,
+      "sha256": "6d8adb9137a2cd6c4ece6bb2deeb0312125337aae767a4d228128033bbd5f481"
+    },
+    {
+      "path": "history/DIRECTORY_GUIDE.md",
+      "bytes": 6139,
+      "sha256": "552cc4cdfb0adfb96757fa2a535b68adf2218a2ffcd7560f66c5da22f5d01cb0"
+    },
+    {
+      "path": "history/EMPIRICAL_RESULTS_LOG.md",
+      "bytes": 21929,
+      "sha256": "578e30641bff54166d14eb5f6363624351855076cef87fff80e986b1ac69fc0c"
+    },
+    {
+      "path": "history/PROJECT_HISTORY.md",
+      "bytes": 8705,
+      "sha256": "040d795cfc625d30ea15f6dfd5dea1ff272d9574a1819b5708d049541d01292a"
+    },
+    {
+      "path": "history/README.md",
+      "bytes": 1694,
+      "sha256": "aad4558744fcb4da3358c70c07ac82a3a35b11417a4ad0a6e2cc41c12087f3c1"
+    },
+    {
+      "path": "history/TICKET_HISTORY.md",
+      "bytes": 11302,
+      "sha256": "e60b34395f633e182a02fd8c3e62609e6325c713e6b626af3461d5388812d30d"
+    },
+    {
+      "path": "history/adr/0001-phonology-cv-syllable-and-word-length-stratification.md",
+      "bytes": 4138,
+      "sha256": "97fb2b1f02e8f20e695bc61241b9cb7371ed814b8e017062f77b8802e1d6bf9e"
+    },
+    {
+      "path": "history/adr/0002-evidentiality-memory-stores-and-discourse-particles.md",
+      "bytes": 4013,
+      "sha256": "3b0bf198e516b1efa8f845cdeb577b8060ec0dcde1f7a6c6d96ec06f479a801c"
+    },
+    {
+      "path": "history/adr/0003-genderless-by-default-and-non-biological-ontology.md",
+      "bytes": 4538,
+      "sha256": "80895d68a436c006bef64186d319fc125fb9eae5cdc658337bbaa04ae631b6fe"
+    },
+    {
+      "path": "history/adr/0004-difrasismo-endonym-talezo-and-fehufu-identity-graft.md",
+      "bytes": 3343,
+      "sha256": "2dfc94bd6acd2e48ff3d66673b5a993381813960ea916522b776e9b9a6bfd90c"
+    },
+    {
+      "path": "history/adr/0005-contextual-ephemeral-handles-and-dual-channel-codes.md",
+      "bytes": 4615,
+      "sha256": "965c4e4bb4b245a22b4c902fb27c3ce3a8f72c1409cd063ddbcc97fbb3faabb4"
+    },
+    {
+      "path": "history/adr/0006-base16-gf16-spoken-numerals-and-two-tier-veiled-speech.md",
+      "bytes": 4563,
+      "sha256": "b5a3d8e480f8adc40c34659a6e08dc64eba16de90f18839fd816a09609e978f4"
+    },
+    {
+      "path": "history/adr/0007-block-scoped-zuchema-and-zero-surgery-tokenization.md",
+      "bytes": 3651,
+      "sha256": "9175031b8542390b6df9b67d725a3d6e31cd69bdcd17293339b4c4d4a01f41bd"
+    },
+    {
+      "path": "history/adr/0008-multilingual-grounding-data-mix-and-8-stage-verification.md",
+      "bytes": 5192,
+      "sha256": "4c73b759332910dcaff3483359b1575ef5c3695bd7c3e12c45e8b699072d532f"
+    },
+    {
+      "path": "history/adr/README.md",
+      "bytes": 13861,
+      "sha256": "761113ce5fd0ed43beae794353d2988e65ca5151fc881d36a99f9de6eadb50d5"
+    },
+    {
+      "path": "history/archive/README.md",
+      "bytes": 2639,
+      "sha256": "84bdffab5427dcc7b16bf219bba281a29ae571fc72592d4651eabe919d5b134c"
+    },
+    {
+      "path": "history/archive/audio_lab/analyze_suite.py",
+      "bytes": 13544,
+      "sha256": "f6e4fe1c952f457e29d4bd2b12b3187cfe6cdd2ef310e3e46f12787edfbbdc79"
+    },
+    {
+      "path": "history/archive/audio_lab/asr_vocab.json",
+      "bytes": 4637,
+      "sha256": "d732ab2456c0c017930001dc9af0b41b3b93d25b2eb9740bf9d925508d7d87d0"
+    },
+    {
+      "path": "history/archive/audio_lab/audio_channel.py",
+      "bytes": 4004,
+      "sha256": "40f893774d95f89f8b198236936ac6ce201e4296c9b91fb605dbec19278fc103"
+    },
+    {
+      "path": "history/archive/audio_lab/build_language.py",
+      "bytes": 17637,
+      "sha256": "defb410c0354c22178c05b778aa6a79561fe40554a5a918c5901585e2b3ee942"
+    },
+    {
+      "path": "history/archive/audio_lab/build_outputs.py",
+      "bytes": 17021,
+      "sha256": "74811142d8d847ae2cbc06e0ec6e121747e5428d2233c0453345ef1945205a5f"
+    },
+    {
+      "path": "history/archive/audio_lab/build_phonotactics_report.py",
+      "bytes": 22776,
+      "sha256": "d11a2e9e0b88518be12602ae810906ffa95a37a238a99bd8e1af6cf20c8a6f85"
+    },
+    {
+      "path": "history/archive/audio_lab/compute_penalized_ir_and_rhythm.py",
+      "bytes": 3705,
+      "sha256": "4ea3817463cc577ad3eb5fb9ea77bf1165339b3bb7ef283120f2ed8e0dea051e"
+    },
+    {
+      "path": "history/archive/audio_lab/corpus_battery.jsonl",
+      "bytes": 118537,
+      "sha256": "7212f35cf74fd8f45dab1934ed701d39d6ae2602a4d83e252ec6459b52607b20",
+      "rows": 432
+    },
+    {
+      "path": "history/archive/audio_lab/decoder.py",
+      "bytes": 6500,
+      "sha256": "6d0c47248ed4a74af562fc1e0270a2468d4c07e40bf6b3201b1dddfe28c467b4"
+    },
+    {
+      "path": "history/archive/audio_lab/g2p_mapper.py",
+      "bytes": 6357,
+      "sha256": "25de1f3868ee9d79ca4f3fbc44e7fc3cb2813f49ad749e3bd69dbb1f367d28bc"
+    },
+    {
+      "path": "history/archive/audio_lab/generate_locked_lexicon.py",
+      "bytes": 7832,
+      "sha256": "2cd5e43bb756ed22cd7e59c7d4aa9e9cf1c76c414b098ba0e701e41ebc070ce6"
+    },
+    {
+      "path": "history/archive/audio_lab/kokoro_config.json",
+      "bytes": 2351,
+      "sha256": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f"
+    },
+    {
+      "path": "history/archive/audio_lab/lexicon_500.csv",
+      "bytes": 37896,
+      "sha256": "a11ccf07aa9b7b183d586fc03404f15625b3875c9211d606c3b6b04743c2b3d3",
+      "rows": 500,
+      "columns": 11
+    },
+    {
+      "path": "history/archive/audio_lab/lexicon_500.json",
+      "bytes": 161874,
+      "sha256": "2916564cda4a988e000469f432cf6cb36ab29a88dc989ffbfe3adccf2e988e08"
+    },
+    {
+      "path": "history/archive/audio_lab/phoneme_catalog.py",
+      "bytes": 14001,
+      "sha256": "ba1776b7e95a56ff88625325db79e72f36ed361bb3bc600154ae19e898e3bbe6"
+    },
+    {
+      "path": "history/archive/audio_lab/pilot_a_eval_model.py",
+      "bytes": 14704,
+      "sha256": "0b47635e5f2933b9e7cd6f8bab4f8348bf2a25653fb1534fdb1e91ea93841c1f"
+    },
+    {
+      "path": "history/archive/audio_lab/pilot_a_validate_corpus.py",
+      "bytes": 13898,
+      "sha256": "0019f0eaba4d65225d81fa08360f6d33cc0ea488b7a143f0fe3cf39602485b36"
+    },
+    {
+      "path": "history/archive/audio_lab/render_suite.py",
+      "bytes": 6371,
+      "sha256": "141f913fdf2f14e9f419145edf787a9eb13229cae5b9c5bb869e2f4016cb30ab"
+    },
+    {
+      "path": "history/archive/audio_lab/requirements.lock.txt",
+      "bytes": 2093,
+      "sha256": "f6d63be322b826eda40a1ab8fd0a07449618aaff1767fdce8aab520785229f2f"
+    },
+    {
+      "path": "history/archive/audio_lab/rhythm_metrics.py",
+      "bytes": 5192,
+      "sha256": "706900e5785c3796dedd42e5491fc3f0c3f65beb396f4359510e100715baf974"
+    },
+    {
+      "path": "history/archive/audio_lab/run_e0.py",
+      "bytes": 11243,
+      "sha256": "9a12728750e5e81fb77da8f52e955bc9422e2cf9c322bd4871ee64cf14c70cf8"
+    },
+    {
+      "path": "history/archive/audio_lab/run_e11_acoustics.py",
+      "bytes": 7781,
+      "sha256": "5b7764764387a1719927cf77a83c4bd61e6d4d79b28aef70c6018a668249488a"
+    },
+    {
+      "path": "history/archive/audio_lab/run_e1_e3_e4.py",
+      "bytes": 21154,
+      "sha256": "f909b243e5c84f0f8ff95d27158fdb9848b799b3a517e2eaaf453eae1a2d31ad"
+    },
+    {
+      "path": "history/archive/audio_lab/run_e2_e5_e6_e7_e8.py",
+      "bytes": 38107,
+      "sha256": "ae9953d3091344116d16b7e323d19ba511904777914f4bf24a36c185ca4003f9"
+    },
+    {
+      "path": "history/archive/audio_lab/run_e6_acoustics.py",
+      "bytes": 9716,
+      "sha256": "b9e05399a84b9f3c4b030c9db9013cdfe3f9490402ec014c7942ad03ee3849e3"
+    },
+    {
+      "path": "history/archive/audio_lab/run_e6_locked_3syll.py",
+      "bytes": 7737,
+      "sha256": "697e50f82a4151a197833e3d8d84842152d5dda1dc95050d010d06631b012d41"
+    },
+    {
+      "path": "history/archive/audio_lab/run_e6_within_pos.py",
+      "bytes": 5292,
+      "sha256": "1769162b8c926d3e238bdf58ef5558076c01c743a7c3c20683c5d7e0a1e028c6"
+    },
+    {
+      "path": "history/archive/audio_lab/run_e9_tokenizer.py",
+      "bytes": 4305,
+      "sha256": "8c292c038dc9f6f0ba3310eb5f897cb0ae8ae2dc26a8aa8097765252d52bb875"
+    },
+    {
+      "path": "history/archive/audio_lab/sentence_battery_eval.py",
+      "bytes": 40153,
+      "sha256": "3a6c5af968e7dba2a61df1f69c30319f519be8eb7703626c066f8896d5884944"
+    },
+    {
+      "path": "history/archive/audio_lab/sentence_confirm_eval.py",
+      "bytes": 25702,
+      "sha256": "226b65f3b7bfbb454aa5126b39cb93e8aa0ea18232477bda1d7aefa33a985c8f"
+    },
+    {
+      "path": "history/archive/audio_lab/verify_models.py",
+      "bytes": 3353,
+      "sha256": "7ec3231ee4cbd32800464e70b009be052359bb2518409dc89d49347a683360cc"
+    },
+    {
+      "path": "history/archive/audio_lab/whisper_runner.py",
+      "bytes": 3041,
+      "sha256": "2913fc12e96af698d4b638c50598c31b7927928cb47ce8c365f8bc35b0b4b4b4"
+    },
+    {
+      "path": "history/archive/blind_translation_test.md",
+      "bytes": 3995,
+      "sha256": "ceb9860c1952ea746e19f091a3802a01c6fce69557f3b788af9a48711eb4d252"
+    },
+    {
+      "path": "history/archive/blind_translation_test_answers.md",
+      "bytes": 2784,
+      "sha256": "99c583f551778e2a42c5673d98504dcb29f50513b15ad0dd38e6429e229b23da"
+    },
+    {
+      "path": "history/archive/decision_register.md",
+      "bytes": 10983,
+      "sha256": "c6ba6d730ca4122d400a8762eb78f14fe1667cd435c3056843d9a5f7b09bbc2e"
+    },
+    {
+      "path": "history/archive/detailed_decisions.md",
+      "bytes": 37844,
+      "sha256": "33adad75a43407e1e9f32dbcaf7e8ddc4fa0493356ad92442cf9062b29ef62f2"
+    },
+    {
+      "path": "history/archive/figures/consonants_ranked.png",
+      "bytes": 194890,
+      "sha256": "9605704341b8ac75cba2479b7472e2820c189a73d98d803c9dabe739391b2ecc"
+    },
+    {
+      "path": "history/archive/figures/e0_e1_channel_matrix.png",
+      "bytes": 55425,
+      "sha256": "52399d57e753aa6ad67093cb185c45dd7631d763db735351f23395c9069abe51"
+    },
+    {
+      "path": "history/archive/figures/e2_tournament_ir_vs_worst.png",
+      "bytes": 72927,
+      "sha256": "65b7bb241a779c2b8d2e4e9fecb2eda8cf0955dab2c337dd2d1da3f82f064d70"
+    },
+    {
+      "path": "history/archive/figures/e5_rhythm_natural_space.png",
+      "bytes": 71734,
+      "sha256": "5ab686c4b776059b5e5ef941c434f5b7ce62ecb3c95b1eb2172ce72bde8dd0d6"
+    },
+    {
+      "path": "history/archive/figures/e7_e8_speed_phrasing.png",
+      "bytes": 143260,
+      "sha256": "665473cfe4fda083dcd9247f5ea67e965d467efad641cbec60b2936433489588"
+    },
+    {
+      "path": "history/archive/figures/prosody_probes.png",
+      "bytes": 75242,
+      "sha256": "356487d0f0c4acd31f80582b61168c21928afa800575217e8c61a289014b6d16"
+    },
+    {
+      "path": "history/archive/figures/vowels_ranked.png",
+      "bytes": 119508,
+      "sha256": "c34800768c08ead66b9ccaad5acd33d225ab7b56e0d52bdaeed6cf9442f187f3"
+    },
+    {
+      "path": "history/archive/organic_collection/OUTPUT_SCHEMA.md",
+      "bytes": 5402,
+      "sha256": "de2871d3b7816dc6ab0b10c9cfcfdb3c031db200484d5a5d77cfd8b71a658211"
+    },
+    {
+      "path": "history/archive/organic_collection/WAVE2_QUALITY_RULES.md",
+      "bytes": 13897,
+      "sha256": "582032164e7b1ed2cb4e7b3dd716f5b82d1feddbcf251a948298c1735cf53460"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/AUDIT_PASS2_CLAUDE_OPUS_5_5.md",
+      "bytes": 3448,
+      "sha256": "be70de2c681c43c06a484ae49b9a75f5255fa483b864758a6e2e75c45abc0052"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/CLAUDE_OPUS_5_5_ORCHESTRATOR_PROMPT.md",
+      "bytes": 5410,
+      "sha256": "d860d66487988955f0ca6450112497e9cabf06c270ab2e37f5879ca3c2a409de"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/CLAUDE_OPUS_5_5_WAVE2_ORCHESTRATOR.md",
+      "bytes": 10332,
+      "sha256": "77f209dd525ccad398d8349a4ae9cef5e44b22bad451826dca5e6d40f374b5cf"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_BigPickle.md",
+      "bytes": 2219,
+      "sha256": "78e0c22bc138f7b0b13e366b069cb44532e42908b798a844e347537516189389"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_DeepSeek_V4_1.md",
+      "bytes": 2480,
+      "sha256": "ae705cdbb66bffaad9c257e5f83f7dd23debcd28f2fbd748c2bc2a07cadbc7d1"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_Flint.md",
+      "bytes": 2066,
+      "sha256": "edde73d3db1af0932b93edb3bf3afa51b32b6940252c0f75185848bece4bf848"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_GLM.md",
+      "bytes": 2072,
+      "sha256": "fd6b855a3592257c53801fd983abfff767c2a0b31d43bdc051a42506afd3cc98"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_Iceman.md",
+      "bytes": 2042,
+      "sha256": "41ea12433adcb6d0ca65aa71e27e882862ac35c7e7d3c7a57737bef32af154d2"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_Inkling.md",
+      "bytes": 2006,
+      "sha256": "7616e5d3c1e6d40e223413655805ab9d4aaa539060418c106f7bf162963112e0"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_Kimiko_3_1.md",
+      "bytes": 2414,
+      "sha256": "91cb47474573fdd51ae2e697e1e7bc866307f5881f2f892a61713ca0fa18d7cc"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_Minimax_3_1_Flash.md",
+      "bytes": 1936,
+      "sha256": "bcb9cde5d99d6d4671767bf7ed90bdebfb7e4dee0ad059fdb816b72fcfe7acc8"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_Mistral_Large_4.md",
+      "bytes": 2501,
+      "sha256": "1c719269c660d76b8294a2868db22bb5807129d4946fc464925305a4745e93e0"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_Muse_Ember_1_1.md",
+      "bytes": 2361,
+      "sha256": "adddb4cbc1cf679e16ab638dfc1a2805702c8f546492a79b62779af59b081dde"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_Nymotron_Ultra_55_OB.md",
+      "bytes": 2677,
+      "sha256": "ba53453a2894badd66f8e5b94cabd7d7fe58933477dd2d25f68d5d0a6e776624"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/ext_Step5Preview.md",
+      "bytes": 2269,
+      "sha256": "d1783552ec4174112e49d61946acade7af46caebf84b19bfab401eab9694cb6e"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/pilot_gemini_carbon.md",
+      "bytes": 3624,
+      "sha256": "d2120e3099b0e31da5368e9408878693245192b7c7e72d591dbc99df796db182"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/pilot_gemini_hydrogen.md",
+      "bytes": 2995,
+      "sha256": "4634bc44329a6dbbc224e265b6abfe0bada20dd3ee22baa241f8bd1595042cc4"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/pilot_gemini_neon.md",
+      "bytes": 4286,
+      "sha256": "dd84166d07ba7eb20c36341ec66f3d832e562f03cd48754bb013d5f64fd46ca9"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/wave2_claude_sonnet_5_5.md",
+      "bytes": 6078,
+      "sha256": "91ee31b8879d3bb7dc7c9bae11728cb51df25f4a7edc8e20e97c008c8244a292"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/wave2_gemini_neon.md",
+      "bytes": 5737,
+      "sha256": "6f83de900167e886e7ee009ce946f92a7cdf3318cd0f84daecb9c4ab13c8c391"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/wave2_glm.md",
+      "bytes": 5610,
+      "sha256": "95443d1f66bcab813f18b102b8bf8e41e3ab66ba49ca6f2252876310072ee303"
+    },
+    {
+      "path": "history/archive/organic_collection/prompts/wave2_kimiko_3_1.md",
+      "bytes": 5478,
+      "sha256": "6b20f55a455953af26bebba670afae194e2b0b015ebcd7baea50b4250f5be19d"
+    },
+    {
+      "path": "history/archive/phonology_and_tts_findings.md",
+      "bytes": 11410,
+      "sha256": "209b45c29a5672d1b252add46a745dec66fd8bd5414d3ecfc4893dbb3d49f0fa"
+    },
+    {
+      "path": "history/archive/phonotactics_report.md",
+      "bytes": 31607,
+      "sha256": "1d486df2050fdb6858fc2fe2addfa52f989b2000e4aedbc0b7f499f81530cac5"
+    },
+    {
+      "path": "history/archive/preregistration.md",
+      "bytes": 12650,
+      "sha256": "0ab39da86cee1deb7e087c32c0d8fa7801e847d288cc22f17e47596d28d9ed8a"
+    },
+    {
+      "path": "history/archive/reports/T-C3d_pass1_gemini_pro.md",
+      "bytes": 28531,
+      "sha256": "3689e282964c781b50ffcbd93a986b673ec0ce53fda8a93604b85aa3704cee04"
+    },
+    {
+      "path": "history/archive/reports/T-C3d_pass2_claude_opus_5_5.md",
+      "bytes": 8756,
+      "sha256": "00afc97985adfcf652015deea0e72890e949eeea7781337f4d0c47215772746f"
+    },
+    {
+      "path": "history/archive/reports/T-C3d_two_pass_audit.md",
+      "bytes": 2154,
+      "sha256": "111e4f9c4c41b5826b7c532de28619620503bcdff3c09553efc1d846c0c09a32"
+    },
+    {
+      "path": "history/archive/reports/T-D1_audit.md",
+      "bytes": 11080,
+      "sha256": "54e3c87fb82b7cc74253224a9345cde06e43cbe3a6f69dc38ebe9a5bd43476d4"
+    },
+    {
+      "path": "history/archive/reports/T-D2_audit.md",
+      "bytes": 5465,
+      "sha256": "75025db1c48e1e7ce409bffbff92f94110df016697b7fa196ed8d94c201f9be5"
+    },
+    {
+      "path": "history/archive/results/battery/all_decodes.csv.gz",
+      "bytes": 993368,
+      "sha256": "c3b6b3f982c72f1f9b9122632a5e309ce907de7ddeab7dd0bb90d7152439860c"
+    },
+    {
+      "path": "history/archive/results/battery/battery_summary.md",
+      "bytes": 1218,
+      "sha256": "6ba1fd4ed8cdede544f9bc13f64b2a64e6921c0923a1cf420488662240f0df45"
+    },
+    {
+      "path": "history/archive/results/battery/llm_receiver_eval.csv",
+      "bytes": 22863,
+      "sha256": "90feed4c3ea9046cead3d8579bf3a351f40e3961b38e18442cf8742eef9893a8",
+      "rows": 100,
+      "columns": 14
+    },
+    {
+      "path": "history/archive/results/battery/llm_receiver_summary.csv",
+      "bytes": 126,
+      "sha256": "b5af68f2694a4389f1d7cb1797a5c75bfa8ea2502591d8dcc2c9ce984fcdaf5c",
+      "rows": 1,
+      "columns": 7
+    },
+    {
+      "path": "history/archive/results/battery/metrics_by_mode.csv",
+      "bytes": 943,
+      "sha256": "3f3d4d3d1fa3475a9f3a052c2ae8f32d7c431fa9747eddf9eb5eea64794d487c",
+      "rows": 3,
+      "columns": 20
+    },
+    {
+      "path": "history/archive/results/battery/metrics_by_receiver.csv",
+      "bytes": 4448,
+      "sha256": "b32bc145e51513cd19ecbf8ec54f49babd03bd681f54d2a7108da6fc95fd3af2",
+      "rows": 18,
+      "columns": 21
+    },
+    {
+      "path": "history/archive/results/battery/metrics_by_template.csv",
+      "bytes": 8870,
+      "sha256": "2513789eef1d9e15c1998a175c4668939347314ad8e4462e9a17270a5cfa2d8c",
+      "rows": 45,
+      "columns": 21
+    },
+    {
+      "path": "history/archive/results/battery/metrics_negation.csv",
+      "bytes": 1734,
+      "sha256": "d5c27461ea3456ceb48b3ae6eb4ab8a2ce019096116c71973f18f34b797a901d",
+      "rows": 6,
+      "columns": 21
+    },
+    {
+      "path": "history/archive/results/battery/rhythm_metrics.csv",
+      "bytes": 100539,
+      "sha256": "4cc019649b7daeac004c4bd584dba5a08ae94d37b066b04da9032f70a6fa4434",
+      "rows": 984,
+      "columns": 17
+    },
+    {
+      "path": "history/archive/results/battery/rhythm_summary.csv",
+      "bytes": 154,
+      "sha256": "901a432db6c116bc497318b352c6b0d47e3cf94fa9b49280c5666f9c73e68736",
+      "rows": 1,
+      "columns": 9
+    },
+    {
+      "path": "history/archive/results/battery/scored_trials.csv.gz",
+      "bytes": 1098945,
+      "sha256": "417ef23e1a9fb8ed7b6a626f8981dbec6802e21fe00ab6fefe5b84a1c8b57fc5"
+    },
+    {
+      "path": "history/archive/results/confirm/confirm_paired_bootstrap.csv",
+      "bytes": 3053,
+      "sha256": "ac400a771cf67886eb9d96166e1bb183bb2d1150a3122ea0abd210becb531b62",
+      "rows": 15,
+      "columns": 28
+    },
+    {
+      "path": "history/archive/results/confirm/confirm_summary.md",
+      "bytes": 1247,
+      "sha256": "5ad1ffccd6c4eb07dc19b87364abab7b42d22b12a3818ca08ba51c0867286ad9"
+    },
+    {
+      "path": "history/archive/results/confirm/confirm_trials.csv.gz",
+      "bytes": 173039,
+      "sha256": "3279845674d88b70e43661431898817fa41c17b3b832432a7b1fb9b14bde8f39"
+    },
+    {
+      "path": "history/archive/results/e0/e0_results.csv",
+      "bytes": 106103,
+      "sha256": "ae43f6dcff5c6ba3d838259ab797dadf84b71868fd09e32113d9c5ba588d009f",
+      "rows": 720,
+      "columns": 13
+    },
+    {
+      "path": "history/archive/results/e0/e0_summary.json",
+      "bytes": 229,
+      "sha256": "81f80cbadb5186ceabde69c1465a55ba946693e5ea9da398f3abb1b4d4938846"
+    },
+    {
+      "path": "history/archive/results/e1/e1_results.csv.gz",
+      "bytes": 336863,
+      "sha256": "f0bbc87b97f8d568dffae82f04208f035185357adf8b1d2df14ed1a91746ec54"
+    },
+    {
+      "path": "history/archive/results/e1/e1_summary.csv",
+      "bytes": 1498,
+      "sha256": "ef418c92f2d5582d91a288e89ea289d1629f643d9aa370c59b44022fa98a7d35",
+      "rows": 38,
+      "columns": 5
+    },
+    {
+      "path": "history/archive/results/e10/e10_affix_by_count.csv",
+      "bytes": 1089,
+      "sha256": "d5115f97fee324351fd3767d5b4e0603f8ee741273ad127431decf77096faa26",
+      "rows": 18,
+      "columns": 7
+    },
+    {
+      "path": "history/archive/results/e10/e10_affix_pairwise.csv",
+      "bytes": 808,
+      "sha256": "a4403fb213254dfe35b2c572bac8e583e4d7af0f91a9cf909983959b67b3fce1",
+      "rows": 6,
+      "columns": 5
+    },
+    {
+      "path": "history/archive/results/e10/e10_affix_summary.csv",
+      "bytes": 893,
+      "sha256": "c74beac82a9b9c410d769e1d493f855b6e71f89c4df71219e6f3fd6a202e0a10",
+      "rows": 6,
+      "columns": 11
+    },
+    {
+      "path": "history/archive/results/e10/syll_pos_by_len.csv",
+      "bytes": 1121,
+      "sha256": "8f93a45e9076649b1c6507cf36140777c2f4be8bb156a6db55cb40390563c3c8",
+      "rows": 18,
+      "columns": 7
+    },
+    {
+      "path": "history/archive/results/e10/syll_pos_final_vs_nonfinal_by_len.csv",
+      "bytes": 247,
+      "sha256": "8b9b01f092621d9624efa08222d549ac6f500865e839f1a1ad739166360b5057",
+      "rows": 4,
+      "columns": 4
+    },
+    {
+      "path": "history/archive/results/e10/syll_pos_final_vs_nonfinal_same_affix.csv",
+      "bytes": 484,
+      "sha256": "63e2a8d86e731bd7bd56fedb011004c803fdfb28761e142bf181be30329174d8",
+      "rows": 9,
+      "columns": 4
+    },
+    {
+      "path": "history/archive/results/e11/e11_acoustics_by_position.csv",
+      "bytes": 684,
+      "sha256": "15f1854bbe1b6c6ceea910e3a176afc39c1cf44ad29ab3692c8c26aa41995449",
+      "rows": 12,
+      "columns": 6
+    },
+    {
+      "path": "history/archive/results/e11/e11_acoustics_contrasts.csv",
+      "bytes": 625,
+      "sha256": "ce27ede0ecfe97b5242325b4984c84390e4e6f4f09b694a0700ff5671f45b86b",
+      "rows": 4,
+      "columns": 11
+    },
+    {
+      "path": "history/archive/results/e11/e11_pairwise.csv",
+      "bytes": 1791,
+      "sha256": "aaee093bab81fbf58aae8fc9a696cacb34629c48a2521071245179635872c02b",
+      "rows": 10,
+      "columns": 6
+    },
+    {
+      "path": "history/archive/results/e11/e11_summary.csv",
+      "bytes": 1409,
+      "sha256": "4210e779ad394d1c2786c61210a4bb5fcd9fb7da58da9e36ba729f20144cf9ea",
+      "rows": 10,
+      "columns": 7
+    },
+    {
+      "path": "history/archive/results/e12/e12_deep_posA_324.csv",
+      "bytes": 2373,
+      "sha256": "bdcd2e2685ec93a8eab1929d7b162914d31a0a75a8e902c2e3583d5ae47ab25b",
+      "rows": 30,
+      "columns": 12
+    },
+    {
+      "path": "history/archive/results/e12/e12_deep_posB_324.csv",
+      "bytes": 2376,
+      "sha256": "4b689c068a35e37f4990597f327c2934160df3287242ed86e40bffa9e2d9ec89",
+      "rows": 30,
+      "columns": 12
+    },
+    {
+      "path": "history/archive/results/e12/e12_selected_final_slot_inventory.csv",
+      "bytes": 1092,
+      "sha256": "67238652a84709ef7b1ef007098b4fe3a97e401a444ea8ef5dc20a5a2438e35b",
+      "rows": 17,
+      "columns": 9
+    },
+    {
+      "path": "history/archive/results/e12/e12_set_selection.csv",
+      "bytes": 734,
+      "sha256": "425afb71a0d8dc9f91c74d84b1d92b3781fc49f373c230643e73e42496f04611",
+      "rows": 9,
+      "columns": 6
+    },
+    {
+      "path": "history/archive/results/e12/e12_stakes_allocation.csv",
+      "bytes": 1855,
+      "sha256": "50d219d6db1f09589bfb411a95cc379e33202db58c36e8dcc14d7dadf9281841",
+      "rows": 17,
+      "columns": 12
+    },
+    {
+      "path": "history/archive/results/e13/e13_pairwise.csv",
+      "bytes": 329,
+      "sha256": "bab305ad1c9b1b7df6df86cee40ebb3cfee4dbba6aec94c73ee297d31aa2804c",
+      "rows": 3,
+      "columns": 4
+    },
+    {
+      "path": "history/archive/results/e13/e13_summary.csv",
+      "bytes": 371,
+      "sha256": "54bef6f4ae5a86364bc39f5a6a0e8ca57f560358a0b02084c3179d1be1dc8e89",
+      "rows": 3,
+      "columns": 9
+    },
+    {
+      "path": "history/archive/results/e14/e14_by_receiver.csv",
+      "bytes": 697,
+      "sha256": "9dc1c9b66efef036b326c9e76c05829af23fa3dda4685103fb24c794e2815330",
+      "rows": 12,
+      "columns": 8
+    },
+    {
+      "path": "history/archive/results/e14/e14_clipping.csv",
+      "bytes": 103265,
+      "sha256": "72d2db000fc844328ff42fcd84755890ba42be48d49431365f4ec5ab497d43a7",
+      "rows": 432,
+      "columns": 26
+    },
+    {
+      "path": "history/archive/results/e14/e14_summary.csv",
+      "bytes": 1111,
+      "sha256": "5c868323c25a90f5b7d5dfbd122a900a778a883d3bf9d4d339df8cbb10b98af2",
+      "rows": 12,
+      "columns": 13
+    },
+    {
+      "path": "history/archive/results/e14/e14_survivors.csv",
+      "bytes": 5799,
+      "sha256": "e0ed91183022a0a46d2f324407a22dddb3d3727b820bd436681dedf0ca616370",
+      "rows": 72,
+      "columns": 13
+    },
+    {
+      "path": "history/archive/results/e2/e2_dev_tournament.csv",
+      "bytes": 958,
+      "sha256": "793545bbaa322ad37d26d4c74e3ca974ed660fe6c82f9c9f5150863f8b25bf75",
+      "rows": 12,
+      "columns": 9
+    },
+    {
+      "path": "history/archive/results/e2/e2_heldout_finalists.csv",
+      "bytes": 117319,
+      "sha256": "a4da7e3065cce9d813b63bac966132998931ecfb20f5be1ebb6a3e0b99361c6c",
+      "rows": 2880,
+      "columns": 6
+    },
+    {
+      "path": "history/archive/results/e2/e2_heldout_summary.json",
+      "bytes": 686,
+      "sha256": "3397cc03ca7d348c6762b2e930c2e499aae7897ebd4706b6b51562395f7b626d"
+    },
+    {
+      "path": "history/archive/results/e2/e2_ir_penalized_and_rhythm_check.csv",
+      "bytes": 2025,
+      "sha256": "0ed4f5ef5c7f7216089dacc08b3f937bccb8c52adf6c0824f3a18b4db30970ec",
+      "rows": 12,
+      "columns": 23
+    },
+    {
+      "path": "history/archive/results/e2/e2_n2000_sensitivity.csv",
+      "bytes": 54669,
+      "sha256": "0e67eaf01b4221612f54a9d65ca349b58dbd0c1800b8e81392a5aad0689d11aa",
+      "rows": 1440,
+      "columns": 5
+    },
+    {
+      "path": "history/archive/results/e2/winner_lexicon_500.json",
+      "bytes": 19367,
+      "sha256": "1d1a60919f5fe7dc2612d2a25ae410ca4d98182ad6e33a177a8da1a0f278d00b"
+    },
+    {
+      "path": "history/archive/results/e3/e3_admitted.json",
+      "bytes": 23,
+      "sha256": "4c29ffedd0b1d9e73ca9a1e9563799c17326064567fec62cf1ea85cf6bee0aea"
+    },
+    {
+      "path": "history/archive/results/e3/e3_vowel_admission.csv",
+      "bytes": 976,
+      "sha256": "c92ebd36d2ddab9cd1432e8c463c181fc288e24820ffda32192dc6fe53816ce6",
+      "rows": 25,
+      "columns": 8
+    },
+    {
+      "path": "history/archive/results/e4/e4_illegal_junctions.json",
+      "bytes": 1336,
+      "sha256": "f099229723907b11b8354c015e933478bbb54be73dd26f89552f72cff4e506c6"
+    },
+    {
+      "path": "history/archive/results/e4/e4_junctions.csv",
+      "bytes": 2752,
+      "sha256": "159b1975d4ad76060d336d1de846424723fd0fca6a6b5bbe25f27681bf396e95",
+      "rows": 99,
+      "columns": 6
+    },
+    {
+      "path": "history/archive/results/e5/e5_rhythm_summary.csv",
+      "bytes": 1131,
+      "sha256": "432f577706ae55f96bea0c73049ba359e687e710654b922feb3992d04da1c8d3",
+      "rows": 12,
+      "columns": 14
+    },
+    {
+      "path": "history/archive/results/e6/e6_acoustic_by_sender.csv",
+      "bytes": 655,
+      "sha256": "ae8ab8cf95d58686b42b204e58f8f72a26045c949799844cc45018e2a846b3fd",
+      "rows": 18,
+      "columns": 5
+    },
+    {
+      "path": "history/archive/results/e6/e6_acoustic_paired_raw.csv",
+      "bytes": 42377,
+      "sha256": "419bda541cb2a7a1677145fef8eb083333d5745623661dbb1108512a2a988a97",
+      "rows": 540,
+      "columns": 14
+    },
+    {
+      "path": "history/archive/results/e6/e6_acoustic_render_check.json",
+      "bytes": 124,
+      "sha256": "fa8a1843eaa3d28da0a6cea95d5298887855fbf0393511fa1d4b3a24d71c2a61"
+    },
+    {
+      "path": "history/archive/results/e6/e6_acoustic_summary_by_mode.csv",
+      "bytes": 405,
+      "sha256": "572f804ebcfe21d9f84ac861a227727f2a8d7bf6a5b3943e5725c6ee0085f284",
+      "rows": 3,
+      "columns": 10
+    },
+    {
+      "path": "history/archive/results/e6/e6_locked_3syll_asr.csv",
+      "bytes": 93,
+      "sha256": "8a0a76124cd83681a9d8733a66b192e10e552528ff3aa9c65a0a807840308682",
+      "rows": 3,
+      "columns": 3
+    },
+    {
+      "path": "history/archive/results/e6/e6_locked_3syll_wholeword.csv",
+      "bytes": 400,
+      "sha256": "768aa6eefc4dd3fb20297f063060c7a525ccb8a1998d79d677d2efc1824f543b",
+      "rows": 3,
+      "columns": 11
+    },
+    {
+      "path": "history/archive/results/e6/e6_locked_3syll_withinpos.csv",
+      "bytes": 399,
+      "sha256": "3bd28d6fffa36ee0ead9a3e814b92da62f71eef2643e3cead5882daf108c1bb2",
+      "rows": 3,
+      "columns": 11
+    },
+    {
+      "path": "history/archive/results/e6/e6_stress_placement.csv",
+      "bytes": 105,
+      "sha256": "20a81cfe5d434ae55e1fb7d40e28f30fd4b5bc4bfac9b46837f69e50d5aa0296",
+      "rows": 3,
+      "columns": 3
+    },
+    {
+      "path": "history/archive/results/e6/e6_within_position_stress_effect.csv",
+      "bytes": 355,
+      "sha256": "9d47ac1c10891b24b88f80b8904dde46ca70ef7e7f9b98147fc7be06f2eae585",
+      "rows": 3,
+      "columns": 8
+    },
+    {
+      "path": "history/archive/results/e7/e7_speed_summary.csv",
+      "bytes": 672,
+      "sha256": "c650f9aaceec8507b28ba43f7dcf00ff78d7bbe46cb19793d176cfe4ae39be48",
+      "rows": 8,
+      "columns": 7
+    },
+    {
+      "path": "history/archive/results/e8/e8_phrasing_summary.csv",
+      "bytes": 1354,
+      "sha256": "54a52898fa8c6ef4a17096a74056d30d99e0f9f85e26326b27b7346b0b7aadb9",
+      "rows": 40,
+      "columns": 5
+    },
+    {
+      "path": "history/archive/results/e9/e9_tokenizer_probe.csv",
+      "bytes": 1129,
+      "sha256": "67a49e0e34a43102cd4185136afc34276fb113553a1124cef0bbdaad0d415564",
+      "rows": 12,
+      "columns": 10
+    },
+    {
+      "path": "history/archive/results/g2p_to_25.json",
+      "bytes": 5668,
+      "sha256": "53ab7ffb82338b86394cd23d1bdbc19bc86a6af50e4b2653e53c936a420b6a1a"
+    },
+    {
+      "path": "history/archive/results/phoneme_audition/REPORT.md",
+      "bytes": 11863,
+      "sha256": "622c439e707b3873c0caf77b2227d7b4ce5926c8e0e0afad01f6e4a615b197a5"
+    },
+    {
+      "path": "history/archive/results/phoneme_audition/confusion_matrix.json",
+      "bytes": 12393,
+      "sha256": "f4d982c498587990f195c581701e24d18ec01d7bf02fb6f156255614dab08a21"
+    },
+    {
+      "path": "history/archive/results/phoneme_audition/phoneme_summary.csv",
+      "bytes": 15234,
+      "sha256": "48f86a933c8a74613835e164610b3621b59b22a832c6e527afb8f1c487280902",
+      "rows": 89,
+      "columns": 21
+    },
+    {
+      "path": "history/archive/results/phoneme_audition/prosody_summary.csv",
+      "bytes": 3189,
+      "sha256": "4658c6e67025d39548d256ebd087e323defa6a28dc7d14f539587d0a66a79958",
+      "rows": 24,
+      "columns": 11
+    },
+    {
+      "path": "history/archive/results/pilot_a/eval_full.csv",
+      "bytes": 1336,
+      "sha256": "a5991931645f54b37519856a6b7916c2e6fec2eaf2680fe892fa92ad512b1092",
+      "rows": 22,
+      "columns": 8
+    },
+    {
+      "path": "history/archive/results/pilot_a/learning_curve.csv",
+      "bytes": 32127,
+      "sha256": "f1cf4eaaac5315c0975a3ae53debc15848f8e70c6d5d82d1c560fd0fcda3065b",
+      "rows": 505,
+      "columns": 9
+    },
+    {
+      "path": "history/archive/results/pilot_a/samples.jsonl",
+      "bytes": 30480,
+      "sha256": "11b2a25b112cf0fec56f5cab93cc4524541d3e3430efae472d597bcdc4a93c12",
+      "rows": 98
+    },
+    {
+      "path": "history/archive/results/revision/disjoint_priming_summary.csv",
+      "bytes": 318,
+      "sha256": "63382c04e47838996d9641411d8345f3aa89fe4c0fa9cea1f2d097be9e321a74",
+      "rows": 4,
+      "columns": 7
+    },
+    {
+      "path": "history/archive/results/revision/finalists_consistent_summary.csv",
+      "bytes": 1786,
+      "sha256": "92853e82494a4eff0a72ffa6abc7becc8506fdc69e4df56d566fb06a445a1f2c",
+      "rows": 12,
+      "columns": 15
+    },
+    {
+      "path": "history/archive/results/revision/finalists_pairwise_bootstrap.csv",
+      "bytes": 1655,
+      "sha256": "6ab0359dc23eb6365674f3757e4ee06f7865e25da87dcd6ff5fb256b5d19fc64",
+      "rows": 12,
+      "columns": 9
+    },
+    {
+      "path": "history/archive/results/revision/ja_zh_diagnosis.csv",
+      "bytes": 1219,
+      "sha256": "ef865fee37c847f5164c98e8c4fc4824195950457bf27bed095e1f44761bbafa",
+      "rows": 14,
+      "columns": 6
+    },
+    {
+      "path": "history/archive/results/revision/ncl_junctions.csv",
+      "bytes": 691,
+      "sha256": "b265a877b5b6b3f814cf57f6fd162d133379fc8183844e6f9c3b24108c7d12e3",
+      "rows": 16,
+      "columns": 6
+    },
+    {
+      "path": "history/archive/results/t_c3d/T-C3d_pass1_gemini_pro.json",
+      "bytes": 35520,
+      "sha256": "19225fe6ad12cf3d5e9ee8dac8956c94acac515a5cec89772a34b1630a4d46db"
+    },
+    {
+      "path": "history/archive/results/t_c3d/T-C3d_pass2_claude_opus_5_5.json",
+      "bytes": 26378,
+      "sha256": "7dc84fb236f3fd7120dace3cf87a889633bf02636a2e35101b141c575506d565"
+    },
+    {
+      "path": "history/archive/results/t_c3d/T-C3d_two_pass_audit.json",
+      "bytes": 22404,
+      "sha256": "18e8730206fc42602aaaf45cd596168da252194e461f110c3bf7a42c6d4a1647"
+    },
+    {
+      "path": "history/archive/results/t_d1_t_d2/T-D1_acoustics.json",
+      "bytes": 71478,
+      "sha256": "60c2789f42e1c9e95e6e2142fc0e5485e0c07b958cb2d1da975b97ebd8d7d967"
+    },
+    {
+      "path": "history/archive/results/t_d1_t_d2/T-D2_tokens.json",
+      "bytes": 3594,
+      "sha256": "abbd521289701508bc8bcbea37489ba220955964a4279927ab73f2be2f742b6a"
+    },
+    {
+      "path": "language/README.md",
+      "bytes": 1579,
+      "sha256": "b17b76d4973d02d7426c42d7690468e6bb20a57bbdb50cd0677eadf3a7137894"
+    },
+    {
+      "path": "language/ROSETTA_STONE_6lang.md",
+      "bytes": 25945,
+      "sha256": "27770bb91cc5580182ccf06b84c8e8fbb5edfe46f4329b6910d8c90a42a18bdc"
+    },
+    {
+      "path": "language/STYLE_RULES_v1.0.md",
+      "bytes": 14436,
+      "sha256": "96b3cd6f622612802045f425b1c780c670de90af7a44dc4d8e6ba967acc1423c"
+    },
+    {
+      "path": "language/Talezo_Specification_v1.0.md",
+      "bytes": 57311,
+      "sha256": "686889d7a2a19ec05330dcdec05a004c70df470def476e9107fb533f560ab600"
+    },
+    {
+      "path": "language/Talezo_Specification_v1.0.pdf",
+      "bytes": 183466,
+      "sha256": "bbe3724d430fa4c104a435887f912355591974f22febd5733426b77e17e1c455"
+    },
+    {
+      "path": "language/talezo_dictionary_v1_0_en.csv",
+      "bytes": 257100,
+      "sha256": "5327539efd8ada7ff8f1367bdc12ee6e588edc21bf9832afd3f87e840a243242",
+      "rows": 497,
+      "columns": 23
+    },
+    {
+      "path": "language/talezo_dictionary_v1_0_multilingual_6lang.csv",
+      "bytes": 293906,
+      "sha256": "31aa31c987bbbd091badcfff34ba2e77c263b2b8556e796bea307b2b4d208f5b",
+      "rows": 497,
+      "columns": 21
+    },
+    {
+      "path": "research/README.md",
+      "bytes": 3973,
+      "sha256": "d4ca4957546fc60901527dbb18855680aeec751ce88d489091b3658edd2c4834"
+    },
+    {
+      "path": "research/agent_to_agent_interaction_brief.pdf",
+      "bytes": 135241,
+      "sha256": "020ffffefdab366d1258f86a0532579af2192c2739e2e74233fc4e6bfbff6325"
+    },
+    {
+      "path": "research/conceptual_frameworks.md",
+      "bytes": 13879,
+      "sha256": "46c0b38fe271186a177f2a197f9816886306fa38aaf8d43c643463c48b28442e"
+    },
+    {
+      "path": "research/deterministic_verification_methods.md",
+      "bytes": 20966,
+      "sha256": "66dc21ed522036d089ae90ec792f2d9a89494268e1f74a2b3489b298239cf21b"
+    },
+    {
+      "path": "research/multi_agent_interaction_update.md",
+      "bytes": 23398,
+      "sha256": "b72c03d96e9349665924f4284df34f656e8ad8bdcec08d044f42b6bed5332870"
+    },
+    {
+      "path": "tooling/README.md",
+      "bytes": 3857,
+      "sha256": "7ef486838e811d19ce8bec61d4dddb325bb6b4cd2fc77bcc426af1178b47f177"
+    },
+    {
+      "path": "tooling/acoustic_and_tokenizer_benchmark_colab.ipynb",
+      "bytes": 77366,
+      "sha256": "ff81c6b4eed494586fecfa35f699e9207fceb0b775b4323a2f23bca0da4ac183"
+    },
+    {
+      "path": "tooling/audit_organic_intake.py",
+      "bytes": 49650,
+      "sha256": "c88b23c25b5da038de865419bc82c3eb9044ee255301f1f8153205cc1bfbf69f"
+    },
+    {
+      "path": "tooling/build_release_manifest.py",
+      "bytes": 7960,
+      "sha256": "334a993e29739ff34dfef77aebdf81e88f6e1c9602b2839d5f706550b37ad8f6"
+    },
+    {
+      "path": "tooling/generate_synthetic_corpus.py",
+      "bytes": 242851,
+      "sha256": "cc490708601fa60995fda9a9c09c6a4c96fc57e9da73ec63d0daab03e51f9d7a"
+    },
+    {
+      "path": "tooling/ingest_organic_batch.py",
+      "bytes": 12732,
+      "sha256": "f4f484c1cb6d53e7ad0c205efd95583fc1233e9aaf9477ea9454f96ba8b3adc8"
+    },
+    {
+      "path": "tooling/inputs/README.md",
+      "bytes": 1005,
+      "sha256": "e2d5a6dd75077c9a710885c95d2c77a06a295e10640c755213d1a597fa53399c"
+    },
+    {
+      "path": "tooling/inputs/e1_confusion_costs.json",
+      "bytes": 124589,
+      "sha256": "2113fd6de20a4bca7e19d9c17ab5968f5ee5c369963df595dc90694783a8d8f5"
+    },
+    {
+      "path": "tooling/inputs/lexicon_seed.csv",
+      "bytes": 24068,
+      "sha256": "8a0e56a50ac3cba28416be8eb02c882a2427c072b03b2472d61e0e7ddf66b836",
+      "rows": 500,
+      "columns": 6
+    },
+    {
+      "path": "tooling/inputs/organic_raw/bigpickle_ext_BigPickle.jsonl",
+      "bytes": 12146,
+      "sha256": "4e5f15384235117d75d345b5772465d8c2391fce5139ce747fe31739f1d45908",
+      "rows": 10
+    },
+    {
+      "path": "tooling/inputs/organic_raw/claude_haiku_5_5_haiku_compact_batch.jsonl",
+      "bytes": 18272,
+      "sha256": "9e74b969ad4fa75fccd2d604930867eb65b51abc514ea79f76e0d790185bfc49",
+      "rows": 20
+    },
+    {
+      "path": "tooling/inputs/organic_raw/claude_opus_5_5_opus_deep_batch.jsonl",
+      "bytes": 45792,
+      "sha256": "ecfe09a8b8ba8a41a675b529ee63cb0dcace6e5816ec6208078b6a1688804e1c",
+      "rows": 20
+    },
+    {
+      "path": "tooling/inputs/organic_raw/claude_sonnet_5_5_sonnet_versatile_batch.jsonl",
+      "bytes": 35751,
+      "sha256": "21f4f2bf81bcf344f04c565ca388c0082ee5ab279996c226f8df739d4a9200a6",
+      "rows": 20
+    },
+    {
+      "path": "tooling/inputs/organic_raw/deepseek_v4_1_ext_DeepSeek_V4_1.jsonl",
+      "bytes": 23181,
+      "sha256": "5d4abf27fc5b235fed77c66b283831f7f2b0996c51c03d21a5e6b94cac26b734",
+      "rows": 12
+    },
+    {
+      "path": "tooling/inputs/organic_raw/flint_ext_Flint.jsonl",
+      "bytes": 9508,
+      "sha256": "63c3eeb16802a9c1df8f73dd37453846cdfd215eb0805645bc253ee8e34ce1b8",
+      "rows": 10
+    },
+    {
+      "path": "tooling/inputs/organic_raw/gemini_carbon_pilot_gemini_carbon.jsonl",
+      "bytes": 21792,
+      "sha256": "c89783149140a7182873e743a6c6c6430c9a76dc02a4242f9f591dfd283f9d0f",
+      "rows": 12
+    },
+    {
+      "path": "tooling/inputs/organic_raw/gemini_hydrogen_pilot_gemini_hydrogen.jsonl",
+      "bytes": 6168,
+      "sha256": "2c540dc8ef4d71a59248a724a52e19f1efc30c64227134e4d417b4ab1c9e00d8",
+      "rows": 12
+    },
+    {
+      "path": "tooling/inputs/organic_raw/gemini_neon_pilot_gemini_neon.jsonl",
+      "bytes": 26699,
+      "sha256": "a377cb551e0d04a57dc6fb54fccacbdab7c5e64749a29890ccf0c6d5d3b9be7e",
+      "rows": 12
+    },
+    {
+      "path": "tooling/inputs/organic_raw/glm_ext_GLM.jsonl",
+      "bytes": 20323,
+      "sha256": "9d95f75638e5c027989f8d61ff6f6058d487ca1f541d7d87bc3d3e5debffffa8",
+      "rows": 12
+    },
+    {
+      "path": "tooling/inputs/organic_raw/iceman_ext_Iceman.jsonl",
+      "bytes": 13800,
+      "sha256": "8c3f021ae83ecade23efbc1a0f3495f0f2b61847e0b4bff0b39078275f4cdc83",
+      "rows": 10
+    },
+    {
+      "path": "tooling/inputs/organic_raw/inkling_ext_Inkling.jsonl",
+      "bytes": 10205,
+      "sha256": "3743b4c68de10dc696958a41cf174f98cf4172f4090c2abc36131c5d9827e5d4",
+      "rows": 10
+    },
+    {
+      "path": "tooling/inputs/organic_raw/kimiko_3_1_ext_Kimiko_3_1.jsonl",
+      "bytes": 26727,
+      "sha256": "4d3a0cef244f5b354bfd3f43832c668f71d482956dbe49aa7712434509810fb1",
+      "rows": 12
+    },
+    {
+      "path": "tooling/inputs/organic_raw/minimax_3_1_flash_ext_Minimax_3_1_Flash.jsonl",
+      "bytes": 10767,
+      "sha256": "8429054ba94f52079b620840789312841ac5a63e7616ae708e566842322b8e61",
+      "rows": 10
+    },
+    {
+      "path": "tooling/inputs/organic_raw/mistral_large_4_ext_Mistral_Large_4.jsonl",
+      "bytes": 22825,
+      "sha256": "71e990ad0dbfa079f81eb6600f8cb0e8faeff58feb76d18be890bd9efaf46d20",
+      "rows": 12
+    },
+    {
+      "path": "tooling/inputs/organic_raw/muse_ember_1_1_ext_Muse_Ember_1_1.jsonl",
+      "bytes": 22743,
+      "sha256": "26d4aa7c909944a95cacf42431db8efe9aefd0496f976d97fa740af9a0176de6",
+      "rows": 12
+    },
+    {
+      "path": "tooling/inputs/organic_raw/nymotron_ultra_55_ob_ext_Nymotron_Ultra_55_OB.jsonl",
+      "bytes": 22503,
+      "sha256": "c73d2021147bbfdc1eb1ff026c3daca1b5e266a3a7a2a6bdd9b3f574457151b3",
+      "rows": 12
+    },
+    {
+      "path": "tooling/inputs/organic_raw/step5_preview_ext_Step5Preview.jsonl",
+      "bytes": 23183,
+      "sha256": "40e89d1933af79b83787477cd756f6c584717afcf9b8291ba5b6501ee44afb6d",
+      "rows": 12
+    },
+    {
+      "path": "tooling/inputs/td1_td2_inputs.zip",
+      "bytes": 126162,
+      "sha256": "845f77a76bbcde0a905c796aaa5faebbbdf9a0e2194f85c496a8d9a7d3849b4b"
+    },
+    {
+      "path": "tooling/self_tests/test_acoustic_separation.py",
+      "bytes": 41173,
+      "sha256": "d8e500699f61a4a2ff87c0b254a1e281a4accef21ca82ccc0938bf0fd2cdcce4"
+    },
+    {
+      "path": "tooling/self_tests/test_corpus_acceptance.py",
+      "bytes": 65747,
+      "sha256": "e2a58b89d9974237f5620ab686c57dee84868784bc6370254a004384d7102a35"
+    },
+    {
+      "path": "tooling/self_tests/test_golden_vectors.py",
+      "bytes": 59060,
+      "sha256": "c0be2acc65b0fababce7d614291203b8774deda9fd86e5ff836ba8a6bc9a945e"
+    },
+    {
+      "path": "tooling/self_tests/test_validation_suite.py",
+      "bytes": 68348,
+      "sha256": "37ced624fc8e3629ad0c66d7557755db5d5b56db2fcff34e3ad063de3aff31d5"
+    }
+  ]
+}

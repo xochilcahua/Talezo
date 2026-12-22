@@ -1,0 +1,15 @@
+cond,lang,priming,word_acc,per,sample_txt
+clean,ja,unprimed,0.3278,1.3059,Kline Cranfring Plenmu Glano Roncrem
+clean,ja,latin_primed,0.0000,1.4050,"kline, kranfring, plenmu, glano, rongkrem"
+clean,ja,katakana_primed,0.8278,0.5264,クリネ、クランフリン、プレンム、グラノ、ロンクレン
+clean,zh,unprimed,0.6111,1.3228,Kline Cranfring Plenmu Glana Roncrem
+clean,zh,latin_primed,0.9667,0.1600,"kline, kranfring, plenmu, glano, rongkrem"
+clean,en,unprimed,0.7889,0.3520,"Clean it, crannfring, plenmoo glana roncreme."
+clean,en,latin_primed,0.9333,0.2089,"kline, kranfring, plenmu, glano, rongkrem"
+room_10db,ja,unprimed,0.3611,1.1533,Clean-It-Cantry-Plen-Long-Glano-Rompton
+room_10db,ja,latin_primed,0.0000,1.4175,"kline, kranfring, plenmu, glano, rongkrem"
+room_10db,ja,katakana_primed,0.7111,0.4886,クリネ、キャンフリン、プレンム、グラノ、ロンクレン
+room_10db,zh,unprimed,0.1611,1.4001,"CleanishCantry,PlenmungGlanaRompton"
+room_10db,zh,latin_primed,0.8833,0.2135,"kline, kranfring, plenmu, glano, rongkrem"
+room_10db,en,unprimed,0.4111,0.6401,"Queenie, Catherine, Plainwood, Glow, Rochen."
+room_10db,en,latin_primed,0.8389,0.2564,"kline, kranfring, plenmu, glano, rongkrem"

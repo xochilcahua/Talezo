@@ -1,0 +1,13 @@
+{
+  "elapsed_s": 155.1,
+  "ceiling_by_lang_room10db_primed_turbo": {
+    "en": 0.96,
+    "es": 0.98,
+    "fr": 0.82,
+    "it": 1.0,
+    "ja": 0.72,
+    "zh": 0.58
+  },
+  "worst_lang_ceiling": 0.58,
+  "locked_e2_e7_floor": 0.551
+}

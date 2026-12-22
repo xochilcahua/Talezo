@@ -1,0 +1,32 @@
+{
+  "CL_V_nasal_assim": {
+    "mean_acc_500": 0.4319,
+    "ci_95": [
+      0.4136,
+      0.45
+    ],
+    "worst_pair": "af_heart->ja",
+    "worst_pair_acc": 0.0,
+    "worst_rx_marginal": 0.0,
+    "worst_tx_marginal": 0.27,
+    "mean_dur_s": 0.6389,
+    "info_rate_500_bps": 6.061,
+    "n2000_mean_acc": 0.44,
+    "n2000_ir_bps": 7.552
+  },
+  "C_V_nasal_assim": {
+    "mean_acc_500": 0.4149,
+    "ci_95": [
+      0.3967,
+      0.4325
+    ],
+    "worst_pair": "af_heart->ja",
+    "worst_pair_acc": 0.0,
+    "worst_rx_marginal": 0.0058,
+    "worst_tx_marginal": 0.2817,
+    "mean_dur_s": 0.5824,
+    "info_rate_500_bps": 6.386,
+    "n2000_mean_acc": 0.3883,
+    "n2000_ir_bps": 7.311
+  }
+}

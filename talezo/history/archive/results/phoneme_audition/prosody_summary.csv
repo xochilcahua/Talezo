@@ -1,0 +1,25 @@
+subgroup,symbol,ipa_desc,phonemes,mean_dur_s,std_dur_s,mean_silence,mean_rms_db,mean_f0_hz,mean_f0_std,mean_f0_slope
+length,length_long_a,Long vowel: pˈɑːtɑ,"pˈɑːtɑ, mˈɑːnɑ, sˈɑːlɑ.",1.954,0.195,0.416,-24.463,210.25,34.617,-81.25
+length,length_long_i,Long vowel: pˈiːti,"pˈiːti, mˈiːni, sˈiːli.",1.925,0.235,0.406,-24.688,213.15,38.917,-94.617
+length,length_short_a,Short vowel: pˈɑtɑ,"pˈɑtɑ, mˈɑnɑ, sˈɑlɑ.",1.946,0.207,0.434,-24.457,210.317,38.867,-80.983
+length,length_short_i,Short vowel: pˈiti,"pˈiti, mˈini, sˈili.",1.838,0.227,0.434,-24.363,211.817,36.917,-104.667
+modifier,mod_aspirated_p,Aspirated stop: pʰ vs p,"pʰˈɑtɑ, pˈɑtɑ, tʰˈɑkɑ, tˈɑkɑ.",2.438,0.21,0.441,-24.793,207.283,34.433,-51.217
+modifier,mod_labial_u,Compressed/labialized: ɯᵝ,"pˈɯᵝtɑ, mˈɯᵝnɑ, sˈɯᵝlɑ.",1.963,0.205,0.419,-23.927,213.217,36.15,-80.45
+modifier,mod_nasal_a,Nasalized vowel: ɑ̃,"pˈɑ̃tɑ, mˈɑ̃nɑ, sˈɑ̃lɑ.",2.029,0.235,0.409,-24.578,207.867,35.283,-78.2
+modifier,mod_palatal_n,Palatalized: nʲ / tʲ,"nʲˈɑmɑ, tʲˈɑkɑ, lʲˈɑsɑ.",2.275,0.229,0.395,-24.415,208.65,34.233,-48.567
+pitch,pitch_downstep,Downstep arrow ↓,pɑ↓ tɑ↓ kɑ↓ mɑ↓.,1.696,0.191,0.488,-24.69,211.917,34.7,-100.333
+pitch,pitch_falling,Falling arrow ↘,pɑ↘ tɑ↘ kɑ↘ mɑ↘.,1.721,0.205,0.498,-24.637,209.767,38.4,-112.183
+pitch,pitch_level,Level arrow →,pɑ→ tɑ→ kɑ→ mɑ→.,1.75,0.209,0.496,-24.603,210.8,34.3,-91.7
+pitch,pitch_mixed,Alternating pitch ↗ ↘ → ↓,"pɑ↗ tɑ↘ kɑ→ mɑ↓, pɑ↗ tɑ↘ kɑ→ mɑ↓.",2.433,0.221,0.418,-24.61,206.65,33.767,-47.217
+pitch,pitch_rising,Rising arrow ↗,pɑ↗ tɑ↗ kɑ↗ mɑ↗.,1.692,0.19,0.489,-24.67,210.033,34.35,-96.7
+punctuation,punct_comma,Comma pauses,"pˈɑtɑ, mˈɑnɑ, sˈɑlɑ, kˈɑlɑ.",2.258,0.213,0.416,-24.447,208.25,35.833,-61.183
+punctuation,punct_ellipsis,Ellipsis pauses,pˈɑtɑ… mˈɑnɑ… sˈɑlɑ… kˈɑlɑ.,2.225,0.204,0.408,-24.427,209.383,36.533,-67.1
+punctuation,punct_emdash,Em-dash pauses,pˈɑtɑ — mˈɑnɑ — sˈɑlɑ — kˈɑlɑ.,2.254,0.208,0.406,-24.382,208.7,34.1,-62.117
+punctuation,punct_exclaim,Exclamation intonation !,pˈɑtɑ mˈɑnɑ! sˈɑlɑ kˈɑlɑ!,2.225,0.301,0.423,-24.377,207.967,36.783,-65.65
+punctuation,punct_question,Question intonation ?,pˈɑtɑ mˈɑnɑ? sˈɑlɑ kˈɑlɑ?,2.25,0.302,0.43,-24.373,207.933,39.433,-59.65
+punctuation,punct_semicolon,Semicolon pauses,pˈɑtɑ; mˈɑnɑ; sˈɑlɑ; kˈɑlɑ.,2.308,0.246,0.408,-24.455,207.733,36.783,-54.667
+punctuation,punct_space,Space only,pˈɑtɑ mˈɑnɑ sˈɑlɑ kˈɑlɑ,2.038,0.193,0.425,-24.385,209.383,35.75,-77.8
+stress,stress_final,Final stress: pɑtɑkˈɑ,"pɑtɑkˈɑ, pɑtɑkˈɑ.",1.933,0.218,0.482,-24.747,209.967,36.0,-80.933
+stress,stress_initial,Initial stress: pˈɑtɑkɑ,"pˈɑtɑkɑ, pˈɑtɑkɑ.",1.9,0.22,0.481,-24.733,209.033,33.917,-80.767
+stress,stress_medial,Medial stress: pɑtˈɑkɑ,"pɑtˈɑkɑ, pɑtˈɑkɑ.",1.908,0.214,0.49,-24.71,210.2,37.367,-77.4
+stress,stress_secondary,Secondary + primary: pˌɑtɑkˈɑmɑ,"pˌɑtɑkˈɑmɑ, pˌɑtɑkˈɑmɑ.",2.188,0.194,0.453,-24.603,207.233,36.667,-68.467

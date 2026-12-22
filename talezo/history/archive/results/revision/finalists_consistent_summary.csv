@@ -1,0 +1,13 @@
+priming,split,gid,acc_all6,acc_5nozh,acc_4lat,worst_rx_all6,worst_rx_5,worst_rx_4,worst_tx,word_dur_s,ir_raw_all6,ir_pen_all6,ir_raw_4lat,ir_pen_4lat
+fixed50_primed_kata,dev,CL_V_nasal_assim,0.7343,0.7194,0.7847,ja (45.8%),ja (45.8%),fr (61.9%),jf_alpha (55.3%),0.6349,10.368,9.054,11.081,9.898
+fixed50_primed_kata,dev,C_V_nasal_assim,0.6986,0.6817,0.7188,fr (49.4%),fr (49.4%),fr (49.4%),jf_alpha (62.8%),0.5849,10.708,9.200,11.017,9.553
+fixed50_primed_kata,dev,C_V_none,0.7750,0.7711,0.8340,ja (51.9%),ja (51.9%),fr (71.7%),jf_alpha (68.3%),0.6643,10.460,9.303,11.256,10.281
+fixed50_primed_kata,heldout,CL_V_nasal_assim,0.6675,0.6458,0.7238,ja (33.4%),ja (33.4%),fr (52.8%),jf_alpha (51.5%),0.6452,9.276,7.856,10.058,8.741
+fixed50_primed_kata,heldout,C_V_nasal_assim,0.5897,0.5800,0.6215,fr (36.2%),fr (36.2%),fr (36.2%),jf_alpha (51.4%),0.6032,8.765,7.148,9.237,7.652
+fixed50_primed_kata,heldout,C_V_none,0.7312,0.7365,0.7625,fr (62.6%),fr (62.6%),fr (62.6%),jf_alpha (62.7%),0.6734,9.735,8.490,10.152,8.978
+unprimed,dev,CL_V_nasal_assim,0.1968,0.2222,0.2514,zh (6.9%),ja (10.6%),en (18.6%),jf_alpha (10.8%),0.6349,2.778,1.655,3.550,2.272
+unprimed,dev,C_V_nasal_assim,0.1787,0.2000,0.1958,zh (7.2%),fr (10.0%),fr (10.0%),ff_siwis (11.9%),0.5849,2.739,1.585,3.002,1.786
+unprimed,dev,C_V_none,0.2949,0.3489,0.3167,zh (2.5%),fr (20.3%),fr (20.3%),ff_siwis (22.5%),0.6643,3.980,2.666,4.274,2.921
+unprimed,heldout,CL_V_nasal_assim,0.1604,0.1777,0.1979,zh (7.4%),ja (9.7%),fr (12.6%),jf_alpha (6.6%),0.6452,2.229,1.248,2.750,1.642
+unprimed,heldout,C_V_nasal_assim,0.1147,0.1290,0.1310,zh (4.3%),fr (8.3%),fr (8.3%),ff_siwis (7.4%),0.6032,1.705,0.857,1.948,1.023
+unprimed,heldout,C_V_none,0.2497,0.2907,0.2798,zh (4.5%),en (13.5%),en (13.5%),jf_alpha (17.0%),0.6734,3.325,2.124,3.725,2.458

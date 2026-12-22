@@ -1,0 +1,5 @@
+contrast,target,delta_dur_ms,dur_ci95,dur_d,delta_rms_db,rms_ci95,rms_d,delta_f0_st,f0_ci95,f0_d
+sec_head_effect (r1+sec_head - r1_only),syll5_Head,-10.94,"[-12.5, -9.3]",-0.88,-0.47,"[-0.77, -0.19]",-0.19,-0.12,"[-0.44, +0.15]",-0.06
+pri_head_boost (head_only - r1_only),syll5_Head,-4.17,"[-5.6, -2.6]",-0.35,0.1,"[-0.21, +0.39]",0.04,2.17,"[+1.78, +2.57]",0.83
+pri_r1_cost (head_only - r1_only),syll2_R1,4.17,"[+2.9, +5.5]",0.41,0.28,"[-0.12, +0.73]",0.09,-1.74,"[-2.03, -1.32]",-0.75
+sec_vs_pri_head (r1+sec_head - head_only),syll5_Head,-6.77,"[-8.2, -5.3]",-0.61,-0.56,"[-0.86, -0.28]",-0.24,-2.29,"[-2.75, -1.82]",-0.73

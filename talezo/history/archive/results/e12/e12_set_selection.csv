@@ -1,0 +1,10 @@
+min_acc,tau_sym_conf,n_posA_suffix,n_posB_particle,posA_top12,posB_top8_disj
+0.6,0.02,7,12,ro ki ka no da ko ri,ja mo ʃi na wa ʃo po de
+0.6,0.05,8,12,ro ki ka no da ko ri sa,ja mo ʃi na wa ʃo po de
+0.6,0.10,11,14,ro ki ka no da ko ri sa mo de do,ja ʃi na wa ma ʃo po ɡa
+0.5,0.02,8,15,ro ki ka no da ko ri ɡo,ja mo ʃi na wa ʃo po de
+0.5,0.05,11,17,ro ki ka no da ko ri sa ja ʧu ɡo,mo ʃi na wa ʃo po de ɡa
+0.5,0.10,17,22,ro ki ka no da ko ri sa mo de do ʃi,ja na wa ma ʃo po ɡa ni
+0.4,0.02,13,17,ro ki ka no da ko ri ɡo la tu ʃu fu,ja mo ʃi na wa ʃo po de
+0.4,0.05,17,22,ro ki ka no da ko ri sa ja ʧu ɡo la,mo ʃi na wa ʃo po de ɡa
+0.4,0.10,29,30,ro ki ka no da ko ri sa mo de do ʃi,ja na wa ma ʃo po ɡa ni

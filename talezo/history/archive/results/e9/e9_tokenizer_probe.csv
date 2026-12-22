@@ -1,0 +1,13 @@
+model_family,repo,orthography,format,n_words,n_sylls,total_tokens,tokens_per_word,tokens_per_syll,pct_single_syll_1tok
+qwen3_bonsai,Qwen/Qwen3-8B,digraph_ch_sh_ng,bare,500,1000,1318,2.636,1.318,54.5
+qwen3_bonsai,Qwen/Qwen3-8B,digraph_ch_sh_ng,hyphen,500,1000,1606,3.212,1.606,54.5
+qwen3_bonsai,Qwen/Qwen3-8B,digraph_ch_sh_ng,phrased,500,1000,1818,3.636,1.818,54.5
+qwen3_bonsai,Qwen/Qwen3-8B,one_char_c_x_q,bare,500,1000,1385,2.77,1.385,50.4
+qwen3_bonsai,Qwen/Qwen3-8B,one_char_c_x_q,hyphen,500,1000,1672,3.344,1.672,50.4
+qwen3_bonsai,Qwen/Qwen3-8B,one_char_c_x_q,phrased,500,1000,1885,3.77,1.885,50.4
+gemma_newest,google/gemma-4-E4B-it,digraph_ch_sh_ng,bare,500,1000,1180,2.36,1.18,72.7
+gemma_newest,google/gemma-4-E4B-it,digraph_ch_sh_ng,hyphen,500,1000,1726,3.452,1.726,72.7
+gemma_newest,google/gemma-4-E4B-it,digraph_ch_sh_ng,phrased,500,1000,1680,3.36,1.68,72.7
+gemma_newest,google/gemma-4-E4B-it,one_char_c_x_q,bare,500,1000,1253,2.506,1.253,61.6
+gemma_newest,google/gemma-4-E4B-it,one_char_c_x_q,hyphen,500,1000,1797,3.594,1.797,61.6
+gemma_newest,google/gemma-4-E4B-it,one_char_c_x_q,phrased,500,1000,1753,3.506,1.753,61.6

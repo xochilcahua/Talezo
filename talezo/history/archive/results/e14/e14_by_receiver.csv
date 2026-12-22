@@ -1,0 +1,13 @@
+cond,syll_len,en,es,fr,it,ja,zh
+standalone_repeat,1,0.472,0.472,0.5,0.444,0.667,0.528
+standalone_repeat,2,0.722,0.667,0.75,0.75,0.917,0.639
+standalone_repeat,3,1.0,1.0,1.0,1.0,0.944,0.972
+standalone_single,1,0.306,0.306,0.278,0.222,0.361,0.333
+standalone_single,2,0.611,0.667,0.667,0.667,0.75,0.667
+standalone_single,3,0.833,0.861,0.861,0.889,0.944,0.861
+turn_initial_repeat,1,0.778,1.0,0.917,0.833,0.778,0.861
+turn_initial_repeat,2,0.944,0.972,0.944,0.944,0.972,0.889
+turn_initial_repeat,3,0.833,0.833,0.833,0.861,0.806,0.833
+turn_initial_single,1,0.5,0.694,0.75,0.583,0.778,0.556
+turn_initial_single,2,0.639,0.889,0.972,0.75,0.944,0.639
+turn_initial_single,3,0.861,0.861,0.833,0.778,0.944,0.861

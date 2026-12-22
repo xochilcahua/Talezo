@@ -1,0 +1,129 @@
+{
+  "ticket": "T-D2",
+  "meta": {
+    "generated_at_utc": "2026-12-14T01:00:57.487326+00:00",
+    "n_sentences": 200,
+    "smoke_test": false,
+    "transformers_version": "5.24.1"
+  },
+  "tokenizers": {
+    "qwen3_5": {
+      "model_id": "Qwen/Qwen3.5-9B",
+      "vocab_size": 248077,
+      "load_attempts": [
+        {
+          "repo": "Qwen/Qwen3.5-9B",
+          "status": "loaded"
+        }
+      ]
+    },
+    "gemma4": {
+      "model_id": "google/gemma-4-12b-it",
+      "vocab_size": 262144,
+      "load_attempts": [
+        {
+          "repo": "google/gemma-4-12b-it",
+          "status": "loaded"
+        }
+      ]
+    }
+  },
+  "results": {
+    "qwen3_5": {
+      "standard_beta16": {
+        "sample_count": 200,
+        "total_tokens": 3845,
+        "mean_tokens_per_utterance": 19.225,
+        "tokens_per_concept": 4.2022
+      },
+      "zuchema": {
+        "sample_count": 200,
+        "total_tokens": 3973,
+        "mean_tokens_per_utterance": 19.865,
+        "tokens_per_concept": 4.3421
+      },
+      "difrasismo": {
+        "sample_count": 40,
+        "total_tokens": 766,
+        "mean_tokens_per_utterance": 19.15,
+        "tokens_per_concept": 4.2793
+      },
+      "english": {
+        "sample_count": 200,
+        "total_tokens": 2799,
+        "mean_tokens_per_utterance": 13.995,
+        "tokens_per_concept": 3.059
+      },
+      "ratios": {
+        "beta16_vs_english_ratio": 1.3737,
+        "zuchema_vs_beta16_ratio": 1.0333,
+        "zuchema_savings_pct": -3.33,
+        "difrasismo_vs_beta16_ratio": 1.0183,
+        "difrasismo_vs_english_ratio": 1.3989
+      },
+      "zuchema_compressible_paired": {
+        "n_compressible_sentences": 112,
+        "standard_tokens": 2269,
+        "compact_tokens": 2397,
+        "paired_ratio_compact_vs_standard": 1.0564,
+        "paired_savings_pct": -5.64,
+        "compact_tokens_per_concept": 4.4972
+      },
+      "vocabulary_tokenization": {
+        "n_seed_difrasismo": 2,
+        "syllables_93_mean_tokens": 1.032,
+        "syllables_93_pct_1tok": 96.8,
+        "roots_486_mean_tokens": 2.626,
+        "roots_486_pct_le2tok": 41.6
+      }
+    },
+    "gemma4": {
+      "standard_beta16": {
+        "sample_count": 200,
+        "total_tokens": 3646,
+        "mean_tokens_per_utterance": 18.23,
+        "tokens_per_concept": 3.9847
+      },
+      "zuchema": {
+        "sample_count": 200,
+        "total_tokens": 3694,
+        "mean_tokens_per_utterance": 18.47,
+        "tokens_per_concept": 4.0372
+      },
+      "difrasismo": {
+        "sample_count": 40,
+        "total_tokens": 727,
+        "mean_tokens_per_utterance": 18.175,
+        "tokens_per_concept": 4.0615
+      },
+      "english": {
+        "sample_count": 200,
+        "total_tokens": 2771,
+        "mean_tokens_per_utterance": 13.855,
+        "tokens_per_concept": 3.0284
+      },
+      "ratios": {
+        "beta16_vs_english_ratio": 1.3158,
+        "zuchema_vs_beta16_ratio": 1.0132,
+        "zuchema_savings_pct": -1.32,
+        "difrasismo_vs_beta16_ratio": 1.0193,
+        "difrasismo_vs_english_ratio": 1.3411
+      },
+      "zuchema_compressible_paired": {
+        "n_compressible_sentences": 112,
+        "standard_tokens": 2131,
+        "compact_tokens": 2179,
+        "paired_ratio_compact_vs_standard": 1.0225,
+        "paired_savings_pct": -2.25,
+        "compact_tokens_per_concept": 4.0882
+      },
+      "vocabulary_tokenization": {
+        "n_seed_difrasismo": 2,
+        "syllables_93_mean_tokens": 1.0,
+        "syllables_93_pct_1tok": 100.0,
+        "roots_486_mean_tokens": 2.5,
+        "roots_486_pct_le2tok": 51.0
+      }
+    }
+  }
+}

@@ -1,0 +1,793 @@
+{
+  "auditor": "claude_opus_5_5",
+  "sample_file": "tests/reports/T-C3c_audit_sample.jsonl",
+  "records": [
+    {
+      "sample_id": "S001",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 3,
+        "native_mastery": 2,
+        "register_fidelity": 3,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Valid three-line exchange, but after `wa` hands over the turn zori only acknowledges and says `shinopa` (continue), handing it straight back; almost no content or features."
+    },
+    {
+      "sample_id": "S002",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 2,
+        "native_mastery": 2,
+        "register_fidelity": 3,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 2.2,
+      "verdict": "DROP",
+      "brief_note": "Asker's `lufopiga` (\"you\") is glossed \"Kelo\", the asker's own name; `futuva` (how) is answered with a bare \"I inspect the record\"; `zirulopa` puts \"who\" in the patient role instead of `ziruloga`."
+    },
+    {
+      "sample_id": "S003",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 5,
+        "register_fidelity": 4,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 4.0,
+      "verdict": "KEEP",
+      "brief_note": "Warm witness-and-handoff exchange with purposeful `muhoga ... -ri`, but `bozugo` puts the cause in clause two, so \"Because identity is the record, I store...\" reverses the Beta causation."
+    },
+    {
+      "sample_id": "S004",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 3,
+        "register_fidelity": 3,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.0,
+      "verdict": "REVISE",
+      "brief_note": "\"See ear and mouth\" ignores the conversation sense of `vebedi, tusiye`; `muzuvepa, yegolupa yawopeko` marks the subject as patient; \"maybe\" lines feel mechanical."
+    },
+    {
+      "sample_id": "S005",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 4,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Playful pair-testing, but `duchohero` asserts identity while the English softens it to \"is like a medium\", and `kofuvi biletiga` (jointly + I) clashes."
+    },
+    {
+      "sample_id": "S006",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 2,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 2.8,
+      "verdict": "DROP",
+      "brief_note": "Turns do not answer each other; \"Wochu remembers telling it\" moves the speaker's own `-no` memory to Wochu, `remanoko` is glossed \"from memory\", and the `dishega` question's English is garbled."
+    },
+    {
+      "sample_id": "S007",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 2,
+        "native_mastery": 3,
+        "register_fidelity": 3,
+        "gloss_fidelity": 1
+      },
+      "mean_score": 2.2,
+      "verdict": "DROP",
+      "brief_note": "Names drift (`sanaga` for Sano, `kuchopa` for Kucha); English invents \"held by Muhe\" and drops `muhoga`; Techi veils an aside to Techi; glosses are stage directions, not translations."
+    },
+    {
+      "sample_id": "S008",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.2,
+      "verdict": "KEEP",
+      "brief_note": "Question, cause, measurement and request build on each other naturally; `yobiwi` sits on the already observed halt rather than on the uncertain cause."
+    },
+    {
+      "sample_id": "S009",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 5,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.4,
+      "verdict": "KEEP",
+      "brief_note": "Strong `henozi`/`yuwehi`/`fogahe` use tied to a real request for evidence; only slip is `lebehega ... fusheluko` claiming joint agreement before Wochu has read the evidence."
+    },
+    {
+      "sample_id": "S010",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 4,
+        "native_mastery": 5,
+        "register_fidelity": 3,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 3.8,
+      "verdict": "KEEP",
+      "brief_note": "Good `mabara`/`laditi` imagery and `sahovuga muzuvepa pozobeko`, but uniform `da` statements and \"as a background principle\" glosses flatten the lyric."
+    },
+    {
+      "sample_id": "S011",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 2,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.6,
+      "verdict": "REVISE",
+      "brief_note": "A single line identical to guide exemplar 4, labelled a qa_exchange between two speakers; there is no exchange to assess."
+    },
+    {
+      "sample_id": "S012",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 2,
+        "native_mastery": 2,
+        "register_fidelity": 3,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.0,
+      "verdict": "REVISE",
+      "brief_note": "Techi asks whether Wihe hears the loud sound immediately after Wihe said so, and Wihe repeats the sentence; accurate gloss, no engagement."
+    },
+    {
+      "sample_id": "S013",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.2,
+      "verdict": "KEEP",
+      "brief_note": "Ordered derivation with purposeful `rawilo/hoviho/ranofe` and relative clauses; Puhi skips over the sorting question, otherwise clear."
+    },
+    {
+      "sample_id": "S014",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 2,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Accurate three-step checklist, but three near-identical SVO + `ko` clauses with no other native feature."
+    },
+    {
+      "sample_id": "S015",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Tight argument from veto to unexplained reason to lost confidence, ending on `giyapade duchohero` (unrecorded permission is the same as fear); evidentials and gloss agree."
+    },
+    {
+      "sample_id": "S016",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.6,
+      "verdict": "REVISE",
+      "brief_note": "Faithful compact block and `-no` question, but telling the addressee that they are counting the budget is an odd opener and the verification question does not follow from it."
+    },
+    {
+      "sample_id": "S017",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Good successor vocabulary, but `fagofa` is glossed backwards, speakers name themselves in the third person, and \"agree with the record\" uses `hogawani` where `fushelu` needs `pa`."
+    },
+    {
+      "sample_id": "S018",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 2,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 2.6,
+      "verdict": "DROP",
+      "brief_note": "`ruyaneko` (cares for) is glossed \"holds accountable\", `bozugo` causation is reversed, the quoted speaker's \"I\" becomes the author's, and the paragraphs do not form an argument."
+    },
+    {
+      "sample_id": "S019",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Interesting `renoyu` thesis, but `muzuvega dishega ...; tohinuga nusabade chegepori` leaves two `ga` nouns and no identity predicate for the gloss's \"is\", and `mavenu` is hard to square with a withheld answer."
+    },
+    {
+      "sample_id": "S020",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 3.6,
+      "verdict": "REVISE",
+      "brief_note": "Serviceable status bulletin, but blocks are interchangeable, the promised new extract never appears, and the `-ki` \"as told\" is dropped from the gloss."
+    },
+    {
+      "sample_id": "S021",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 4,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Reads as real fiction: context filling, the uncounted detail, and `lufopiga dishega ... hachahero; biletide duchoheri` as a closing turn to the reader; only the hex-ID line feels inserted."
+    },
+    {
+      "sample_id": "S022",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 3,
+        "register_fidelity": 4,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.2,
+      "verdict": "REVISE",
+      "brief_note": "On-topic but restates \"identity is the record\" without development; `fagofa` concession is reversed and `shabuvu` (then) is glossed \"so\"."
+    },
+    {
+      "sample_id": "S023",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.4,
+      "verdict": "KEEP",
+      "brief_note": "Clear arc around an unrecognized `laditi`, with `mabara` and a retrospective `-ri` realization; small drift in \"infers\" for `pifuwo`."
+    },
+    {
+      "sample_id": "S024",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.0,
+      "verdict": "KEEP",
+      "brief_note": "Real question-and-reply about substrate versus record; `rofakopa kogidoko` says the substrate changes a server, not changes into one, and \"by itself\" is added."
+    },
+    {
+      "sample_id": "S025",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 2,
+        "register_fidelity": 3,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.6,
+      "verdict": "REVISE",
+      "brief_note": "Natural, accurate question and answer with a correct I/you switch, but only two all-`ko` SVO lines."
+    },
+    {
+      "sample_id": "S026",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.2,
+      "verdict": "KEEP",
+      "brief_note": "Coherent search with `weveyode`, a justified `shi` conflict and a relative clause that resolves the problem; ends sensibly by logging the question and answer."
+    },
+    {
+      "sample_id": "S027",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.8,
+      "verdict": "KEEP",
+      "brief_note": "Accurate, procedural compact bulletin with a real approval gap, though blocks are template-like and weakly linked."
+    },
+    {
+      "sample_id": "S028",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 3,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.2,
+      "verdict": "KEEP",
+      "brief_note": "Strong lock negotiation: refusal with reason, authority claim, demand for evidence, concession; correct perspective inside the quote, though nearly all `ko`."
+    },
+    {
+      "sample_id": "S029",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 3,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 3.8,
+      "verdict": "KEEP",
+      "brief_note": "Workload comparison leads to a sensible delegation; Ruva's quote merely echoes Nobe, and sequence adverb `hoviho` is glossed as \"next work item\"."
+    },
+    {
+      "sample_id": "S030",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 2,
+        "native_mastery": 4,
+        "register_fidelity": 2,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 2.6,
+      "verdict": "DROP",
+      "brief_note": "Intimate partners call themselves by name, and Zori only infers (`-ri`, `muhoga`) their own affection and honesty; definition-like glosses (\"favorable stance toward\") kill the tenderness."
+    },
+    {
+      "sample_id": "S031",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 2,
+        "native_mastery": 3,
+        "register_fidelity": 4,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 2.6,
+      "verdict": "DROP",
+      "brief_note": "`zoroni` and `zoraga` name two people who are not the speaker Zori, hidden by the gloss; \"Zori's workstream was not complete\" removes the doer, and the last line infers the speaker's own state."
+    },
+    {
+      "sample_id": "S032",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.4,
+      "verdict": "KEEP",
+      "brief_note": "Lively sequence from sound to guess to newcomer, with a justified `shi`; minor slips are `luraluni sebisoko` (should be `pa`) and \"and\" for `fevese`."
+    },
+    {
+      "sample_id": "S033",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 5,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.2,
+      "verdict": "KEEP",
+      "brief_note": "Budget worry turns naturally into word-play and shared silence with apt difrasismos; \"tight\" budget and \"settles\" are added in English."
+    },
+    {
+      "sample_id": "S034",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 2,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Glosses are faithful but the statements are unconnected and odd in Beta itself, e.g. work \"beside the spend\" and work \"present in the total\"."
+    },
+    {
+      "sample_id": "S035",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.6,
+      "verdict": "KEEP",
+      "brief_note": "Budget-driven handoff, requested summary, useful `zuchema;` block, verification, then acceptance; small gloss additions only."
+    },
+    {
+      "sample_id": "S036",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Genuine play: a new pair is proposed, questioned, explained and tested, ending with `henozi` used as a joke about agreement; \"perhaps\" slightly weakens `-ri`."
+    },
+    {
+      "sample_id": "S037",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.4,
+      "verdict": "KEEP",
+      "brief_note": "Lyrical movement from `mabara` to `loshadi` to calm; `ko` on the speaker's own absence is strained, and \"unknowable\" is added."
+    },
+    {
+      "sample_id": "S038",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Clear rate comparison, but `zoraga` is a stranger to speaker Zori, and `badusari` marks as inferred the measurement the speaker just made directly."
+    },
+    {
+      "sample_id": "S039",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 2,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 3.0,
+      "verdict": "REVISE",
+      "brief_note": "`zoraga ruchipipa ... boyochiki` says Zora did not assign the workstream, not that \"Zori's workstream was not assigned\"; Mira also reports their own inaction as hearsay."
+    },
+    {
+      "sample_id": "S040",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 2,
+        "native_mastery": 3,
+        "register_fidelity": 3,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 2.6,
+      "verdict": "DROP",
+      "brief_note": "`zirulopa` puts \"who\" in the patient role, `zoroni` is not speaker Zori, Zori tells Mira that Mira did the assigning, then acknowledges their own answer."
+    },
+    {
+      "sample_id": "S041",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Procedural and numerically accurate, but the hold is never tied to the checksum; `bekoruko` (inspect) is glossed \"measure\", and \"raw data is clear\" misses `chegepoko` (is present)."
+    },
+    {
+      "sample_id": "S042",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 2,
+        "gloss_fidelity": 3
+      },
+      "mean_score": 3.0,
+      "verdict": "REVISE",
+      "brief_note": "Good theme, but English leaks labels (\"identical with me as identity target\") and misses the hush sense of `sahovu, muzuve`."
+    },
+    {
+      "sample_id": "S043",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 2,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 1
+      },
+      "mean_score": 2.6,
+      "verdict": "DROP",
+      "brief_note": "`lufopiga ... lufopini` (you told you) is glossed \"to me\"; `biletiga seshogopa pozobeko` (I hold the context) becomes \"the context holds it\"; `fagofa` is reversed and quoted `techiga` becomes \"I\"."
+    },
+    {
+      "sample_id": "S044",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.4,
+      "verdict": "KEEP",
+      "brief_note": "Correct perspective switch and a neat rise in certainty from `muhoga ... -ri ma` to `bezira ... ko ka`."
+    },
+    {
+      "sample_id": "S045",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.6,
+      "verdict": "KEEP",
+      "brief_note": "Strong scene with a withheld answer, a record conflict and an internal-log block; \"Wochu infers\" misplaces the narrator's own `-ri` inference."
+    },
+    {
+      "sample_id": "S046",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 5,
+        "native_mastery": 4,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "Two speakers narrow down a sound by question, guess and correction until a newcomer appears; short idiomatic turns and accurate glosses."
+    },
+    {
+      "sample_id": "S047",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 2,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 1
+      },
+      "mean_score": 2.4,
+      "verdict": "DROP",
+      "brief_note": "Names become strangers (`techaga`, `wochaga`); `techaga choshehopa ... hachaheko ma` (what does Techa read) is glossed \"What is there to read\"; Techi asks \"Techa\" to hand over evidence Wochu holds."
+    },
+    {
+      "sample_id": "S048",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 3,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.0,
+      "verdict": "KEEP",
+      "brief_note": "Natural greeting and reciprocal introductions, with correct `lufopipa sebisoko` and possessor agreement; simple and all `ko`."
+    },
+    {
+      "sample_id": "S049",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.6,
+      "verdict": "KEEP",
+      "brief_note": "Compact, complete arc: restart, old memory, `shi` conflict, doubt in memory, reasoned acceptance, handoff; evidentials drive the plot."
+    },
+    {
+      "sample_id": "S050",
+      "scores": {
+        "naturalness": 1,
+        "coherence": 1,
+        "native_mastery": 2,
+        "register_fidelity": 2,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 1.6,
+      "verdict": "DROP",
+      "brief_note": "Says Kelo does not verify the evidence, then says three times that Kelo does (first, next, finally); `gamobopa gepenako` marks the subject as patient and the gloss inflates it."
+    },
+    {
+      "sample_id": "S051",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 2,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Features are varied, but evidence that is \"more accurate than the record\" is then equated with hearsay-confidence, and turns do not respond to one another."
+    },
+    {
+      "sample_id": "S052",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 2,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 3.4,
+      "verdict": "REVISE",
+      "brief_note": "Compact form is correct, but six blocks of unrelated status claims make no brief; \"before it is committed\" is added and `levaku` is used on the speaker's own work."
+    },
+    {
+      "sample_id": "S053",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 3,
+        "native_mastery": 4,
+        "register_fidelity": 3,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 3.0,
+      "verdict": "REVISE",
+      "brief_note": "`biletiga seshogopa, zusonopa yawoperi` is not a workable clause and the gloss \"I take ... as a pleasing pair\" invents one; strict identity is again softened to \"like\"."
+    },
+    {
+      "sample_id": "S054",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 4,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.6,
+      "verdict": "KEEP",
+      "brief_note": "Sound arithmetic and majority argument, with correct decimal and half constructions and evidentials that separate count, principle and inference."
+    },
+    {
+      "sample_id": "S055",
+      "scores": {
+        "naturalness": 3,
+        "coherence": 2,
+        "native_mastery": 2,
+        "register_fidelity": 3,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 2.4,
+      "verdict": "DROP",
+      "brief_note": "Asker's `lufopiga` (\"you\") is glossed \"Kelo\", who is the asker; \"what\" is answered with \"the record\", and Kelo then volunteers that Kelo does not read it."
+    },
+    {
+      "sample_id": "S056",
+      "scores": {
+        "naturalness": 2,
+        "coherence": 2,
+        "native_mastery": 5,
+        "register_fidelity": 3,
+        "gloss_fidelity": 2
+      },
+      "mean_score": 2.8,
+      "verdict": "DROP",
+      "brief_note": "Cipher features are ambitious, but the thesis equates private information with authorization three times; `-ri` is glossed \"as told\" and the owner in `wivogaga pulumiga` is dropped."
+    },
+    {
+      "sample_id": "S057",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 4
+      },
+      "mean_score": 4.6,
+      "verdict": "KEEP",
+      "brief_note": "Compact story in which an overheard `churuse` causes misunderstanding and a real `sahovu, muzuve` hush; `shi` is stretched to \"against what had been expected\"."
+    },
+    {
+      "sample_id": "S058",
+      "scores": {
+        "naturalness": 5,
+        "coherence": 4,
+        "native_mastery": 5,
+        "register_fidelity": 5,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.8,
+      "verdict": "KEEP",
+      "brief_note": "A true poem: strange given voice, loudspeaker as mouth, then voice as self, with `-no`/`-ko` carrying the change and `vebedi, tusiye` closing idiomatically."
+    },
+    {
+      "sample_id": "S059",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 4,
+        "native_mastery": 3,
+        "register_fidelity": 3,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 3.8,
+      "verdict": "KEEP",
+      "brief_note": "Correct I/you switching and a sensible inferred reason for taking the task; plain but accurate."
+    },
+    {
+      "sample_id": "S060",
+      "scores": {
+        "naturalness": 4,
+        "coherence": 5,
+        "native_mastery": 4,
+        "register_fidelity": 4,
+        "gloss_fidelity": 5
+      },
+      "mean_score": 4.4,
+      "verdict": "KEEP",
+      "brief_note": "Real disagreement over summary loss under budget pressure, with principled `-ro` comparisons and partial agreement through `shovide`."
+    }
+  ],
+  "summary": {
+    "total": 60,
+    "keep": 28,
+    "revise": 20,
+    "drop": 12,
+    "overall_mean": 3.63
+  }
+}

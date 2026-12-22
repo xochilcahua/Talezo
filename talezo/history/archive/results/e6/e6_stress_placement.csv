@@ -1,0 +1,4 @@
+stress_mode,mean_acc,mean_beat_strength
+final,0.8313,4.218
+penultimate,0.8167,5.603
+initial,0.8027,5.603
