@@ -10,7 +10,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling
 
 | Workstream | Owner | Sequence & Scope |
 |---|---|---|
-| **A1. Talezo Language LoRA & Base Merge** | Teo | Train Talezo v1.0 Language LoRA, merge into static **Talezo Base**, verify with `../talezo/evaluation/` (Stages 1-8). |
+| **A1. Talezo Language LoRA & Base Merge (`DONE`)** | Teo | Frozen **`Talezo-9B`** (merged BF16 + `Q4_K_M` GGUF) and **`Talezo-9B-LoRA`** (`600/600` held-out). See [`MODELS.md`](MODELS.md). |
 | **A2. Physical Sculptures & Audio Hardware** | Teo | Sculpture fabrication, loudspeakers, amplifiers, and 6-channel physical audio routing. |
 | **B1. Multi-Agent Layer (TinyTroupe) & 6h Profile** | Alan | 6-agent conversation layer in TinyTroupe + full 6-hour run on a single `Qwen3.5-9B` (8-bit) with VRAM, RAM, and context memory profiling for RTX 4060 Ti (16 GB). |
 | **B2. Arbiter Decision Model** | Alan | Lightweight local decision model (**Arbiter**) for turn selection, **True Cut-Off** **Interruptions**, off-turn **Compaction**, anti-collapse, and **Lead-Time Buffer**. |
@@ -20,6 +20,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling
 ## Folder Map
 
 - [`CONTEXT.md`](CONTEXT.md): Installation vision, design principles, and boundary with `../talezo/`.
+- [`MODELS.md`](MODELS.md): Download links, naming (`Talezo-9B`, `Talezo-9B-LoRA`), and runtime usage notes for the frozen v1.0 model release.
 - [`ROADMAP.md`](ROADMAP.md): Sequenced milestones, component explanations, memory profiling targets, and exit checks.
 - [`GLOSSARY.md`](GLOSSARY.md): Canonical domain terms for the installation.
 - [`AGENTS.md`](AGENTS.md): Working rules for agents and design sessions in this folder.

@@ -19,10 +19,10 @@ The **Arbiter** is a fast, compact local decision model (~0.8B to 3B parameters,
 
 ## Workstream A (Teo): Language Model & Physical Installation
 
-1. **A1 — Talezo v1.0 Language LoRA & Base Merge**
-   - Train the Talezo v1.0 Language LoRA on `../talezo/datasets/` (35k synthetic SFT + 488 curated organic dialogues + 3k DPO + 4k replay) and merge it into the static **Talezo Base**.
-   - **Verification gate:** Free-generation outputs must pass `../talezo/evaluation/run_all_validators.py` (Layers L1-L6) and Stages 7-8 blind audits.
-   - Deliverable: Merged **Talezo Base** checkpoint (and quantized runtime build) ready to drop into Workstream B.
+1. **A1 — Talezo v1.0 Language LoRA & Base Merge (`DONE` — Frozen as `Talezo-9B` & `Talezo-9B-LoRA`)**
+   - Trained `Talezo-9B-LoRA` (`r=64`, `lora_alpha=128` on `Qwen/Qwen3.5-9B`: 2 epochs SFT on ~51k rows + 1 epoch DPO on 3k pairs) and merged it into the static **`Talezo-9B`** base (`merged_bf16` + `Q4_K_M` GGUF).
+   - **Verified benchmarks:** `600/600` (100.00%) parse and plausibility on unseen held-out dialogues; `95.95%` parse on free 12-turn self-play; `88.40%` parse and Layer 2 + Layer 6 PASS across 12 genres (`4.67/5` blind audit in poetry and political essays).
+   - **Downloads & prompting guide:** See [`MODELS.md`](MODELS.md) for the shared Google Drive links and [`research/talezo_9b_empirical_findings.md`](research/talezo_9b_empirical_findings.md) for required Talezo `Speaker / Listener / Context / Memory` prompting format, runtime guard, and the emergent `shi` broadening observation.
 2. **A2 — Physical Sculptures & 6-Channel Audio Hardware**
    - Fabricate the 6 sculptures, speakers, amplifiers, and discrete 6-channel audio routing (7.1 USB sound card or Arduino line-level relay router, ADR 0008).
 
