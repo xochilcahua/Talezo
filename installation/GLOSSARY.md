@@ -25,8 +25,8 @@ The evaluation entity inside the offline self-reinforcement loop that grades can
 _Avoid_: Supervisor, censor, room referee
 
 **Peer Primer**:
-A brief self-written description that each **Sculpture** authors about itself and shares into the starting context of the other **Sculptures** before a **Daily Run**.
-_Avoid_: Bio, system prompt, intro card
+A set of subjective, variable-length Talezo impressions (**Personal Diary** entries) that each **Sculpture** forms about the other **Sculptures** during offline introductory encounters (1-on-1s + group session) and carries into the starting `Memory:` block of every **Daily Run** without retaining the encounter transcripts themselves.
+_Avoid_: Bio, system prompt, intro card, uniform profile
 
 ## Room Loop, Scheduling, and Disappearance
 

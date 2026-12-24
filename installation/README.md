@@ -34,6 +34,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling
   - [`0007`](docs/adr/0007-structural-arbiter-anti-collapse.md): Structural-only Arbiter anti-collapse guardrails
   - [`0008`](docs/adr/0008-hardware-audio-routing-and-tts.md): Exhibition hardware (RTX 4060 Ti 16 GB), 6-channel audio routing, and TTS stack
   - [`0009`](docs/adr/0009-talezo-9b-v1-freeze-and-runtime-contract.md): `Talezo-9B` & `Talezo-LoRA` v1.0 freeze, Google Drive release, and Workstream B runtime contract
+  - [`0010`](docs/adr/0010-interactive-social-primers-and-personal-diaries.md): Interactive Social Primers (Personal Diaries) and organic group volubility
 - [`research/`](research/): Empirical findings (`talezo_9b_empirical_findings.md`, `personality_growth_empirical_findings.md`), personality architecture research (`personality_architecture_research.md`), and multi-agent loop foundations (`conversation_loop_foundations.md`).
 
 Implementation folders (`runtime/`, `language_training/`, `personality_training/`, `hardware/`) will be created as concrete code and schematics are added.
