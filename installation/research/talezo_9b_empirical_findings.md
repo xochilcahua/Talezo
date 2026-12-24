@@ -1,6 +1,6 @@
 # Talezo-9B v1.0 Empirical Findings & Workstream B Prompting Guide
 
-**Model:** `Talezo-9B` (merged 16-bit base on `Qwen/Qwen3.5-9B`, trained via `r=64`, `lora_alpha=128` QLoRA: 2 epochs SFT on ~51k rows + 1 epoch DPO on 3k pairs) and its standalone adapter **`Talezo-9B-LoRA`**.
+**Model:** `Talezo-9B` (merged 16-bit base on `Qwen/Qwen3.5-9B`, trained via `r=64`, `lora_alpha=128` QLoRA: 2 epochs SFT on ~51k rows + 1 epoch DPO on 3k pairs) and its standalone adapter **`Talezo-LoRA`**.
 
 This document records two high-value empirical findings from training and auditing `Talezo-9B` v1.0:
 1. A genuine emergent linguistic shift (**semantic broadening of `shi`**) worth preserving for the language record and project essay.

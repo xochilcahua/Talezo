@@ -10,7 +10,7 @@ This document links to the frozen v1.0 trained weights for **Talking Sculptures 
 |---|---|---|---|
 | **`Talezo-9B-BF16/`** | Merged 16-bit safetensors (~18 GB) | `Qwen/Qwen3.5-9B` | Official frozen **Talezo Base** for downstream **Personality LoRA** training (Workstream B4) or custom quantization (`Q8_0`, AWQ, EXL2). |
 | **`Talezo-9B-Q4_K_M/`** | 4-bit GGUF (~5.8 GB) + `Modelfile` | `Qwen/Qwen3.5-9B` | Ready-to-run quantized **Talezo Base** for local RTX 4060 Ti (16 GB VRAM) inference via Ollama or `llama.cpp`. |
-| **`Talezo-9B-LoRA/`** | Standalone PEFT LoRA adapter (`r=64`, `lora_alpha=128`) | `Qwen/Qwen3.5-9B` | Unmerged Talezo v1.0 language adapter (all 7 attention + MLP projections) for attaching directly to `Qwen/Qwen3.5-9B`. |
+| **`Talezo-LoRA/`** | Standalone PEFT LoRA adapter (`r=64`, `lora_alpha=128`) | `Qwen/Qwen3.5-9B` | Unmerged Talezo v1.0 language adapter (all 7 attention + MLP projections) for attaching directly to `Qwen/Qwen3.5-9B`. |
 
 ## Verified Benchmarks (`Talezo-9B` v1.0)
 

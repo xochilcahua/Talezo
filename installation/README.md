@@ -10,7 +10,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling
 
 | Workstream | Owner | Sequence & Scope |
 |---|---|---|
-| **A1. Talezo Language LoRA & Base Merge (`DONE`)** | Teo | Frozen **`Talezo-9B`** (merged BF16 + `Q4_K_M` GGUF) and **`Talezo-9B-LoRA`** (`600/600` held-out). See [`MODELS.md`](MODELS.md). |
+| **A1. Talezo Language LoRA & Base Merge (`DONE`)** | Teo | Frozen **`Talezo-9B`** (merged BF16 + `Q4_K_M` GGUF) and **`Talezo-LoRA`** (`600/600` held-out). See [`MODELS.md`](MODELS.md). |
 | **A2. Physical Sculptures & Audio Hardware** | Teo | Sculpture fabrication, loudspeakers, amplifiers, and 6-channel physical audio routing. |
 | **B1. Multi-Agent Layer (TinyTroupe) & 6h Profile** | Alan | 6-agent conversation layer in TinyTroupe + full 6-hour run on a single `Qwen3.5-9B` (8-bit) with VRAM, RAM, and context memory profiling for RTX 4060 Ti (16 GB). |
 | **B2. Arbiter Decision Model** | Alan | Lightweight local decision model (**Arbiter**) for turn selection, **True Cut-Off** **Interruptions**, off-turn **Compaction**, anti-collapse, and **Lead-Time Buffer**. |
@@ -20,7 +20,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling
 ## Folder Map
 
 - [`CONTEXT.md`](CONTEXT.md): Installation vision, design principles, and boundary with `../talezo/`.
-- [`MODELS.md`](MODELS.md): Download links, naming (`Talezo-9B`, `Talezo-9B-LoRA`), and runtime usage notes for the frozen v1.0 model release.
+- [`MODELS.md`](MODELS.md): Download links, naming (`Talezo-9B`, `Talezo-LoRA`), and runtime usage notes for the frozen v1.0 model release.
 - [`ROADMAP.md`](ROADMAP.md): Sequenced milestones, component explanations, memory profiling targets, and exit checks.
 - [`GLOSSARY.md`](GLOSSARY.md): Canonical domain terms for the installation.
 - [`AGENTS.md`](AGENTS.md): Working rules for agents and design sessions in this folder.
@@ -30,9 +30,10 @@ See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling
   - [`0003`](docs/adr/0003-daily-resets-and-mid-term-window-coherence.md): Daily Resets (zero carry-over) and Arbiter-scheduled Compaction
   - [`0004`](docs/adr/0004-async-arbiter-lead-time-buffer-and-true-cutoff.md): Async Arbiter, Lead-Time Buffer, and True Cut-Off Interruptions
   - [`0005`](docs/adr/0005-progressive-disappearance-after-the-last-voice.md): Progressive Disappearance ("After the Last Voice")
-  - [`0006`](docs/adr/0006-big-five-personality-seed-and-rl-loop.md): Big Five Personality Seed and self-reinforcement loop
+  - [`0006`](docs/adr/0006-big-five-personality-seed-and-rl-loop.md): Four-block empirical Personality Seed and native-Talezo RL growth loop
   - [`0007`](docs/adr/0007-structural-arbiter-anti-collapse.md): Structural-only Arbiter anti-collapse guardrails
   - [`0008`](docs/adr/0008-hardware-audio-routing-and-tts.md): Exhibition hardware (RTX 4060 Ti 16 GB), 6-channel audio routing, and TTS stack
-- [`research/`](research/): Adapted multi-agent loop research and failure-mode notes for the live room.
+  - [`0009`](docs/adr/0009-talezo-9b-v1-freeze-and-runtime-contract.md): `Talezo-9B` & `Talezo-LoRA` v1.0 freeze, Google Drive release, and Workstream B runtime contract
+- [`research/`](research/): Empirical findings (`talezo_9b_empirical_findings.md`), personality architecture research (`personality_architecture_research.md`), and multi-agent loop foundations (`conversation_loop_foundations.md`).
 
 Implementation folders (`runtime/`, `language_training/`, `personality_training/`, `hardware/`) will be created as concrete code and schematics are added.
