@@ -15,7 +15,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling
 | **B1. Multi-Agent Layer (TinyTroupe) & 6h Profile** | Alan | 6-agent conversation layer in TinyTroupe + full 6-hour run on a single `Qwen3.5-9B` (8-bit) with VRAM, RAM, and context memory profiling for RTX 4060 Ti (16 GB). |
 | **B2. Arbiter Decision Model** | Alan | Lightweight local decision model (**Arbiter**) for turn selection, **True Cut-Off** **Interruptions**, off-turn **Compaction**, anti-collapse, and **Lead-Time Buffer**. |
 | **B3. TTS Evaluation (Kokoro vs MOSS-TTS)** | Alan | Benchmark replacing Kokoro-82M with MOSS-TTS (naturalness, latency, VRAM/RAM fit) after B1 and B2 pass. |
-| **B4. Personality LoRAs & Full Integration** | TBD (likely Alan) | Big Five **Personality LoRAs** + **Peer Primers** + full 6-hour TinyTroupe test with merged **Talezo Base** (after B1-B3 and A1). |
+| **B4. Personality LoRAs (`DONE`) & Integration** | Teo (LoRAs) / Alan (Integration) | 6 Round 2 `r=16` **Personality LoRAs** published in [`MODELS.md`](MODELS.md) (`88.1%` prompt-free grammar, `97.7%` unique). Next: self-written **Peer Primers** + 6h TinyTroupe integration. |
 
 ## Folder Map
 
@@ -34,6 +34,6 @@ See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling
   - [`0007`](docs/adr/0007-structural-arbiter-anti-collapse.md): Structural-only Arbiter anti-collapse guardrails
   - [`0008`](docs/adr/0008-hardware-audio-routing-and-tts.md): Exhibition hardware (RTX 4060 Ti 16 GB), 6-channel audio routing, and TTS stack
   - [`0009`](docs/adr/0009-talezo-9b-v1-freeze-and-runtime-contract.md): `Talezo-9B` & `Talezo-LoRA` v1.0 freeze, Google Drive release, and Workstream B runtime contract
-- [`research/`](research/): Empirical findings (`talezo_9b_empirical_findings.md`), personality architecture research (`personality_architecture_research.md`), and multi-agent loop foundations (`conversation_loop_foundations.md`).
+- [`research/`](research/): Empirical findings (`talezo_9b_empirical_findings.md`, `personality_growth_empirical_findings.md`), personality architecture research (`personality_architecture_research.md`), and multi-agent loop foundations (`conversation_loop_foundations.md`).
 
 Implementation folders (`runtime/`, `language_training/`, `personality_training/`, `hardware/`) will be created as concrete code and schematics are added.
