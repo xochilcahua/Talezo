@@ -56,3 +56,9 @@ Our unprompted 2-agent test (Suite B) revealed three concrete runtime pitfalls t
 ### Pitfall 3: Account for the Talezo Base's meta-epistemic topic gravity
 - **What happened:** With zero topic guidance, all three zero-seed pairs naturally gravitated toward Talezo's core AI-native themes (records, handoffs, vetoes, trust/doubt, borrowed-certainty, mirror-assent, identity).
 - **Implication for Workstream B:** This is an authentic fingerprint of the Talezo lexicon, not a bug — but to keep 6-hour gallery runs varied and alive, the **Personality LoRAs** (ADR 0006) and asymmetric starting **Memory:** blocks (in Talezo) should give each Sculpture distinct interests, sensitivities, and relational stances rather than identical epistemic-audit habits.
+
+### Pitfall 4: Prevent Shared-Context Contagion and Cross-Speaker Echoing
+- **What happened:** During the 24-turn 6-way introductory group session, Turns 1-13 hit `84.6%` grammar pass with sharp, distinct voices, but once a single malformed token (e.g., hallucinated `shiwi;`) or a verbatim cross-speaker echo entered the shared `Context:`, subsequent Sculptures copied it — pulling Turns 14-24 down to `18.2%` pass.
+- **Required runtime rule for Workstream B (TinyTroupe / Arbiter):** Never commit an invalid or echoing turn into the shared room transcript. Gate every generated turn **before** committing it to shared `Context:` with:
+  1. Up to 4 automatic retries against `talezo/evaluation/validator.py` + `check_plausibility` + no `<self>ga` / self-`duhisha`.
+  2. A simple anti-echo check rejecting any candidate with >80% token overlap against the last 4 room turns.
