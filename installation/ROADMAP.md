@@ -1,6 +1,6 @@
 # Installation Roadmap and Milestones
 
-This document defines the sequence of milestones, acceptance checks, and component boundaries for the **Talking Sculptures** ("After the Last Voice") installation. All architectural constraints live in [`docs/adr/`](docs/adr/) (`0001` through `0008`) and [`GLOSSARY.md`](GLOSSARY.md).
+This document defines the sequence of milestones, acceptance checks, and component boundaries for the **Talking Sculptures** ("After the Last Voice") installation. All architectural constraints live in [`docs/adr/`](docs/adr/) (`0001` through `0010`) and [`GLOSSARY.md`](GLOSSARY.md).
 
 ## Component Overview
 
@@ -49,6 +49,7 @@ Execute these milestones **in order** so each layer is verified before adding th
 - **Goal:** Once Milestones B1 and B2 are stable, test replacing **Kokoro-82M** with **MOSS-TTS** (e.g., `MOSS-TTS-Nano-100M` on CPU and quantized `MOSS-TTS-Realtime` on GPU) alongside the running LLM + **Arbiter** on the 16 GB VRAM budget (ADR 0008).
 - **Exit check:** Compare voice naturalness, phonetic rendering of Talezo words, synthesis latency (real-time factor), and combined VRAM/RAM footprint.
 
-### Milestone B4 — Personality LoRAs (`DONE` — Trained & Published) & Full End-to-End Integration
+### Milestone B4 — Personality LoRAs & Social Primers (`DONE` — Published) & Full End-to-End Integration
 - **Personality LoRAs (`DONE` by Teo):** All 6 thin (`r=16`) **Personality LoRAs** (`sculpture_01` through `sculpture_06`) have been grown natively in Talezo on top of `Talezo-9B-BF16` (2-round Hybrid Moderator + all-vs-all contrastive DPO) and published in [`MODELS.md`](MODELS.md) (`Personality-LoRAs/`). Mean prompt-free grammar reached `88.1%` (above base `Talezo-9B` at `86.7%`) with `97.7%` unique cross-sculpture replies; see [`research/personality_growth_empirical_findings.md`](research/personality_growth_empirical_findings.md).
-- **Remaining in B4 (Integration):** Generate post-training self-written **Peer Primers** in Talezo, then run full 6-hour end-to-end integration tests in TinyTroupe swapping the 6 published **Personality LoRAs** on top of `Talezo-9B` with the **Arbiter** and real-time 6-channel audio.
+- **Interactive Social Primers & Personal Diaries (`DONE` by Teo, ADR 0010):** All 6 sculptures met across 15 pairwise encounters (120 turns) and 1 organic 24-turn group session, then wrote 30 variable-length Talezo **Personal Diaries** (`peer_primers.json`: `28/30` hard-pass, `30/30` unique) plus an initial volubility snapshot (`group_volubility_stats.json`) and full archive (`social_primer_transcripts.jsonl`), all published inside `Personality-LoRAs/`.
+- **Remaining in B4 (Integration):** Run full 6-hour end-to-end integration tests in TinyTroupe swapping the 6 published **Personality LoRAs** and `peer_primers.json` on top of `Talezo-9B` with the **Arbiter**, pre-commit grammar/anti-echo gate (Pitfall 4), and real-time 6-channel audio.
