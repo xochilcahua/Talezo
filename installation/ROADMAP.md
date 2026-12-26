@@ -4,8 +4,8 @@ This document defines the sequence of milestones, acceptance checks, and compone
 
 ## Component Overview
 
-### Multi-Agent Conversation Layer (TinyTroupe)
-The conversation runtime manages 6 embodied **Sculptures** sharing one loaded base model (`Talezo Base`) with per-**Sculpture** private context, shared room transcript, **Peer Primers**, and hot-swapped **Personality LoRAs** (ADR 0001, ADR 0002). Exploring **TinyTroupe** as the orchestration layer provides structured agent state, memory boundaries, and multi-turn simulation hooks.
+### Multi-Agent Conversation Layer (Custom Python Runtime or TinyTroupe)
+The conversation runtime manages 6 embodied **Sculptures** sharing one loaded base model (`Talezo Base`) with per-**Sculpture** private context, shared room transcript, **Peer Primers**, and hot-swapped **Personality LoRAs** (ADR 0001, ADR 0002). A minimal standalone reference runtime is already provided in [`runtime/minimal_six_sculpture_loop.py`](runtime/minimal_six_sculpture_loop.py) (single-base PEFT adapter swapping, native 4-line Talezo prompt contract, `peer_primers.json` loading, and `<2 ms` pre-commit grammar/anti-echo gating). Workstream B can expand this custom Python runtime directly (recommended for native Talezo prompt fidelity and minimal RAM/VRAM overhead) or integrate the same prompt/adapter contract into **TinyTroupe**.
 
 ### Arbiter (Lightweight Decision Model)
 The **Arbiter** is a fast, compact local decision model (~0.8B to 3B parameters, such as a small Qwen, Gemma, or compact classifier/router) running asynchronously while the current **Turn** plays aloud (ADR 0004). It does not author dialogue; it outputs structured control decisions:
@@ -32,8 +32,8 @@ The **Arbiter** is a fast, compact local decision model (~0.8B to 3B parameters,
 
 Execute these milestones **in order** so each layer is verified before adding the next:
 
-### Milestone B1 — Multi-Agent Conversation Layer (TinyTroupe) & 6-Hour Memory Profile
-- **Goal:** Build the 6-agent conversation loop (using TinyTroupe) with shared/private memory, **Compaction**, clean-slate **Daily Resets**, and exponential **Disappearance** (ADRs 0003, 0005).
+### Milestone B1 — Multi-Agent Conversation Layer & 6-Hour Memory Profile
+- **Goal:** Build the 6-agent conversation loop (expanding [`runtime/minimal_six_sculpture_loop.py`](runtime/minimal_six_sculpture_loop.py) directly or via TinyTroupe) with shared/private memory, **Compaction**, clean-slate **Daily Resets**, and exponential **Disappearance** (ADRs 0003, 0005).
 - **Test setup:** Run a full **6-hour continuous session** using a **single shared `Qwen3.5-9B` model at 8-bit quantization** (swapping contexts across the 6 agents, before Talezo Base is plugged in).
 - **Required measurements:** Log peak and steady-state memory split clearly into:
   1. **GPU VRAM** (model weights + KV cache + runtime overhead)

@@ -33,11 +33,11 @@ After `talezo/` v1.0 was frozen and trained into `Talezo-9B` (and subsequently g
 | **1. Semantic broadening of `shi`** | Persistent across `Talezo-9B` and all 6 Personality LoRAs (`55.0%` in `mira`, `46.7%` in `wihe`) | Strict epistemic conflict between direct observation (`-ko`) and stored memory (`-no`) | Broadened into a general interpersonal and epistemic pushback / conflict marker between speakers. |
 | **2. Mid-turn `shi;` clause linking** | `24x` across ungated pairwise (`13x`), group (`9x`), and gated diaries (`2x`) | `shi` is strictly sentence-final (before `.`), not a clause linker (before `;`) | Models consistently reanalyzed `shi` as a mid-turn discourse linker (`... shi; ...`) to chain a skeptical/conflicting clause directly into a follow-up clause without yielding the turn. |
 | **3. Multi-sentence turns** | `9x` across ungated pairwise (`8x`) and group (`1x`) | Single-utterance validator enforces one `.` per turn | Models naturally produced two complete, valid Talezo sentences in a single turn (`Sentence 1. Sentence 2.`). |
-| **4. Genuine lexical coinage (`wochu-`)** | `9x` (`8x` `wochuko`, `1x` `wochuki`) by `mira`, adopted by `wihe` | Not in the 497-root lexicon | `mira` consistently coined a phonotactically legal CV root `wochu`, conjugated it with standard Talezo evidentials (`-ko` direct, `-ki` inferred), and used it in a stable syntactic frame with `gowibapa` (handle): *"I register/recognize [peer]'s handle, although I do not accept their claim."* |
+| **4. Morphological inflection of a seeded root (`wochu-`)** | `9x` (`8x` `wochuko`, `1x` `wochuki`) by `mira`, echoed by `wihe` | Not in the 497-root lexicon (originated from a typo in the Phase 1 starter `Memory:` line) | Rather than failing or breaking syntax, `mira` treated the out-of-vocabulary CV root `wochu-` as a live Talezo verb, inflected it cleanly across evidentials (`-ko` direct -> `-ki` inferred), and `wihe` adopted it across turns — demonstrating both prompt-echo sensitivity and productive morphological generalization. |
 
-**Real transcript evidence for `wochu-` (`social_primer_transcripts.jsonl`):**
+**Real transcript evidence for `wochu-` inflection & spread (`social_primer_transcripts.jsonl`):**
 - `[pair_01_mira_dema T1 mira]`: `biletiga demapa gowibapa wochuko fevese; biletiga demapa ruduchapa shoheme pozobeko shoheme shi.`
-- `[pair_04_mira_wihe T1 mira]`: `biletiga lufopipa gowibapa wochuki fevese; biletiga lufopipa ruduchapa shoheme pozobeki shoheme shi.`
+- `[pair_04_mira_wihe T1 mira]`: `biletiga lufopipa gowibapa wochuki fevese; biletiga lufopipa ruduchapa shoheme pozobeki shoheme shi.` (Spontaneously re-inflected from `-ko` to inferred `-ki`.)
 - `[pair_04_mira_wihe T6 wihe]`: `biletiga mirapa gowibapa wochuko fevese; biletiga mirapa ruduchapa shoheme pozobeko shoheme shi.` (Adopted across speakers.)
 
 ### B. Accidental Noise vs. Productive CV Blending
@@ -64,8 +64,7 @@ Because **Talking Sculptures** is an artistic and documentary project rather tha
    - **Always allow:** Multi-sentence turns (split on `.` and validate each sentence independently).
    - **Optionally allow & log (Spoken Drift flag):**
      - `shi;` mid-turn discourse linking (logged as emergent reanalysis, not dropped).
-     - `wochu-` (`wochuko`, `wochuki`, `wochuno`, etc.) as an attested sculpture coinage ("register/recognize a handle").
-     - **Context-valid CV blends/coinages:** Phonotactically legal CV tokens conjugated with valid Talezo morphology that make sense in context may be logged as living neologisms rather than hard-censored.
+     - **Context-valid CV blends/coinages:** Phonotactically legal CV tokens conjugated with valid Talezo morphology that make sense in context (such as `showino` or newly coined CV roots inflected with valid evidentials) may be logged as living neologisms rather than hard-censored.
    - **Always reject & retry (up to 4 retries before committing to shared `Context:`):**
      - Illegal non-CV clusters (e.g., `glasheyeri`), obvious vowel-drop typos (`henozpa`), malformed clause structure, and verbatim cross-speaker echoing (Pitfall 4 in [`talezo_9b_empirical_findings.md`](talezo_9b_empirical_findings.md)).
 
