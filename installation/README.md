@@ -15,7 +15,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling
 | **B1. Multi-Agent Layer (TinyTroupe) & 6h Profile** | Alan | 6-agent conversation layer in TinyTroupe + full 6-hour run on a single `Qwen3.5-9B` (8-bit) with VRAM, RAM, and context memory profiling for RTX 4060 Ti (16 GB). |
 | **B2. Arbiter Decision Model** | Alan | Lightweight local decision model (**Arbiter**) for turn selection, **True Cut-Off** **Interruptions**, off-turn **Compaction**, anti-collapse, and **Lead-Time Buffer**. |
 | **B3. TTS Evaluation (Kokoro vs MOSS-TTS)** | Alan | Benchmark replacing Kokoro-82M with MOSS-TTS (naturalness, latency, VRAM/RAM fit) after B1 and B2 pass. |
-| **B4. Personality LoRAs (`DONE`) & Integration** | Teo (LoRAs) / Alan (Integration) | 6 Round 2 `r=16` **Personality LoRAs** published in [`MODELS.md`](MODELS.md) (`88.1%` prompt-free grammar, `97.7%` unique). Next: self-written **Peer Primers** + 6h TinyTroupe integration. |
+| **B4. Personality LoRAs & Social Primers (`DONE`) & Integration** | Teo (LoRAs + Primers) / Alan (Integration) | 6 Round 2 `r=16` **Personality LoRAs** (`88.1%` prompt-free grammar, `97.7%` unique) + 30 self-written Talezo **Personal Diaries** (`peer_primers.json`, `28/30` hard-pass, `30/30` unique) published in [`MODELS.md`](MODELS.md). Next: 6h live runtime integration. |
 
 ## Folder Map
 
@@ -24,7 +24,7 @@ See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling
 - [`ROADMAP.md`](ROADMAP.md): Sequenced milestones, component explanations, memory profiling targets, and exit checks.
 - [`GLOSSARY.md`](GLOSSARY.md): Canonical domain terms for the installation.
 - [`AGENTS.md`](AGENTS.md): Working rules for agents and design sessions in this folder.
-- [`docs/adr/`](docs/adr/): Architecture Decision Records (`0001` through `0008`) locking the installation architecture:
+- [`docs/adr/`](docs/adr/): Architecture Decision Records (`0001` through `0010`) locking the installation architecture:
   - [`0001`](docs/adr/0001-text-to-text-agents-with-tts-only-room-output.md): Text-to-text agents with TTS-only room output
   - [`0002`](docs/adr/0002-shared-talezo-base-with-swapped-personality-loras.md): Shared Talezo Base with swapped Personality LoRAs
   - [`0003`](docs/adr/0003-daily-resets-and-mid-term-window-coherence.md): Daily Resets (zero carry-over) and Arbiter-scheduled Compaction
@@ -35,6 +35,6 @@ See [`ROADMAP.md`](ROADMAP.md) for the full milestone sequence, memory profiling
   - [`0008`](docs/adr/0008-hardware-audio-routing-and-tts.md): Exhibition hardware (RTX 4060 Ti 16 GB), 6-channel audio routing, and TTS stack
   - [`0009`](docs/adr/0009-talezo-9b-v1-freeze-and-runtime-contract.md): `Talezo-9B` & `Talezo-LoRA` v1.0 freeze, Google Drive release, and Workstream B runtime contract
   - [`0010`](docs/adr/0010-interactive-social-primers-and-personal-diaries.md): Interactive Social Primers (Personal Diaries) and organic group volubility
-- [`research/`](research/): Empirical findings (`talezo_9b_empirical_findings.md`, `personality_growth_empirical_findings.md`), personality architecture research (`personality_architecture_research.md`), and multi-agent loop foundations (`conversation_loop_foundations.md`).
+- [`research/`](research/): Empirical findings (`talezo_9b_empirical_findings.md`, `personality_growth_empirical_findings.md`, `talezo_linguistic_drift_and_evolution.md`), personality architecture research (`personality_architecture_research.md`), and multi-agent loop foundations (`conversation_loop_foundations.md`).
 
 Implementation folders (`runtime/`, `language_training/`, `personality_training/`, `hardware/`) will be created as concrete code and schematics are added.
