@@ -54,11 +54,26 @@ def _sample_vram_mb() -> tuple[float | None, float | None, float | None]:
 class HardwareProfiler:
     """Tracks per-turn GPU VRAM, System RAM, inference/arbiter/TTS latencies, and lead buffer headroom."""
 
-    def __init__(self, vram_limit_mb: float = RTX_4060TI_16GB_LIMIT_MB):
+    def __init__(
+        self,
+        vram_limit_mb: float = RTX_4060TI_16GB_LIMIT_MB,
+        log_path: str | Path | None = None,
+    ):
         self.vram_limit_mb = vram_limit_mb
+        self.log_path = Path(log_path) if log_path is not None else None
         self.records: list[dict[str, Any]] = []
         self._peak_vram_mb: float = 0.0
         self._vram_measured: bool = False
+        if self.log_path is not None and self.log_path.exists():
+            for line in self.log_path.read_text(encoding="utf-8").splitlines():
+                if not line.strip():
+                    continue
+                rec = json.loads(line)
+                self.records.append(rec)
+                peak = rec.get("vram_peak_mb") or rec.get("vram_allocated_mb")
+                if peak is not None:
+                    self._vram_measured = True
+                    self._peak_vram_mb = max(self._peak_vram_mb, float(peak))
 
     def record_turn(
         self,
@@ -97,6 +112,11 @@ class HardwareProfiler:
             "ram_rss_mb": _sample_ram_rss_mb(),
         }
         self.records.append(entry)
+        if self.log_path is not None:
+            self.log_path.parent.mkdir(parents=True, exist_ok=True)
+            with self.log_path.open("a", encoding="utf-8") as fh:
+                fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
+                fh.flush()
         return entry
 
     def summary(self) -> dict[str, Any]:
