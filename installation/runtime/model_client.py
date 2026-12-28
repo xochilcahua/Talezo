@@ -184,6 +184,7 @@ class HuggingFacePEFTClient:
         *,
         device_map: str = "auto",
         torch_dtype: str = "bfloat16",
+        load_in_4bit: bool = False,
         translator_client: Any = None,
     ):
         import torch  # type: ignore
@@ -194,13 +195,21 @@ class HuggingFacePEFTClient:
         self.adapter_names = list(adapter_paths.keys())
         self.translator_client = translator_client or self
 
-        dtype = getattr(torch, torch_dtype)
         self.tokenizer = AutoTokenizer.from_pretrained(base_model_id)
-        base_model = AutoModelForCausalLM.from_pretrained(
-            base_model_id,
-            torch_dtype=dtype,
-            device_map=device_map,
-        )
+        # Unwrap multimodal processors (e.g. Qwen3.5) so text calls never route as images.
+        self.text_tokenizer = getattr(self.tokenizer, "tokenizer", self.tokenizer)
+        model_kwargs: dict[str, Any] = {"device_map": device_map}
+        if load_in_4bit:
+            from transformers import BitsAndBytesConfig  # type: ignore
+
+            model_kwargs["quantization_config"] = BitsAndBytesConfig(
+                load_in_4bit=True,
+                bnb_4bit_quant_type="nf4",
+                bnb_4bit_compute_dtype=torch.bfloat16,
+            )
+        else:
+            model_kwargs["torch_dtype"] = getattr(torch, torch_dtype)
+        base_model = AutoModelForCausalLM.from_pretrained(base_model_id, **model_kwargs)
         if adapter_paths:
             first_name = self.adapter_names[0]
             model = PeftModel.from_pretrained(base_model, adapter_paths[first_name], adapter_name=first_name)
@@ -222,14 +231,14 @@ class HuggingFacePEFTClient:
     def _render_prompt(self, messages: list[dict[str, str]]) -> str:
         *prefix, assistant_start = messages
         try:
-            prompt = self.tokenizer.apply_chat_template(
+            prompt = self.text_tokenizer.apply_chat_template(
                 prefix,
                 tokenize=False,
                 add_generation_prompt=True,
                 enable_thinking=False,
             )
         except TypeError:
-            prompt = self.tokenizer.apply_chat_template(
+            prompt = self.text_tokenizer.apply_chat_template(
                 prefix,
                 tokenize=False,
                 add_generation_prompt=True,
@@ -254,12 +263,12 @@ class HuggingFacePEFTClient:
 
         prompt_text = self._render_prompt(messages)
         t0 = time.perf_counter()
-        inputs = self.tokenizer(prompt_text, return_tensors="pt").to(self.model.device)
+        inputs = self.text_tokenizer(prompt_text, return_tensors="pt").to(self.model.device)
         prompt_tokens = int(inputs["input_ids"].shape[1])
 
         gen_kwargs: dict[str, Any] = {
             "max_new_tokens": max_tokens,
-            "pad_token_id": self.tokenizer.eos_token_id,
+            "pad_token_id": self.text_tokenizer.eos_token_id,
             "do_sample": temperature > 0.0,
         }
         if temperature > 0.0:
@@ -285,7 +294,7 @@ class HuggingFacePEFTClient:
 
         new_tokens = output_ids[0][prompt_tokens:]
         completion_tokens = int(new_tokens.shape[0])
-        decoded = self.tokenizer.decode(new_tokens, skip_special_tokens=True).split("\n", 1)[0].strip()
+        decoded = self.text_tokenizer.decode(new_tokens, skip_special_tokens=True).split("\n", 1)[0].strip()
         finish = "length" if completion_tokens >= max_tokens else "stop"
         prompt_ms = (t_gen_start - t0) * 1000.0
         decode_ms = (t_end - t_gen_start) * 1000.0
@@ -306,19 +315,19 @@ class HuggingFacePEFTClient:
         torch = self._torch
         t0 = time.perf_counter()
         try:
-            prompt_text = self.tokenizer.apply_chat_template(
+            prompt_text = self.text_tokenizer.apply_chat_template(
                 prompt_messages,
                 tokenize=False,
                 add_generation_prompt=True,
                 enable_thinking=False,
             )
         except TypeError:
-            prompt_text = self.tokenizer.apply_chat_template(
+            prompt_text = self.text_tokenizer.apply_chat_template(
                 prompt_messages,
                 tokenize=False,
                 add_generation_prompt=True,
             )
-        inputs = self.tokenizer(prompt_text, return_tensors="pt").to(self.model.device)
+        inputs = self.text_tokenizer(prompt_text, return_tensors="pt").to(self.model.device)
         with torch.inference_mode():
             if hasattr(self.model, "disable_adapter"):
                 with self.model.disable_adapter():
@@ -329,7 +338,7 @@ class HuggingFacePEFTClient:
         top_vals, top_ids = torch.topk(probs, k=min(200, probs.shape[0]))
         masses = dict.fromkeys(names, 0.0)
         for val, tid in zip(top_vals.tolist(), top_ids.tolist()):
-            tok = self.tokenizer.decode([tid]).strip()
+            tok = self.text_tokenizer.decode([tid]).strip()
             matches = [n for n in names if tok and n.startswith(tok)]
             for n in matches:
                 masses[n] += val / len(matches)
