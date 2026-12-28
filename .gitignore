@@ -9,3 +9,4 @@ venv/
 *.m4a
 *.zip
 .ipynb_checkpoints/
+installation/audio_lab/
