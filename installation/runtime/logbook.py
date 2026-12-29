@@ -39,17 +39,16 @@ class Logbook:
 
         if not read_only:
             self.path.parent.mkdir(parents=True, exist_ok=True)
-            self._file = self.path.open("ab")
-            try:
-                fcntl.flock(self._file, fcntl.LOCK_EX | fcntl.LOCK_NB)
-            except BlockingIOError:
-                self._file.close()
-                raise RuntimeError("Another process is already writing to this session logbook") from None
-            self._file.truncate(valid_bytes)
+            if self.path.exists() and self.path.stat().st_size != valid_bytes:
+                with self.path.open("r+b") as fh:
+                    fh.truncate(valid_bytes)
+            self._read_only = False
+        else:
+            self._read_only = True
 
     def append(self, event_type: str, **data: Any) -> dict[str, Any]:
         with self._lock:
-            if self._file is None:
+            if self._read_only:
                 raise RuntimeError("Cannot append to a read-only logbook")
             record: dict[str, Any] = {
                 "n": len(self.events),
@@ -59,17 +58,17 @@ class Logbook:
             }
             digest = config_hash(record)
             line = json.dumps({**record, "hash": digest}, ensure_ascii=False).encode("utf-8") + b"\n"
-            self._file.write(line)
-            self._file.flush()
-            os.fsync(self._file.fileno())
+            # Open + close on every append so Google Drive FUSE syncs each event immediately.
+            with self.path.open("ab") as fh:
+                fh.write(line)
+                fh.flush()
+                os.fsync(fh.fileno())
             self.events.append(record)
             self._last_hash = digest
             return record
 
     def close(self) -> None:
-        if self._file is not None:
-            self._file.close()
-            self._file = None
+        return None
 
 
 class SessionState:
