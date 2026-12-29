@@ -22,7 +22,8 @@ def visible_text(turn: dict[str, Any]) -> str:
 def load_peer_primers(path: str | Path) -> dict[str, list[dict[str, str]]]:
     """Load and normalize peer_primers.json into {speaker: [{about, text}, ...]}.
 
-    Accepts either:
+    Accepts:
+      - Release peer_primers.json: {sculpture_id: {"handle": name, "impressions": {peer_id: {"peer_handle": peer, "diary_talezo": "..."}}}}
       - {speaker: [{"about": peer, "text": "..."}, ...]}
       - {speaker: [{"sobre": peer, "texto": "..."}, ...]}
       - {speaker: {peer: "..."}}
@@ -32,8 +33,18 @@ def load_peer_primers(path: str | Path) -> dict[str, list[dict[str, str]]]:
         raw = raw["diaries"]
     normalized: dict[str, list[dict[str, str]]] = {}
     for speaker, entries in raw.items():
+        target_speaker = str(speaker)
         items: list[dict[str, str]] = []
-        if isinstance(entries, dict):
+        if isinstance(entries, dict) and "handle" in entries and isinstance(entries.get("impressions"), dict):
+            target_speaker = str(entries["handle"]).strip()
+            for peer_id, imp in entries["impressions"].items():
+                if not isinstance(imp, dict):
+                    continue
+                about = imp.get("peer_handle") or imp.get("about") or str(peer_id)
+                text = imp.get("diary_talezo") or imp.get("text") or ""
+                if isinstance(text, str) and text.strip():
+                    items.append({"about": str(about).strip(), "text": text.strip()})
+        elif isinstance(entries, dict):
             for peer, text in entries.items():
                 if isinstance(text, str) and text.strip():
                     items.append({"about": str(peer), "text": text.strip()})
@@ -45,7 +56,7 @@ def load_peer_primers(path: str | Path) -> dict[str, list[dict[str, str]]]:
                 text = entry.get("text") or entry.get("texto") or ""
                 if text.strip():
                     items.append({"about": str(about), "text": text.strip()})
-        normalized[str(speaker)] = items
+        normalized[target_speaker] = items
     return normalized
 
 

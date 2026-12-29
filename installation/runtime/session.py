@@ -86,11 +86,10 @@ class Session:
             if name not in valid_names:
                 raise ValueError(f"Unknown sculpture in diaries: {name}")
             for entry in entries:
-                txt = entry.get("text", "")
-                if not (
-                    language.is_strict_valid(txt)
-                    or (spoken_mode and language.normalize_spoken(txt) is not None)
-                ):
+                txt = entry.get("text", "").strip()
+                if not txt:
+                    raise ValueError(f"Empty diary entry for {name}")
+                if not spoken_mode and not language.is_strict_valid(txt):
                     raise ValueError(f"Invalid Talezo diary entry for {name}: {txt!r}")
         seed = config["seed"] if config["seed"] is not None else random.SystemRandom().randrange(2**31)
         now = session.clock.now()
