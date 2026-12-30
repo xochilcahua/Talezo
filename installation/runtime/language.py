@@ -284,11 +284,14 @@ def is_stale(
     names: Iterable[str],
     root_fn: Callable[[str], list[str]] = content_roots,
 ) -> bool:
-    """Return True if any clause idea in text already appeared in >=2 recent turns."""
+    """Return True only if ALL clause ideas in text already appeared in >=2 recent turns."""
+    turn_ideas = ideas(text, names, root_fn)
+    if not turn_ideas:
+        return False
     counts = collections.Counter(
         idea for prev in recent for idea in ideas(prev, names, root_fn)
     )
-    return any(counts[idea] >= 2 for idea in ideas(text, names, root_fn))
+    return all(counts[idea] >= 2 for idea in turn_ideas)
 
 
 def repetition_reasons(

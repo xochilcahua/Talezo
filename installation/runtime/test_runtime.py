@@ -220,25 +220,48 @@ class TestMemoryAndTurn0(unittest.TestCase):
 
 
 class TestSessionRetryCutoffAndAudit(unittest.TestCase):
-    def test_upward_retry_temperature_ramp(self) -> None:
-        seen_temps: list[float] = []
+    def test_split_retry_temperature_ramp(self) -> None:
+        # 1. Grammar failures cool down (0.45 -> 0.35 -> 0.25 -> 0.20)
+        seen_grammar: list[float] = []
 
-        def responder(call: dict) -> str:
-            seen_temps.append(call["temperature"])
-            if len(seen_temps) < 4:
-                return "biletiga glasheyeri ka."  # Force 3 failures so all 4 retry_temps run
+        def grammar_responder(call: dict) -> str:
+            seen_grammar.append(call["temperature"])
+            if len(seen_grammar) < 4:
+                return "biletiga glasheyeri ka."
             return "biletiga demapa chularoko ka."
 
         cfg = config.make_config(duration_h=0.1, seed=101, pacing__interrupt_prob=0.0)
         with tempfile.TemporaryDirectory() as tmp:
             session = Session.open(
-                tmp, cfg, {}, MockModel(responder=responder), SilentVoice(), clock=SimulatedClock()
+                tmp, cfg, {}, MockModel(responder=grammar_responder), SilentVoice(), clock=SimulatedClock()
             )
             ev = session.prepare_next()
             session.logbook.close()
             self.assertIsNotNone(ev)
             self.assertEqual(ev["type"], "turn")
-            self.assertEqual(seen_temps, [0.45, 0.60, 0.75, 0.85])
+            self.assertEqual(seen_grammar, [0.45, 0.35, 0.25, 0.20])
+
+        # 2. Echo/repetition failures warm up (0.45 -> 0.60 -> 0.75 -> 0.85)
+        seen_echo: list[float] = []
+
+        def echo_responder(call: dict) -> str:
+            if not seen_echo:
+                seen_echo.append(-1.0)  # Turn 0 passes
+                return "biletiga demapa gowibapa chularoko kuvela; biletiga nobepa chupozako ka."
+            seen_echo.append(call["temperature"])
+            if len(seen_echo) < 5:
+                return "biletiga demapa gowibapa chularoko kuvela; biletiga nobepa chupozako ka."
+            return "biletiga ruvapa fehufupa laruyoko ka."
+
+        with tempfile.TemporaryDirectory() as tmp:
+            session = Session.open(
+                tmp, cfg, {}, MockModel(responder=echo_responder), SilentVoice(), clock=SimulatedClock()
+            )
+            session.prepare_next()  # Turn 0
+            ev2 = session.prepare_next()  # Turn 1 retries on echo
+            session.logbook.close()
+            self.assertIsNotNone(ev2)
+            self.assertEqual(seen_echo[1:], [0.45, 0.60, 0.75, 0.85])
 
     def test_true_cutoff_privacy_and_audit(self) -> None:
         # Force 100% interruption probability and distinct valid 6+ word utterances

@@ -182,14 +182,27 @@ class Session:
             )
         return self._generate_turn(speaker, t, decision)
 
-    def _retry_temperature(self, attempt_idx: int, resume_mode: str | None) -> float:
-        """Upward retry temperature ramp (e.g. 0.45 -> 0.60 -> 0.75 -> 0.85)."""
+    def _retry_temperature(
+        self,
+        attempt_idx: int,
+        resume_mode: str | None,
+        prev_rejections: list[str] | None = None,
+    ) -> float:
+        """Smart split retry temperature: ramp UP on repetition/echo/stale, cool DOWN on grammar failures."""
         model_cfg = self.state.config["model"]
         ramp = model_cfg.get("retry_temps") or [model_cfg["temperature"]]
-        temp = float(ramp[min(attempt_idx, len(ramp) - 1)])
-        if resume_mode == "new_topic" and attempt_idx == 0:
-            temp = max(temp, float(model_cfg.get("resume_temp", temp)))
-        return round(min(1.5, temp), 2)
+        if attempt_idx == 0:
+            temp = float(ramp[0])
+            if resume_mode == "new_topic":
+                temp = max(temp, float(model_cfg.get("resume_temp", temp)))
+            return round(min(1.5, temp), 2)
+        prev = set(prev_rejections or ())
+        rep_only = bool(prev) and prev <= {"echo", "stale", "self_loop"}
+        if rep_only or not prev:
+            temp = float(ramp[min(attempt_idx, len(ramp) - 1)])
+            return round(min(1.5, temp), 2)
+        cool_ramp = [0.45, 0.35, 0.25, 0.20]
+        return float(cool_ramp[min(attempt_idx, len(cool_ramp) - 1)])
 
     def _generate_turn(self, speaker: str, t: float, decision: dict[str, Any]) -> dict[str, Any]:
         state = self.state
@@ -236,7 +249,8 @@ class Session:
 
         try:
             for attempt_idx in range(model_cfg["max_attempts"]):
-                temp = self._retry_temperature(attempt_idx, resume_mode)
+                prev_rej = attempts[-1]["rejections"] if attempts else None
+                temp = self._retry_temperature(attempt_idx, resume_mode, prev_rej)
                 t_call0 = time.perf_counter()
                 raw = self.model.generate(
                     prompt,
