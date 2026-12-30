@@ -197,12 +197,12 @@ class Session:
                 temp = max(temp, float(model_cfg.get("resume_temp", temp)))
             return round(min(1.5, temp), 2)
         prev = set(prev_rejections or ())
-        rep_only = bool(prev) and prev <= {"echo", "stale", "self_loop"}
-        if rep_only or not prev:
-            temp = float(ramp[min(attempt_idx, len(ramp) - 1)])
-            return round(min(1.5, temp), 2)
-        cool_ramp = [0.45, 0.35, 0.25, 0.20]
-        return float(cool_ramp[min(attempt_idx, len(cool_ramp) - 1)])
+        cool_only = bool(prev) and prev <= {"grammar", "truncated", "too_long"}
+        if cool_only:
+            cool_ramp = [0.45, 0.35, 0.25, 0.20]
+            return float(cool_ramp[min(attempt_idx, len(cool_ramp) - 1)])
+        temp = float(ramp[min(attempt_idx, len(ramp) - 1)])
+        return round(min(1.5, temp), 2)
 
     def _generate_turn(self, speaker: str, t: float, decision: dict[str, Any]) -> dict[str, Any]:
         state = self.state
