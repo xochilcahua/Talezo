@@ -5,6 +5,7 @@ import http.client
 import json
 import math
 import time
+import warnings
 from typing import Any, Callable, Sequence
 
 
@@ -35,7 +36,15 @@ class LlamaServerClient:
         self.adapters = list(adapters)
         self.arbiter_client = arbiter_client
         self.translator_client = translator_client or self
-        self.arbiter_slot = (slots or len(self.adapters) + 1) - 1
+        total_slots = slots if slots is not None else len(self.adapters) + 1
+        if total_slots < len(self.adapters) + 1:
+            warnings.warn(
+                f"LlamaServerClient has {total_slots} slots for {len(self.adapters)} adapters; "
+                f"recommend at least {len(self.adapters) + 1} slots to avoid KV cache eviction.",
+                RuntimeWarning,
+                stacklevel=2,
+            )
+        self.arbiter_slot = total_slots - 1
 
     def _request(
         self,
@@ -162,8 +171,10 @@ class LlamaServerClient:
         )
         masses = dict.fromkeys(names, 0.0)
         for option in resp["completion_probabilities"][0]["top_logprobs"]:
-            tok = option["token"].strip()
-            matches = [n for n in names if tok and n.startswith(tok)]
+            tok = option["token"].strip().lower()
+            if len(tok) < 2:
+                continue
+            matches = [n for n in names if n.lower().startswith(tok)]
             for n in matches:
                 masses[n] += math.exp(option["logprob"]) / len(matches)
         return {
@@ -278,6 +289,10 @@ class HuggingFacePEFTClient:
                     gen_kwargs["top_p"] = sampling["top_p"]
                 if sampling.get("top_k"):
                     gen_kwargs["top_k"] = sampling["top_k"]
+                if sampling.get("min_p"):
+                    gen_kwargs["min_p"] = sampling["min_p"]
+        if sampling and sampling.get("repeat_penalty") and sampling["repeat_penalty"] > 1.0:
+            gen_kwargs["repetition_penalty"] = sampling["repeat_penalty"]
 
         use_adapter = bool(lora and lora in self.adapter_names and hasattr(self.model, "set_adapter"))
         t_gen_start = time.perf_counter()
@@ -338,8 +353,10 @@ class HuggingFacePEFTClient:
         top_vals, top_ids = torch.topk(probs, k=min(200, probs.shape[0]))
         masses = dict.fromkeys(names, 0.0)
         for val, tid in zip(top_vals.tolist(), top_ids.tolist()):
-            tok = self.text_tokenizer.decode([tid]).strip()
-            matches = [n for n in names if tok and n.startswith(tok)]
+            tok = self.text_tokenizer.decode([tid]).strip().lower()
+            if len(tok) < 2:
+                continue
+            matches = [n for n in names if n.lower().startswith(tok)]
             for n in matches:
                 masses[n] += val / len(matches)
         elapsed_ms = round((time.perf_counter() - t0) * 1000.0, 2)

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -19,7 +20,49 @@ def visible_text(turn: dict[str, Any]) -> str:
     return turn["text"] + (" ..." if turn.get("cut_off_by") else "")
 
 
-def load_peer_primers(path: str | Path) -> dict[str, list[dict[str, str]]]:
+def sanitize_diary_entry(speaker: str, about: str, text: str) -> str:
+    """Deterministically normalize a diary entry into 1st-person memory (-no) Talezo."""
+    out = text.strip()
+    if not out:
+        return out
+    # 1. Rewrite 3rd-person self-reference (<speaker>ga/pa/ni/de -> bileti...)
+    out = re.sub(rf"\b{re.escape(speaker)}({language.ROLE_PATTERN})\b", r"bileti\1", out)
+    # 2. Replace stray lufopi in private diaries with <about>
+    if about:
+        out = re.sub(rf"\blufopi({language.ROLE_PATTERN})\b", rf"{about}\1", out)
+        out = re.sub(r"\blufopi\b", about, out)
+    # 3. Replace non-standard clause linkers shiwa; / shi; with fevese;
+    out = re.sub(r"\b(?:shiwa|shi);", "fevese;", out)
+    # 4. Shift present -ko verb endings to memory -no
+    def _shift_ko(match: re.Match[str]) -> str:
+        word = match.group(0)
+        if word in language.LEXICON or len(word) <= 2 or not word.endswith("ko"):
+            return word
+        root = word[:-2]
+        if root in language.LEXICON:
+            return root + "no" if language.LEXICON[root]["type"] == "V" else word
+        if language._is_legal_cv_coinage(word) == "V":
+            return root + "no"
+        return word
+
+    return re.sub(r"[a-z]+", _shift_ko, out)
+
+
+def sanitize_diaries(diaries: dict[str, list[dict[str, str]]]) -> dict[str, list[dict[str, str]]]:
+    """Return a sanitized copy of all diary entries."""
+    cleaned: dict[str, list[dict[str, str]]] = {}
+    for speaker, entries in diaries.items():
+        cleaned[speaker] = [
+            {
+                **entry,
+                "text": sanitize_diary_entry(speaker, entry.get("about", ""), entry.get("text", "")),
+            }
+            for entry in entries
+        ]
+    return cleaned
+
+
+def load_peer_primers(path: str | Path, *, sanitize: bool = False) -> dict[str, list[dict[str, str]]]:
     """Load and normalize peer_primers.json into {speaker: [{about, text}, ...]}.
 
     Accepts:
@@ -57,7 +100,7 @@ def load_peer_primers(path: str | Path) -> dict[str, list[dict[str, str]]]:
                 if text.strip():
                     items.append({"about": str(about), "text": text.strip()})
         normalized[target_speaker] = items
-    return normalized
+    return sanitize_diaries(normalized) if sanitize else normalized
 
 
 def compact(state: Any, name: str) -> dict[str, Any]:
@@ -93,7 +136,7 @@ def compact(state: Any, name: str) -> dict[str, Any]:
                 "own": is_own,
                 "text": text,
                 "to_me": turn["target"] == name,
-                "with_peer": turn["target"] if is_own else turn["sculpture"],
+                "with_peer": (turn["target"] or turn.get("listener", "")) if is_own else turn["sculpture"],
             })
 
     # Score by novel content roots + addressed-to-me bonus + recency
@@ -186,24 +229,31 @@ def active_memory(
     if mem["unspoken"]:
         memories.append({"source": "unspoken", "text": mem["unspoken"]})
 
-    # Gentle absence remembrance after `notice_absence_s` seconds of silence from a peer
+    # Gentle absence remembrance after `notice_absence_s` seconds of silence from any heard peer
     absence_s = mem_cfg["notice_absence_s"]
     if absence_s > 0:
-        peers_who_addressed_me = dict.fromkeys(
-            turn["sculpture"] for turn in state.turns if turn["target"] == name
+        heard_peers = dict.fromkeys(
+            state.turns[i]["sculpture"]
+            for i in mem["heard"]
+            if state.turns[i]["sculpture"] != name
         )
-        for other in peers_who_addressed_me:
+        for other in heard_peers:
             heard_times = [
                 state.turns[i]["t"]
                 for i in mem["heard"]
                 if state.turns[i]["sculpture"] == other
             ]
             if heard_times and (t - max(heard_times) >= absence_s):
-                memories.append({
+                rec = {
                     "source": "absence",
                     "about": other,
                     "text": language.ABSENCE_TEMPLATE.format(other),
-                })
+                }
+                if recallable(rec):
+                    memories.append(rec)
+
+    if resume_mode == "new_topic":
+        memories = memories[:3]
 
     return memories, visible_turns
 
@@ -222,33 +272,53 @@ def format_talezo_prompt(
     listener: str,
     memories: list[str],
     dialogue: list[tuple[str, str]],
+    *,
+    heard_memories: list[str] | None = None,
+    v2: bool = True,
 ) -> list[dict[str, str]]:
-    """Build Talezo-9B's trained Speaker/Listener/Context/Memory prompt format.
+    """Build Talezo-9B's Speaker/Listener/Dialogue/Memory prompt format.
 
-    On Turn 0 (empty dialogue), uses a 1st-person peer-directed Context and prompt
-    so the sculpture greets a familiar peer rather than hallucinating a newcomer.
+    When v2=True (default): uses genre-locked 1st-person system prompt, clean
+    `Dialogue so far:` transcript, separate `Memory:` vs `Told:`, and assistant
+    turn prefill `f"{speaker}:"`.
+    When v2=False: preserves legacy v1 prompt format for controlled A/B tests.
     """
     recent = dialogue[-language.CONTEXT_TURNS:]
+    if not v2:
+        if recent:
+            context = " | ".join(f"{who}: {text}" for who, text in recent)
+        else:
+            context = language.PEER_TURN0_CONTEXT.format(speaker, listener)
+        if recent and recent[-1][0] != speaker:
+            turn_cue = f"Partner ({recent[-1][0]}): {recent[-1][1]}"
+        else:
+            turn_cue = f"Address {listener} directly in {language.LANGUAGE_NAME}."
+        user_block = (
+            f"Speaker: {speaker} | Listener: {listener}\n"
+            f"Context: {context}\n"
+            f"Memory: {' '.join(memories)}\n"
+            f"{turn_cue}"
+        )
+        return [
+            {"role": "system", "content": language.TALEZO_SYSTEM_PROMPT_V1},
+            {"role": "user", "content": user_block},
+            {"role": "assistant", "content": ""},
+        ]
+
+    lines = [f"Speaker: {speaker} | Listener: {listener}"]
+    if memories:
+        lines.append(f"Memory: {' '.join(memories)}")
+    if heard_memories:
+        lines.append(f"Told: {' '.join(heard_memories)}")
     if recent:
-        context = " | ".join(f"{who}: {text}" for who, text in recent)
+        dial_block = "\n".join(f"{who}: {text}" for who, text in recent)
+        lines.append(f"Dialogue so far:\n{dial_block}")
     else:
-        context = language.PEER_TURN0_CONTEXT.format(speaker, listener)
-
-    if recent and recent[-1][0] != speaker:
-        turn_cue = f"Partner ({recent[-1][0]}): {recent[-1][1]}"
-    else:
-        turn_cue = f"Address {listener} directly in {language.LANGUAGE_NAME}."
-
-    user_block = (
-        f"Speaker: {speaker} | Listener: {listener}\n"
-        f"Context: {context}\n"
-        f"Memory: {' '.join(memories)}\n"
-        f"{turn_cue}"
-    )
+        lines.append(f"Context: {language.PEER_TURN0_CONTEXT.format(speaker, listener)}")
     return [
         {"role": "system", "content": language.TALEZO_SYSTEM_PROMPT},
-        {"role": "user", "content": user_block},
-        {"role": "assistant", "content": ""},
+        {"role": "user", "content": "\n".join(lines)},
+        {"role": "assistant", "content": f"{speaker}:"},
     ]
 
 
@@ -290,6 +360,46 @@ def format_room_prompt(
     return messages
 
 
+def build_prompt_with_memories(
+    state: Any,
+    name: str,
+    t: float,
+    resume_mode: str | None = None,
+    listener: str = "",
+) -> tuple[list[dict[str, str]], list[dict[str, Any]]]:
+    """Construct the model prompt and return (messages, injected_memory_records)."""
+    memories, turns = active_memory(state, name, t, resume_mode)
+    dialogue = [(turn["sculpture"], visible_text(turn)) for turn in turns]
+    if state.config["prompt_format"] == "talezo":
+        v2 = bool(state.config.get("model", {}).get("talezo_v2_prompt", True))
+        if not v2:
+            diary_about_listener = next(
+                (e["text"] for e in state.memory[name]["diary"] if e.get("about") == listener),
+                language.DEFAULT_DIARY_TEMPLATE.format(listener),
+            )
+            other_recs = [r for r in memories if r["source"] != "diary"]
+            other_memories = _memory_texts(other_recs)
+            injected = [{"source": "diary", "about": listener, "text": diary_about_listener}, *other_recs]
+            return format_talezo_prompt(name, listener, [diary_about_listener, *other_memories], dialogue, v2=False), injected
+
+        # Respect active_memory() suppression & blank_slate; avoid dumping all 5 diaries on Turn 0
+        injected = list(memories)
+        if not turns and resume_mode is None:
+            listener_diaries = [r for r in injected if r["source"] == "diary" and r.get("about") == listener]
+            non_diaries = [r for r in injected if r["source"] != "diary"]
+            injected = [*listener_diaries, *non_diaries]
+        if resume_mode == "new_topic":
+            injected = injected[:3]
+        own_mems = _memory_texts([r for r in injected if r["source"] != "heard"])
+        heard_mems = [r["text"] for r in injected if r["source"] == "heard"]
+        return format_talezo_prompt(name, listener, own_mems, dialogue, heard_memories=heard_mems, v2=True), injected
+
+    profile = next(f["profile"] for f in state.config["sculptures"] if f["name"] == name)
+    own_mems = _memory_texts([r for r in memories if r["source"] != "heard"])
+    heard_mems = [r["text"] for r in memories if r["source"] == "heard"]
+    return format_room_prompt(name, own_mems, heard_mems, dialogue, profile), memories
+
+
 def build_prompt(
     state: Any,
     name: str,
@@ -298,16 +408,5 @@ def build_prompt(
     listener: str = "",
 ) -> list[dict[str, str]]:
     """Construct the model prompt for sculpture `name` in the configured prompt format."""
-    memories, turns = active_memory(state, name, t, resume_mode)
-    dialogue = [(turn["sculpture"], visible_text(turn)) for turn in turns]
-    if state.config["prompt_format"] == "talezo":
-        diary_about_listener = next(
-            (e["text"] for e in state.memory[name]["diary"] if e.get("about") == listener),
-            language.DEFAULT_DIARY_TEMPLATE.format(listener),
-        )
-        other_memories = _memory_texts([r for r in memories if r["source"] != "diary"])
-        return format_talezo_prompt(name, listener, [diary_about_listener, *other_memories], dialogue)
-    profile = next(f["profile"] for f in state.config["sculptures"] if f["name"] == name)
-    own_mems = _memory_texts([r for r in memories if r["source"] != "heard"])
-    heard_mems = [r["text"] for r in memories if r["source"] == "heard"]
-    return format_room_prompt(name, own_mems, heard_mems, dialogue, profile)
+    prompt, _ = build_prompt_with_memories(state, name, t, resume_mode, listener)
+    return prompt

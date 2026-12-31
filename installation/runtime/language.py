@@ -36,6 +36,11 @@ ROOM_SYSTEM_PROMPT = (
     "Use lowercase ASCII only."
 )
 TALEZO_SYSTEM_PROMPT = (
+    "You speak Talezo v1.0 (genre: dialogue, register: relaxed). "
+    "Respond with one grammatical Talezo v1.0 turn in 1st person (bileti). "
+    "Use lowercase ASCII only."
+)
+TALEZO_SYSTEM_PROMPT_V1 = (
     "Respond with one natural grammatical Talezo v1.0 turn. "
     "Speak in 1st person (bileti) to your listener (lufopi). "
     "Never narrate yourself in 3rd person."
@@ -48,7 +53,7 @@ ABSENCE_TEMPLATE = "gizoro {0}ga biletini lohoshano fevese; vozufi {0}ga shoheme
 PEER_TURN0_CONTEXT = "vozufi biletiga {1}ni sahovude chegepoko ka."
 DEFAULT_DIARY_TEMPLATE = "biletiga {0}pa gowibapa chularoko ka."
 CONTEXT_TURNS = 6
-TALEZO_SAMPLING = {"top_p": 0.92, "top_k": 50, "min_p": 0.0}
+TALEZO_SAMPLING = {"top_p": 0.92, "top_k": 50, "min_p": 0.05}
 RELATION_QUESTIONS = ("lufopiga {0}pa chularoko ma.", "lufopiga {0}pa chupozako ma.")
 
 LEXICON: dict[str, dict[str, Any]] = validator.load_lexicon()
@@ -171,7 +176,7 @@ def normalize_spoken(text: str) -> tuple[str, tuple[str, ...]] | None:
     if not text or not text.strip():
         return None
     pending: list[tuple[str, tuple[str, ...]]] = [(text.strip(), ())]
-    budget = 3 * len(_VERB_ROOTS) + 64
+    budget = 96
     for _ in range(budget):
         if not pending:
             break
@@ -194,20 +199,18 @@ def normalize_spoken(text: str) -> tuple[str, tuple[str, ...]] | None:
             if patched != candidate:
                 pending.append((patched, (*drift, "shi;")))
         elif failure.startswith("unknown_word:"):
-            word = failure.split(":", 1)[1]
-            if word in drift:
+            word = failure.split(":", 1)[1].rstrip(",.;:")
+            if not word or word in drift:
                 continue
             kind = _is_legal_cv_coinage(word)
             if kind == "V":
-                stem, suf = word[:-2], word[-2:]
-                # Fast path for attested coinage `wochu-`: try common transitive verbs first
-                roots = ["chularo", "chegepo", "laruyo"] if stem in _ATTESTED_VERBS else _VERB_ROOTS
-                for root in roots:
+                suf = word[-2:]
+                for root in ("vaguchu", "chularo", "lohosha"):
                     patched = re.sub(rf"\b{re.escape(word)}\b", root + suf, candidate)
                     pending.append((patched, (*drift, word)))
             elif kind == "N":
                 suf = word[-2:]
-                for root in _NOUN_ROOTS[:40]:
+                for root in ("gowiba", "sahovu", "tohinu"):
                     patched = re.sub(rf"\b{re.escape(word)}\b", root + suf, candidate)
                     pending.append((patched, (*drift, word)))
             elif kind == "BARE":
@@ -300,6 +303,8 @@ def repetition_reasons(
     names: Iterable[str],
     root_fn: Callable[[str], list[str]] = content_roots,
     max_words: int = MAX_WORDS,
+    echo_recent: Iterable[str] | None = None,
+    stale_recent: Iterable[str] | None = None,
 ) -> list[str]:
     """Check length, intra-turn cycling, >80% echo, and stale idea repetition."""
     reasons: list[str] = []
@@ -309,9 +314,11 @@ def repetition_reasons(
     if any(len(c) > 1 and c in clauses[:idx] for idx, c in enumerate(clauses)):
         reasons.append("self_loop")
     recent_list = list(recent)
-    if any(is_echo(text, prev) for prev in recent_list):
+    echo_list = recent_list if echo_recent is None else list(echo_recent)
+    stale_list = recent_list if stale_recent is None else list(stale_recent)
+    if any(text == prev for prev in recent_list) or any(is_echo(text, prev) for prev in echo_list):
         reasons.append("echo")
-    elif is_stale(text, recent_list, names, root_fn):
+    elif is_stale(text, stale_list, names, root_fn):
         reasons.append("stale")
     return reasons
 
@@ -323,6 +330,8 @@ def reject_reasons(
     names: Iterable[str] = (),
     spoken_mode: bool = True,
     finish_reason: str = "stop",
+    echo_recent: Iterable[str] | None = None,
+    stale_recent: Iterable[str] | None = None,
 ) -> list[str]:
     """Return list of rejection codes for a candidate turn (empty list means accepted)."""
     reasons: list[str] = []
@@ -333,7 +342,7 @@ def reject_reasons(
     valid_strict = is_strict_valid(text)
     valid_spoken = (not valid_strict) and spoken_mode and (normalize_spoken(text) is not None)
     if not (valid_strict or valid_spoken):
-        return ["grammar", *reasons]
+        reasons.append("grammar")
     # Hard-reject 3rd-person self-narration anywhere in the turn
     if re.search(rf"\b{re.escape(speaker)}ga\b", text):
         reasons.append("third_person_self")
@@ -343,9 +352,18 @@ def reject_reasons(
     ):
         reasons.append("self_quote")
     # Hard-reject veiled ciphertext in live speech
-    if " redale;" in text:
+    if re.search(r"\bredale;", text):
         reasons.append("veiled")
-    reasons.extend(repetition_reasons(text, recent, names, content_roots))
+    reasons.extend(
+        repetition_reasons(
+            text,
+            recent,
+            names,
+            content_roots,
+            echo_recent=echo_recent,
+            stale_recent=stale_recent,
+        )
+    )
     if not reasons:
         try:
             phonemes(text)
@@ -547,6 +565,12 @@ def phonemes(text: str, max_words: int | None = None) -> str:
 def _shift_evidential(sentence: str, evidential: str) -> str | None:
     """Rewrite a single declarative Talezo sentence to another evidential (-no or -ki)."""
     analysis = validator.validate_utterance(sentence, lexicon=LEXICON)
+    if not analysis["ok"]:
+        norm = normalize_spoken(sentence)
+        if norm is None:
+            return None
+        sentence = norm[0]
+        analysis = validator.validate_utterance(sentence, lexicon=LEXICON)
     if (
         not analysis["ok"]
         or "duhisha" in sentence

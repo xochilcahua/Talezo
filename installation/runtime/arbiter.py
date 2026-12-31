@@ -250,6 +250,8 @@ def next_speaker(state: Any) -> tuple[str, bool, dict[str, Any]]:
         if last_turn:
             if ctx_weight:
                 factors["reading"] = 1.0 - ctx_weight + ctx_weight * len(figures) * masses[name] / sum(masses.values())
+                if state.config.get("arbiter", {}).get("always_boost_addressed", True) and last_turn["target"] == name:
+                    factors["addressed"] = 2.0
             elif last_turn["target"] == name:
                 factors["addressed"] = 3.0
             if last_turn["sculpture"] != name:
@@ -296,12 +298,13 @@ def default_listener(state: Any, name: str) -> str:
 
 def active_listener(state: Any, name: str) -> str:
     """Resolve who 'lufopi' (you) refers to: whoever addressed `name` last, or the last speaker."""
-    for turn in reversed(state.turns[-6:]):
+    window = state.turns[state.thread_start:]
+    for turn in reversed(window[-6:]):
         if turn["sculpture"] == name:
             break
         if turn["target"] == name:
             return turn["sculpture"]
-    return next((t["sculpture"] for t in state.turns[-1:] if t["sculpture"] != name), "")
+    return next((t["sculpture"] for t in window[-1:] if t["sculpture"] != name), "")
 
 
 def cut_off(

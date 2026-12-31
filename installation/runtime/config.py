@@ -109,12 +109,15 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "interrupt_prob": 0.06,
         "novelty_threshold": 0.6,
         "no_repeat_turns": 160,
+        "echo_window_turns": 10,
+        "stale_window_turns": 28,
     },
     "arbiter": {
         "context_weight": 0.5,
         "relation_weight": 0.5,
         "reading_mode": "dialogue",  # "dialogue" (words) or "events" (who spoke to whom)
         "min_confidence": 0.0,
+        "always_boost_addressed": True,
     },
     "memory": {
         "recent_turns": 8,
@@ -125,6 +128,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
         # On stall: "keep_memory" pins the best memory of every sculpture (present or gone);
         # "blank_slate" clears visible context and memory for the restart turn.
         "on_stall": "keep_memory",
+        "sanitize_diaries": True,
     },
     "model": {
         "base": "Talezo-9B.Q4_K_M.gguf",
@@ -134,6 +138,10 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "max_attempts": 4,
         "max_tokens": 120,
         "timeout_s": 60,
+        "talezo_v2_prompt": True,
+        "min_p": 0.05,
+        "retry_repeat_penalty": 1.05,
+        "bounce_retry_temps": True,
     },
 }
 
@@ -151,6 +159,8 @@ LIMITS: dict[tuple[str, ...], tuple[float, float]] = {
     ("pacing", "interrupt_prob"): (0.0, 1.0),
     ("pacing", "novelty_threshold"): (0.0, 1.0),
     ("pacing", "no_repeat_turns"): (1, 1000),
+    ("pacing", "echo_window_turns"): (1, 1000),
+    ("pacing", "stale_window_turns"): (1, 1000),
     ("arbiter", "context_weight"): (0.0, 1.0),
     ("arbiter", "relation_weight"): (0.0, 1.0),
     ("arbiter", "min_confidence"): (0.0, 1.0),
@@ -164,6 +174,8 @@ LIMITS: dict[tuple[str, ...], tuple[float, float]] = {
     ("model", "max_attempts"): (1, 8),
     ("model", "max_tokens"): (16, 400),
     ("model", "timeout_s"): (2, 600),
+    ("model", "min_p"): (0.0, 1.0),
+    ("model", "retry_repeat_penalty"): (1.0, 2.0),
 }
 
 OPTIONS: dict[tuple[str, ...], tuple[Any, ...]] = {
@@ -171,7 +183,11 @@ OPTIONS: dict[tuple[str, ...], tuple[Any, ...]] = {
     ("prompt_format",): ("talezo", "room"),
     ("spoken_mode",): (True, False),
     ("arbiter", "reading_mode"): ("dialogue", "events"),
+    ("arbiter", "always_boost_addressed"): (True, False),
     ("memory", "on_stall"): ("keep_memory", "blank_slate"),
+    ("memory", "sanitize_diaries"): (True, False),
+    ("model", "talezo_v2_prompt"): (True, False),
+    ("model", "bounce_retry_temps"): (True, False),
 }
 
 
@@ -310,7 +326,12 @@ def validate_config(config: dict[str, Any]) -> dict[str, Any]:
         and all(type(t) in (int, float) and 0.0 <= t <= 1.5 for t in retry_temps),
         "model.retry_temps must be a non-empty list of temperatures in [0.0, 1.5]",
     )
-    for section, key in (("model", "max_attempts"), ("pacing", "no_repeat_turns")):
+    for section, key in (
+        ("model", "max_attempts"),
+        ("pacing", "no_repeat_turns"),
+        ("pacing", "echo_window_turns"),
+        ("pacing", "stale_window_turns"),
+    ):
         require(type(config[section][key]) is int, f"{section}.{key} must be an integer")
     require(config["seed"] is None or type(config["seed"]) is int, "seed must be an int or None")
     disp = config["disappearance"]

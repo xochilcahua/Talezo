@@ -16,6 +16,7 @@ from installation.runtime import (
     DEFAULT_CONFIG,
     ConfigStore,
     HardwareProfiler,
+    LlamaServerClient,
     Logbook,
     MockModel,
     Session,
@@ -46,10 +47,18 @@ class TestConfig(unittest.TestCase):
         self.assertEqual(cfg["pacing"]["pause_max_s"], 180.0)
         self.assertEqual(cfg["pacing"]["interrupt_prob"], 0.06)
         self.assertEqual(cfg["pacing"]["no_repeat_turns"], 160)
+        self.assertEqual(cfg["pacing"]["echo_window_turns"], 10)
+        self.assertEqual(cfg["pacing"]["stale_window_turns"], 28)
+        self.assertTrue(cfg["arbiter"]["always_boost_addressed"])
+        self.assertTrue(cfg["memory"]["sanitize_diaries"])
         self.assertEqual(cfg["model"]["temperature"], 0.45)
         self.assertEqual(cfg["model"]["retry_temps"], [0.45, 0.60, 0.75, 0.85])
         self.assertEqual(cfg["model"]["max_attempts"], 4)
         self.assertEqual(cfg["model"]["max_tokens"], 120)
+        self.assertTrue(cfg["model"]["talezo_v2_prompt"])
+        self.assertEqual(cfg["model"]["min_p"], 0.05)
+        self.assertEqual(cfg["model"]["retry_repeat_penalty"], 1.05)
+        self.assertTrue(cfg["model"]["bounce_retry_temps"])
 
     def test_config_store_roundtrip(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -113,6 +122,55 @@ class TestLanguageFixes(unittest.TestCase):
         valid_utt = "biletiga demapa chularoko ka."
         self.assertIn("truncated", language.reject_reasons(valid_utt, "mira", finish_reason="length"))
 
+    def test_non_masking_reject_reasons_and_veiled_start(self) -> None:
+        # Combined grammar + third_person_self + veiled must NOT be masked by early return
+        bad_combo = "redale; miraga glasheyeri ka."
+        reasons = language.reject_reasons(bad_combo, "mira", spoken_mode=True)
+        self.assertIn("grammar", reasons)
+        self.assertIn("third_person_self", reasons)
+        self.assertIn("veiled", reasons)
+
+    def test_normalize_spoken_punctuation_and_spoken_compaction(self) -> None:
+        # Trailing punctuation on unknown CV coinage (e.g. comma or semicolon)
+        norm = language.normalize_spoken("biletiga demapa tavuloko, ka.")
+        self.assertIsNone(norm)  # comma before ka is syntactically invalid, but shouldn't crash
+        # Spoken-mode turns (`shi;` and `wochuko`) must survive compaction via _shift_evidential fallback
+        shi_turn = "biletiga lufopipa chularoko shi; biletiga nobepa chupozako ka."
+        own_mem = language.as_own_memory(shi_turn, "dema")
+        self.assertIsNotNone(own_mem)
+        self.assertIn("fevese;", own_mem)
+        self.assertIn("chularono", own_mem)
+
+        wochu_turn = "biletiga lufopipa gowibapa wochuko ka."
+        heard_mem = language.as_heard(wochu_turn, "dema", "mira", "mira")
+        self.assertIsNotNone(heard_mem)
+        self.assertIn("demaga", heard_mem)
+        self.assertIn("biletipa", heard_mem)
+
+    def test_decoupled_echo_and_stale_windows(self) -> None:
+        prev = "biletiga demapa gowibapa chularoko fevese; biletiga nobepa chupozako ka."
+        near_echo = "biletiga demapa gowibapa chularoko fevese; biletiga nobepa chupozano ka."
+        # Outside echo_recent window -> near-echo is allowed even if in long recent (exact-only) window
+        reasons = language.reject_reasons(
+            near_echo,
+            "mira",
+            recent=[prev],
+            echo_recent=[],
+            stale_recent=[],
+            names=["mira", "dema", "nobe"],
+        )
+        self.assertNotIn("echo", reasons)
+        # Exact match in recent still rejected
+        exact_reasons = language.reject_reasons(
+            prev,
+            "mira",
+            recent=[prev],
+            echo_recent=[],
+            stale_recent=[],
+            names=["mira", "dema", "nobe"],
+        )
+        self.assertIn("echo", exact_reasons)
+
     def test_echo_gate_over_80_percent(self) -> None:
         prev = "biletiga demapa gowibapa chularoko fevese; biletiga nobepa chupozako ka."
         near_echo = "biletiga demapa gowibapa chularoko fevese; biletiga nobepa chupozano ka."
@@ -137,16 +195,98 @@ class TestMemoryAndTurn0(unittest.TestCase):
         return state
 
     def test_turn0_peer_directed_talezo_prompt(self) -> None:
+        # Default v2 prompt format
         state = self._make_state()
         msgs = memory.build_prompt(state, "mira", t=0.0, listener="dema")
         self.assertEqual(msgs[0]["role"], "system")
+        self.assertIn("genre: dialogue, register: relaxed", msgs[0]["content"])
         user_text = msgs[1]["content"]
         self.assertIn("Speaker: mira | Listener: dema", user_text)
-        # 1st-person peer-directed Turn 0 context, valid Talezo, no "newcomer" hallucination
         self.assertIn("Context: vozufi biletiga demani sahovude chegepoko ka.", user_text)
-        self.assertIn("Address dema directly", user_text)
+        self.assertNotIn("Partner (", user_text)
         self.assertNotIn("miraga", user_text)
         self.assertNotIn("newcomer", user_text.lower())
+        self.assertEqual(msgs[2], {"role": "assistant", "content": "mira:"})
+
+        # Legacy v1 prompt format toggle for A/B
+        v1_state = self._make_state(config.make_config(seed=11, model__talezo_v2_prompt=False))
+        v1_msgs = memory.build_prompt(v1_state, "mira", t=0.0, listener="dema")
+        self.assertIn("Address dema directly", v1_msgs[1]["content"])
+        self.assertEqual(v1_msgs[2], {"role": "assistant", "content": ""})
+
+    def test_talezo_v2_dialogue_so_far_and_told_separation(self) -> None:
+        diaries = {"mira": [{"about": "dema", "text": "biletiga demapa chularono ka."}]}
+        state = self._make_state(diaries=diaries)
+        state.memory["mira"]["summary"] = [
+            {"turn": 0, "own": True, "text": "biletiga demapa gowibapa laruyono ka.", "to_me": False, "with_peer": "dema"},
+            {"turn": 1, "own": False, "text": "demaga gowibapa laruyoki ka.", "to_me": True, "with_peer": "dema"},
+        ]
+        state.apply({
+            "type": "turn", "turn": 2, "sculpture": "dema", "t": 10.0, "duration": 2.0,
+            "text": "biletiga gowibapa chupozako ka.", "unspoken": None, "cut_off_by": None,
+            "target": "mira", "listeners": ["mira", "nobe"],
+            "attempts": [{"rejections": []}],
+        })
+        msgs, injected = memory.build_prompt_with_memories(state, "mira", t=15.0, listener="dema")
+        user_text = msgs[1]["content"]
+        self.assertIn("Dialogue so far:\ndema: biletiga gowibapa chupozako ka.", user_text)
+        self.assertIn("Memory: ", user_text)
+        self.assertIn("Told: demaga gowibapa laruyoki ka.", user_text)
+        self.assertNotIn("Partner (", user_text)
+        self.assertTrue(any(m["source"] == "heard" for m in injected))
+
+    def test_diary_sanitization_and_suppression(self) -> None:
+        raw = "miraga lufopipa chularoko shiwa; miraga gowibapa laruyoko ka."
+        cleaned = memory.sanitize_diary_entry("mira", "dema", raw)
+        self.assertEqual(cleaned, "biletiga demapa chularono fevese; biletiga gowibapa laruyono ka.")
+        self.assertTrue(language.is_strict_valid(cleaned))
+
+        # Blank slate must suppress diary injection in v2 prompt
+        cfg = config.make_config(seed=13, memory__on_stall="blank_slate")
+        state = self._make_state(cfg, diaries={"mira": [{"about": "dema", "text": "biletiga demapa chularono ka."}]})
+        msgs, injected = memory.build_prompt_with_memories(state, "mira", t=50.0, resume_mode="new_topic", listener="dema")
+        self.assertEqual(injected, [])
+        self.assertNotIn("Memory:", msgs[1]["content"])
+
+        # new_topic caps Memory: to at most 3 entries
+        many_diaries = {
+            "mira": [
+                {"about": peer, "text": f"biletiga {peer}pa chularono ka."}
+                for peer in ("dema", "nobe", "ruva", "wihe", "puhi")
+            ]
+        }
+        state_km = self._make_state(config.make_config(seed=14, memory__on_stall="keep_memory"), diaries=many_diaries)
+        _, injected_nt = memory.build_prompt_with_memories(state_km, "mira", t=50.0, resume_mode="new_topic", listener="dema")
+        self.assertLessEqual(len(injected_nt), 3)
+
+    def test_active_listener_clamped_to_thread_start_and_addressee_boost(self) -> None:
+        state = self._make_state()
+        state.apply({
+            "type": "turn", "turn": 0, "sculpture": "dema", "t": 1.0, "duration": 2.0,
+            "text": "biletiga mirani lohoshako ka.", "unspoken": None, "cut_off_by": None,
+            "target": "mira", "listeners": ["mira", "nobe"],
+            "attempts": [{"rejections": []}],
+        })
+        self.assertEqual(arbiter.active_listener(state, "mira"), "dema")
+        state.thread_start = len(state.turns)
+        self.assertEqual(arbiter.active_listener(state, "mira"), "")
+
+        # Addressee boost applies 2.0x even when ctx_weight > 0
+        state.thread_start = 0
+        state.reading = {"heard_count": len(state.turns), "present": list(state.present), "masses": {n: 0.16 for n in state.present}}
+        _, _, info_boost = arbiter.next_speaker(state)
+        self.assertEqual(info_boost["factors"]["mira"].get("addressed"), 2.0)
+
+        state_no_boost = self._make_state(config.make_config(seed=11, arbiter__always_boost_addressed=False))
+        state_no_boost.apply({
+            "type": "turn", "turn": 0, "sculpture": "dema", "t": 1.0, "duration": 2.0,
+            "text": "biletiga mirani lohoshako ka.", "unspoken": None, "cut_off_by": None,
+            "target": "mira", "listeners": ["mira", "nobe"],
+            "attempts": [{"rejections": []}],
+        })
+        state_no_boost.reading = {"heard_count": len(state_no_boost.turns), "present": list(state_no_boost.present), "masses": {n: 0.16 for n in state_no_boost.present}}
+        _, _, info_no_boost = arbiter.next_speaker(state_no_boost)
+        self.assertNotIn("addressed", info_no_boost["factors"]["mira"])
 
     def test_load_peer_primers_formats(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -203,10 +343,11 @@ class TestMemoryAndTurn0(unittest.TestCase):
 
     def test_notice_absence_after_1800s(self) -> None:
         state = self._make_state()
+        # Even when puhi addressed someone else (target="nobe"), mira heard puhi and notices absence
         state.apply({
             "type": "turn", "turn": 0, "sculpture": "puhi", "t": 10.0, "duration": 2.0,
             "text": "biletiga lufopipa chularoko ka.", "unspoken": None, "cut_off_by": None,
-            "target": "mira", "listeners": ["mira", "dema"],
+            "target": "nobe", "listeners": ["mira", "dema", "nobe"],
             "attempts": [{"rejections": []}],
         })
         mems_before, _ = memory.active_memory(state, "mira", t=1000.0)
@@ -218,14 +359,47 @@ class TestMemoryAndTurn0(unittest.TestCase):
         self.assertEqual(absence_entries[0]["about"], "puhi")
         self.assertTrue(language.is_strict_valid(absence_entries[0]["text"]))
 
+        # Once mira voices the absence, recallable() suppresses it on the next turn
+        state.apply({
+            "type": "turn", "turn": 1, "sculpture": "mira", "t": 1825.0, "duration": 2.0,
+            "text": language.ABSENCE_TEMPLATE.format("puhi"), "unspoken": None, "cut_off_by": None,
+            "target": "", "listeners": ["dema", "nobe"],
+            "attempts": [{"rejections": []}],
+        })
+        mems_suppressed, _ = memory.active_memory(state, "mira", t=1840.0)
+        self.assertFalse(any(m["source"] == "absence" for m in mems_suppressed))
+
+    def test_compact_with_peer_fallback_on_room_turn(self) -> None:
+        cfg = config.make_config(seed=15, memory__recent_turns=4, memory__turns_after_compaction=2)
+        state = self._make_state(cfg)
+        # mira speaks to the room (target="") with listener="puhi"
+        state.apply({
+            "type": "turn", "turn": 0, "sculpture": "mira", "t": 1.0, "duration": 2.0,
+            "text": "biletiga gowibapa chularoko ka.", "unspoken": None, "cut_off_by": None,
+            "target": "", "listener": "puhi", "listeners": ["dema", "nobe", "puhi"],
+            "attempts": [{"rejections": []}],
+        })
+        for idx in range(1, 5):
+            state.apply({
+                "type": "turn", "turn": idx, "sculpture": "dema", "t": 5.0 * idx, "duration": 2.0,
+                "text": "biletiga sahovude chegepoko ka.", "unspoken": None, "cut_off_by": None,
+                "target": "mira", "listener": "mira", "listeners": ["mira", "nobe"],
+                "attempts": [{"rejections": []}],
+            })
+        comp = memory.compact(state, "mira")
+        own_rec = next(r for r in comp["summary"] if r["own"])
+        self.assertEqual(own_rec["with_peer"], "puhi")
+
 
 class TestSessionRetryCutoffAndAudit(unittest.TestCase):
     def test_split_retry_temperature_ramp(self) -> None:
-        # 1. Grammar failures cool down (0.45 -> 0.35 -> 0.25 -> 0.20)
+        # 1. Grammar failures bounce by default (0.45 -> 0.30 -> 0.65 -> 0.80) and apply retry repeat_penalty
         seen_grammar: list[float] = []
+        seen_penalties: list[float | None] = []
 
         def grammar_responder(call: dict) -> str:
             seen_grammar.append(call["temperature"])
+            seen_penalties.append((call.get("sampling") or {}).get("repeat_penalty"))
             if len(seen_grammar) < 4:
                 return "biletiga glasheyeri ka."
             return "biletiga demapa chularoko ka."
@@ -239,7 +413,26 @@ class TestSessionRetryCutoffAndAudit(unittest.TestCase):
             session.logbook.close()
             self.assertIsNotNone(ev)
             self.assertEqual(ev["type"], "turn")
-            self.assertEqual(seen_grammar, [0.45, 0.35, 0.25, 0.20])
+            self.assertEqual(seen_grammar, [0.45, 0.30, 0.65, 0.80])
+            self.assertEqual(seen_penalties, [None, 1.05, 1.05, 1.05])
+
+        # 1b. Legacy monotonic cool ramp when bounce_retry_temps=False
+        seen_mono: list[float] = []
+
+        def mono_responder(call: dict) -> str:
+            seen_mono.append(call["temperature"])
+            if len(seen_mono) < 4:
+                return "biletiga glasheyeri ka."
+            return "biletiga demapa chularoko ka."
+
+        cfg_mono = config.make_config(duration_h=0.1, seed=101, pacing__interrupt_prob=0.0, model__bounce_retry_temps=False)
+        with tempfile.TemporaryDirectory() as tmp:
+            session = Session.open(
+                tmp, cfg_mono, {}, MockModel(responder=mono_responder), SilentVoice(), clock=SimulatedClock()
+            )
+            session.prepare_next()
+            session.logbook.close()
+            self.assertEqual(seen_mono, [0.45, 0.35, 0.25, 0.20])
 
         # 2. Echo/repetition failures warm up (0.45 -> 0.60 -> 0.75 -> 0.85)
         seen_echo: list[float] = []
@@ -262,6 +455,52 @@ class TestSessionRetryCutoffAndAudit(unittest.TestCase):
             session.logbook.close()
             self.assertIsNotNone(ev2)
             self.assertEqual(seen_echo[1:], [0.45, 0.60, 0.75, 0.85])
+
+    def test_echoed_speaker_prefix_stripped_and_diary_sanitized_on_open(self) -> None:
+        cfg = config.make_config(duration_h=0.1, seed=105, pacing__interrupt_prob=0.0)
+        diaries = {"mira": [{"about": "dema", "text": "miraga lufopipa chularoko shiwa; miraga gowibapa laruyoko ka."}]}
+
+        def prefix_responder(call: dict) -> str:
+            speaker_prefix = call["messages"][-1]["content"]  # e.g. "mira:"
+            return f"{speaker_prefix} biletiga demapa chularoko ka."
+
+        with tempfile.TemporaryDirectory() as tmp:
+            session = Session.open(
+                tmp, cfg, diaries, MockModel(responder=prefix_responder), SilentVoice(), clock=SimulatedClock()
+            )
+            self.assertEqual(
+                session.state.memory["mira"]["diary"][0]["text"],
+                "biletiga demapa chularono fevese; biletiga gowibapa laruyono ka.",
+            )
+            ev = session.prepare_next()
+            session.logbook.close()
+            self.assertIsNotNone(ev)
+            self.assertEqual(ev["type"], "turn")
+            self.assertEqual(ev["text"], "biletiga demapa chularoko ka.")
+
+    def test_llama_client_slot_warning_and_case_insensitive_who_speaks(self) -> None:
+        import math
+        import warnings
+
+        with warnings.catch_warnings(record=True) as caught:
+            warnings.simplefilter("always")
+            client = LlamaServerClient(port=8080, adapters=["a1", "a2", "a3"], slots=3)
+            self.assertTrue(any("slots" in str(w.message) for w in caught))
+
+        # Patch _request to verify lowercase + len >= 2 filtering in who_speaks
+        client._apply_template = lambda msgs, timeout_s: "prompt"  # type: ignore[method-assign]
+        client._request = lambda method, path, body=None, timeout_s=10.0: {  # type: ignore[method-assign]
+            "completion_probabilities": [{
+                "top_logprobs": [
+                    {"token": " Mira", "logprob": math.log(0.6)},
+                    {"token": " m", "logprob": math.log(0.3)},  # 1-char token must be ignored
+                    {"token": "DE", "logprob": math.log(0.1)},
+                ]
+            }]
+        }
+        res = client.who_speaks([], ["mira", "dema"], timeout_s=5.0)
+        self.assertAlmostEqual(res["masses"]["mira"], 0.6, places=4)
+        self.assertAlmostEqual(res["masses"]["dema"], 0.1, places=4)
 
     def test_true_cutoff_privacy_and_audit(self) -> None:
         # Force 100% interruption probability and distinct valid 6+ word utterances

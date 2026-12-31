@@ -82,6 +82,8 @@ class Session:
             raise ValueError("This session has already started; open it directly to resume")
         valid_names = {fig["name"] for fig in config["sculptures"]}
         spoken_mode = bool(config.get("spoken_mode", True))
+        if config.get("memory", {}).get("sanitize_diaries", True):
+            diaries = memory.sanitize_diaries(diaries)
         for name, entries in diaries.items():
             if name not in valid_names:
                 raise ValueError(f"Unknown sculpture in diaries: {name}")
@@ -199,7 +201,8 @@ class Session:
         prev = set(prev_rejections or ())
         cool_only = bool(prev) and prev <= {"grammar", "truncated", "too_long"}
         if cool_only:
-            cool_ramp = [0.45, 0.35, 0.25, 0.20]
+            bounce = bool(model_cfg.get("bounce_retry_temps", True))
+            cool_ramp = [0.45, 0.30, 0.65, 0.80] if bounce else [0.45, 0.35, 0.25, 0.20]
             return float(cool_ramp[min(attempt_idx, len(cool_ramp) - 1)])
         temp = float(ramp[min(attempt_idx, len(ramp) - 1)])
         return round(min(1.5, temp), 2)
@@ -216,17 +219,22 @@ class Session:
         if is_talezo_fmt and not listener:
             listener = arbiter.default_listener(state, speaker)
 
-        prompt = memory.build_prompt(state, speaker, t, resume_mode, listener)
+        prompt, injected_memories = memory.build_prompt_with_memories(state, speaker, t, resume_mode, listener)
         mem_sources = [
             {k: v for k, v in rec.items() if k != "text"}
-            for rec in memory.active_memory(state, speaker, t, resume_mode)[0]
+            for rec in injected_memories
         ]
         base_fields = {"turn": state.turn_index, "sculpture": speaker, "t": t}
         seed = arbiter.seeded_rng(state, "model", state.turn_index).randrange(2**31)
 
-        no_repeat = state.config["pacing"]["no_repeat_turns"]
-        recent_texts = {turn["text"] for turn in state.turns[-no_repeat:]}
-        recent_texts |= {turn["text"] for turn in [tr for tr in state.turns if tr["sculpture"] == speaker][-12:]}
+        pacing_cfg = state.config["pacing"]
+        no_repeat = pacing_cfg["no_repeat_turns"]
+        echo_window = pacing_cfg.get("echo_window_turns", no_repeat)
+        stale_window = pacing_cfg.get("stale_window_turns", no_repeat)
+        own_recent = [tr["text"] for tr in state.turns if tr["sculpture"] == speaker][-12:]
+        recent_texts = {turn["text"] for turn in state.turns[-no_repeat:]} | set(own_recent)
+        echo_texts = {turn["text"] for turn in state.turns[-echo_window:]} | set(own_recent)
+        stale_texts = {turn["text"] for turn in state.turns[-stale_window:]} | set(own_recent)
 
         self._record(
             "request",
@@ -240,7 +248,9 @@ class Session:
             memories=mem_sources,
         )
 
-        sampling = language.TALEZO_SAMPLING if is_talezo_fmt else None
+        min_p = float(model_cfg.get("min_p", language.TALEZO_SAMPLING["min_p"]))
+        retry_repeat_penalty = float(model_cfg.get("retry_repeat_penalty", 1.05))
+        base_sampling = {**language.TALEZO_SAMPLING, "min_p": min_p} if is_talezo_fmt else {"min_p": min_p}
         attempts: list[dict[str, Any]] = []
         rejections: list[str] = ["no_attempt"]
         total_prompt_ms = 0.0
@@ -251,6 +261,9 @@ class Session:
             for attempt_idx in range(model_cfg["max_attempts"]):
                 prev_rej = attempts[-1]["rejections"] if attempts else None
                 temp = self._retry_temperature(attempt_idx, resume_mode, prev_rej)
+                attempt_sampling = dict(base_sampling)
+                if attempt_idx >= 1 and retry_repeat_penalty > 1.0:
+                    attempt_sampling["repeat_penalty"] = retry_repeat_penalty
                 t_call0 = time.perf_counter()
                 raw = self.model.generate(
                     prompt,
@@ -260,7 +273,7 @@ class Session:
                     model_cfg["max_tokens"],
                     model_cfg["timeout_s"],
                     fig["lora_strength"],
-                    sampling,
+                    attempt_sampling,
                 )
                 call_ms = (time.perf_counter() - t_call0) * 1000.0
                 timings = raw.get("timings") or {}
@@ -269,7 +282,10 @@ class Session:
                 usage = raw.get("usage") or {}
                 last_completion_tokens = int(usage.get("completion_tokens") or max(1, len(raw["text"].split()) * 4))
 
-                cleaned = raw["text"].removeprefix("...").lstrip()
+                cleaned = raw["text"].strip()
+                if cleaned.lower().startswith(f"{speaker.lower()}:"):
+                    cleaned = cleaned[len(speaker) + 1:].lstrip()
+                cleaned = cleaned.removeprefix("...").lstrip()
                 raw["text"] = cleaned
                 finish_reason = raw.get("finish_reason", "stop")
                 rejections = language.reject_reasons(
@@ -279,6 +295,8 @@ class Session:
                     names=list(state.memory),
                     spoken_mode=spoken_mode,
                     finish_reason=finish_reason,
+                    echo_recent=echo_texts,
+                    stale_recent=stale_texts,
                 )
                 drift = language.detect_drift(cleaned) if "grammar" not in rejections else []
                 plausible = ("grammar" not in rejections) and language.is_plausible(cleaned)
@@ -327,7 +345,7 @@ class Session:
         duration = float(audio_info.pop("duration"))
 
         spoken_text = text if spoken_words is None else " ".join(text.split()[:spoken_words])
-        unspoken_tail = text[len(spoken_text):].strip() or None
+        unspoken_tail = None if spoken_words is None else (" ".join(text.split()[spoken_words:]) or None)
         target = language.addressee(spoken_text, listener, set(state.memory) - {speaker})
 
         t = round(max(t, self.elapsed_s() + 0.2), 3)
