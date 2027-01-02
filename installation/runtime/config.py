@@ -129,6 +129,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
         # "blank_slate" clears visible context and memory for the restart turn.
         "on_stall": "keep_memory",
         "sanitize_diaries": True,
+        "pin_fossil_memories": True,
     },
     "model": {
         "base": "Talezo-9B.Q4_K_M.gguf",
@@ -142,6 +143,10 @@ DEFAULT_CONFIG: dict[str, Any] = {
         "min_p": 0.05,
         "retry_repeat_penalty": 1.05,
         "bounce_retry_temps": True,
+        "roster_only_names": True,
+        "forbid_code_literals": True,
+        "strict_self_reference": True,
+        "reject_typo_drift": True,
     },
 }
 
@@ -186,8 +191,13 @@ OPTIONS: dict[tuple[str, ...], tuple[Any, ...]] = {
     ("arbiter", "always_boost_addressed"): (True, False),
     ("memory", "on_stall"): ("keep_memory", "blank_slate"),
     ("memory", "sanitize_diaries"): (True, False),
+    ("memory", "pin_fossil_memories"): (True, False),
     ("model", "talezo_v2_prompt"): (True, False),
     ("model", "bounce_retry_temps"): (True, False),
+    ("model", "roster_only_names"): (True, False),
+    ("model", "forbid_code_literals"): (True, False),
+    ("model", "strict_self_reference"): (True, False),
+    ("model", "reject_typo_drift"): (True, False),
 }
 
 

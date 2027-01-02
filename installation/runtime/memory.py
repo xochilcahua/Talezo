@@ -150,7 +150,7 @@ def compact(state: Any, name: str) -> dict[str, Any]:
 
     ranked = [rec for _, rec in sorted(scored, key=lambda pair: -pair[0])]
 
-    if mem_cfg["on_stall"] == "keep_memory":
+    if mem_cfg["on_stall"] == "keep_memory" and mem_cfg.get("pin_fossil_memories", True):
         # Pin the single highest-scoring memory for every peer (present or vanished).
         pinned_turn_by_peer: dict[str, int] = {}
         for rec in ranked:

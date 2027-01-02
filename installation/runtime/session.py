@@ -250,6 +250,11 @@ class Session:
 
         min_p = float(model_cfg.get("min_p", language.TALEZO_SAMPLING["min_p"]))
         retry_repeat_penalty = float(model_cfg.get("retry_repeat_penalty", 1.05))
+        roster_only = bool(model_cfg.get("roster_only_names", True))
+        forbid_code_literals = bool(model_cfg.get("forbid_code_literals", True))
+        strict_self_reference = bool(model_cfg.get("strict_self_reference", True))
+        reject_typo_drift = bool(model_cfg.get("reject_typo_drift", True))
+        valid_names = set(state.memory) if roster_only else None
         base_sampling = {**language.TALEZO_SAMPLING, "min_p": min_p} if is_talezo_fmt else {"min_p": min_p}
         attempts: list[dict[str, Any]] = []
         rejections: list[str] = ["no_attempt"]
@@ -297,8 +302,16 @@ class Session:
                     finish_reason=finish_reason,
                     echo_recent=echo_texts,
                     stale_recent=stale_texts,
+                    valid_names=valid_names,
+                    forbid_code_literals=forbid_code_literals,
+                    strict_self_reference=strict_self_reference,
+                    reject_typo_drift=reject_typo_drift,
                 )
-                drift = language.detect_drift(cleaned) if "grammar" not in rejections else []
+                drift = (
+                    language.detect_drift(cleaned, reject_typo_drift=reject_typo_drift)
+                    if "grammar" not in rejections
+                    else []
+                )
                 plausible = ("grammar" not in rejections) and language.is_plausible(cleaned)
                 attempts.append({
                     **raw,

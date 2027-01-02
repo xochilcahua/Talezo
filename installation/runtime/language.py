@@ -78,6 +78,17 @@ _LEGAL_BARE_COINAGE_RE = re.compile(rf"^(?:{_CV_SYLLABLE}){{2,4}}$")
 _VERB_ROOTS = [root for root, info in LEXICON.items() if info["type"] == "V"]
 _NOUN_ROOTS = [root for root, info in LEXICON.items() if info["type"] == "N"]
 _ATTESTED_VERBS = frozenset({"wochu"})  # Attested sculpture coinage (mira -> wihe)
+_CLOSED_CLASS: frozenset[str] = (
+    validator.ROLES
+    | validator.EVIDS
+    | validator.PARTS
+    | validator.CLAUSE_END_MARKERS
+    | validator.COMP_MODS
+    | validator.QUESTION_WORDS
+    | validator.CONFIDENCE_MARKERS
+    | {validator.RELATIVE_MARKER}
+    | {w for interj in validator.INTERJS for w in re.findall(r"[a-z]+", interj)}
+)
 
 SUF_IPA = {
     "ga": "\u0261a", "pa": "pa", "ni": "ni", "de": "de",
@@ -162,8 +173,52 @@ def _is_legal_cv_coinage(word: str) -> str | None:
     return None
 
 
+def _is_edit1(a: str, b: str) -> bool:
+    """Return True iff strings a and b are at Levenshtein distance exactly 1."""
+    if a == b:
+        return False
+    la, lb = len(a), len(b)
+    if abs(la - lb) > 1:
+        return False
+    if la == lb:
+        return sum(x != y for x, y in zip(a, b)) == 1
+    if la > lb:
+        a, b = b, a
+    idx = 0
+    while idx < len(a) and a[idx] == b[idx]:
+        idx += 1
+    return a[idx:] == b[idx + 1:]
+
+
 @functools.lru_cache(maxsize=4000)
-def normalize_spoken(text: str) -> tuple[str, tuple[str, ...]] | None:
+def _is_lexicon_typo(stem: str) -> bool:
+    """Return True if a 3-syllable unknown stem is within edit distance 1 of any lexicon root."""
+    syls = validator._segment_cv_syllables(stem)
+    if syls is None or len(syls) != 3:
+        return False
+    return any(_is_edit1(stem, root) for root in LEXICON)
+
+
+def _find_unknown_names(text: str, valid_names: set[str]) -> list[str]:
+    """Return unknown 2-syllable CVCV name stems (case-suffixed or bare before ','/'.')."""
+    unknown: list[str] = []
+    for match in re.finditer(r"\b([a-z]+)(ga|pa|ni|de)\b", text):
+        full, stem = match.group(0), match.group(1)
+        if full in LEXICON or full in _CLOSED_CLASS:
+            continue
+        if stem not in _CLOSED_CLASS and validator.is_valid_name(stem, LEXICON) and stem not in valid_names:
+            unknown.append(stem)
+    for match in re.finditer(r"\b([a-z]+)(?=[,.])", text):
+        stem = match.group(1)
+        if stem in LEXICON or stem in _CLOSED_CLASS:
+            continue
+        if validator.is_valid_name(stem, LEXICON) and stem not in valid_names:
+            unknown.append(stem)
+    return unknown
+
+
+@functools.lru_cache(maxsize=4000)
+def normalize_spoken(text: str, reject_typo_drift: bool = True) -> tuple[str, tuple[str, ...]] | None:
     """Path 1 Spoken Talezo normalizer.
 
     Returns (strict_equivalent_text, tuple_of_drift_tokens) if the turn is valid
@@ -171,7 +226,7 @@ def normalize_spoken(text: str) -> tuple[str, tuple[str, ...]] | None:
     clause linking, `wochu-` attested verb coinage, and phonotactically legal CV
     blends/coinages that fit strict syntax). Returns None if the turn has real
     phonotactic or syntactic errors (illegal clusters, dropped vowels, missing
-    doubled negation, etc.).
+    doubled negation, etc.) or 1-edit vowel-slip typos when reject_typo_drift=True.
     """
     if not text or not text.strip():
         return None
@@ -203,6 +258,12 @@ def normalize_spoken(text: str) -> tuple[str, tuple[str, ...]] | None:
             if not word or word in drift:
                 continue
             kind = _is_legal_cv_coinage(word)
+            if kind is None:
+                continue
+            if reject_typo_drift:
+                stem = word[:-2] if kind in ("V", "N") else word
+                if _is_lexicon_typo(stem):
+                    continue
             if kind == "V":
                 suf = word[-2:]
                 for root in ("vaguchu", "chularo", "lohosha"):
@@ -221,11 +282,11 @@ def normalize_spoken(text: str) -> tuple[str, tuple[str, ...]] | None:
     return None
 
 
-def detect_drift(text: str) -> list[str]:
+def detect_drift(text: str, reject_typo_drift: bool = True) -> list[str]:
     """Return the list of Path 1 Spoken Talezo drift items in text (empty if strict v1.0 or invalid)."""
     if is_strict_valid(text):
         return []
-    found = normalize_spoken(text)
+    found = normalize_spoken(text, reject_typo_drift=reject_typo_drift)
     return list(found[1]) if found else []
 
 
@@ -332,6 +393,10 @@ def reject_reasons(
     finish_reason: str = "stop",
     echo_recent: Iterable[str] | None = None,
     stale_recent: Iterable[str] | None = None,
+    valid_names: Iterable[str] | None = None,
+    forbid_code_literals: bool = True,
+    strict_self_reference: bool = True,
+    reject_typo_drift: bool = True,
 ) -> list[str]:
     """Return list of rejection codes for a candidate turn (empty list means accepted)."""
     reasons: list[str] = []
@@ -339,12 +404,25 @@ def reject_reasons(
         reasons.append("truncated")
     if not text or not text.strip():
         return ["grammar", *reasons]
+    if forbid_code_literals and spoken_mode and "`" in text:
+        reasons.append("code_literal")
     valid_strict = is_strict_valid(text)
-    valid_spoken = (not valid_strict) and spoken_mode and (normalize_spoken(text) is not None)
+    valid_spoken = (
+        (not valid_strict)
+        and spoken_mode
+        and (normalize_spoken(text, reject_typo_drift=reject_typo_drift) is not None)
+    )
     if not (valid_strict or valid_spoken):
         reasons.append("grammar")
+    if valid_names is not None and _find_unknown_names(text, set(valid_names)):
+        reasons.append("unknown_name")
     # Hard-reject 3rd-person self-narration anywhere in the turn
-    if re.search(rf"\b{re.escape(speaker)}ga\b", text):
+    self_ref_pat = (
+        rf"\b{re.escape(speaker)}(?:ga|pa|ni|de)\b"
+        if strict_self_reference
+        else rf"\b{re.escape(speaker)}ga\b"
+    )
+    if re.search(self_ref_pat, text):
         reasons.append("third_person_self")
     # Hard-reject self-quoting (`biletiga ... lohosha... duhisha;`)
     if "duhisha;" in text and re.search(
@@ -366,7 +444,7 @@ def reject_reasons(
     )
     if not reasons:
         try:
-            phonemes(text)
+            phonemes(text, reject_typo_drift=reject_typo_drift)
         except ValueError:
             reasons.append("no_phonemes")
     return reasons
@@ -530,9 +608,9 @@ def _strict_phonemes(text: str) -> str:
     return re.sub(r"[a-z]+", _emit, expanded)
 
 
-def phonemes(text: str, max_words: int | None = None) -> str:
+def phonemes(text: str, max_words: int | None = None, reject_typo_drift: bool = True) -> str:
     """Return IPA phonemes for a Talezo turn (or its first max_words words if cut off)."""
-    variant = None if is_strict_valid(text) else normalize_spoken(text)
+    variant = None if is_strict_valid(text) else normalize_spoken(text, reject_typo_drift=reject_typo_drift)
     full_ipa = _strict_phonemes(variant[0] if variant else text)
     if variant:
         drift_sounds: dict[str, str] = {"shi;": PART_IPA["shi"] + ";"}

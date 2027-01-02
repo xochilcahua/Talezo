@@ -59,6 +59,13 @@ class TestConfig(unittest.TestCase):
         self.assertEqual(cfg["model"]["min_p"], 0.05)
         self.assertEqual(cfg["model"]["retry_repeat_penalty"], 1.05)
         self.assertTrue(cfg["model"]["bounce_retry_temps"])
+        self.assertTrue(cfg["memory"]["pin_fossil_memories"])
+        self.assertTrue(cfg["model"]["roster_only_names"])
+        self.assertTrue(cfg["model"]["forbid_code_literals"])
+        self.assertTrue(cfg["model"]["strict_self_reference"])
+        self.assertTrue(cfg["model"]["reject_typo_drift"])
+        # notice_absence_s == 0 is valid (cleanly disables absence template)
+        config.validate_config(config.make_config(memory__notice_absence_s=0))
 
     def test_config_store_roundtrip(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -178,6 +185,115 @@ class TestLanguageFixes(unittest.TestCase):
         self.assertTrue(language.is_echo(near_echo, prev))
         self.assertIn("echo", language.reject_reasons(near_echo, "mira", recent=[prev], names=["mira", "dema", "nobe"]))
         self.assertFalse(language.is_echo(different, prev))
+
+    def test_roster_only_valid_names(self) -> None:
+        roster = {"mira", "dema", "nobe", "ruva", "wihe", "puhi"}
+        # Case-suffixed unknown 2-syllable names rejected
+        for utt in (
+            "biletiga sanopa chularoko ka.",
+            "yutiga demapa chularoko ka.",
+            "biletiga haruni lohoshako ka.",
+            "biletiga fowode chegepoko ka.",
+            "hugu, biletiga demapa chularoko ka.",
+            "biletiga demapa chularoko yoma.",
+        ):
+            reasons = language.reject_reasons(utt, "mira", valid_names=roster)
+            self.assertIn("unknown_name", reasons, f"Expected unknown_name for {utt!r}")
+
+        # Roster names + lexicon/closed-class words ending in ga/pa/ni/de or particles must NOT false-positive
+        for ok_utt in (
+            "biletiga demapa chularoko ka.",
+            "biletiga nobeni lohoshako da.",
+            "biletiga ruvapa chupozako ma.",
+            "biletiga wihepa gowibapa dishega demaga chularoko; fusheluko ka.",
+            "muhoga biletiga puhipa chularoko wa.",
+            "shinopa.",
+        ):
+            reasons = language.reject_reasons(ok_utt, "mira", valid_names=roster)
+            self.assertNotIn("unknown_name", reasons, f"Unexpected unknown_name for {ok_utt!r}")
+
+        # Toggle off (valid_names=None) allows non-roster 2-syllable names
+        self.assertEqual(
+            language.reject_reasons("biletiga sanopa chularoko ka.", "mira", valid_names=None),
+            [],
+        )
+
+    def test_forbid_code_literals_in_spoken_mode(self) -> None:
+        for utt in (
+            "biletiga `PR-88`pa chularoko ka.",
+            "biletiga `v1.0`pa chularoko ka.",
+            "biletiga `AUDIT-31`pa chularoko ka.",
+            "biletiga `TEST-12`pa chularoko ka.",
+            "biletiga `ABC12`pa chularoko ka.",
+        ):
+            reasons = language.reject_reasons(utt, "mira", spoken_mode=True, forbid_code_literals=True)
+            self.assertIn("code_literal", reasons)
+            self.assertNotIn("no_phonemes", reasons)
+
+        # Toggle off or non-spoken mode skips code_literal check
+        alnum_utt = "biletiga `ABC12`pa chularoko ka."
+        self.assertEqual(
+            language.reject_reasons(alnum_utt, "mira", spoken_mode=True, forbid_code_literals=False),
+            [],
+        )
+        self.assertNotIn(
+            "code_literal",
+            language.reject_reasons(alnum_utt, "mira", spoken_mode=False, forbid_code_literals=True),
+        )
+
+    def test_strict_self_reference_all_cases(self) -> None:
+        for utt in (
+            "puhiga demapa chularoko ka.",
+            "biletiga puhipa lofiweko ka.",
+            "biletiga puhini lohoshako ka.",
+            "biletiga puhide chegepoko ka.",
+        ):
+            self.assertIn(
+                "third_person_self",
+                language.reject_reasons(utt, "puhi", strict_self_reference=True),
+                f"Expected third_person_self for {utt!r}",
+            )
+
+        # Legacy mode (strict_self_reference=False) only blocks -ga
+        self.assertIn(
+            "third_person_self",
+            language.reject_reasons("puhiga demapa chularoko ka.", "puhi", strict_self_reference=False),
+        )
+        self.assertEqual(
+            language.reject_reasons("biletiga puhipa lofiweko ka.", "puhi", strict_self_reference=False),
+            [],
+        )
+
+    def test_reject_typo_drift_in_normalize_spoken(self) -> None:
+        # 1-edit vowel-slip typos of 3-syllable lexicon roots (6-letter and 7-letter)
+        typos = (
+            "biletiga hogawepa chularoko ka.",   # hogawa -> hogawe
+            "biletiga demapa fuhizeko ka.",      # fuhizo -> fuhize
+            "biletiga demapa laruyeno ka.",      # laruyo -> laruye
+            "biletiga mekachepa chularoko ka.",  # mekachi -> mekache
+        )
+        for utt in typos:
+            self.assertIsNone(language.normalize_spoken(utt, reject_typo_drift=True), f"Should reject typo: {utt}")
+            self.assertIn(
+                "grammar",
+                language.reject_reasons(utt, "mira", spoken_mode=True, reject_typo_drift=True),
+            )
+            # Toggle off allows spoken normalization
+            self.assertIsNotNone(language.normalize_spoken(utt, reject_typo_drift=False))
+            self.assertEqual(
+                language.reject_reasons(utt, "mira", spoken_mode=True, reject_typo_drift=False),
+                [],
+            )
+
+        # Genuine multi-letter coinages (distance >= 2) still pass with reject_typo_drift=True
+        for coinage in (
+            "biletiga demapa tavuloko ka.",
+            "biletiga demapa gowibapa wochuko ka.",
+        ):
+            self.assertEqual(
+                language.reject_reasons(coinage, "mira", spoken_mode=True, reject_typo_drift=True),
+                [],
+            )
 
 
 class TestMemoryAndTurn0(unittest.TestCase):
@@ -341,6 +457,48 @@ class TestMemoryAndTurn0(unittest.TestCase):
         self.assertIn("puhi", peers_kept)
         self.assertIn("dema", peers_kept)
 
+        # When pin_fossil_memories=False, vanished puhi is NOT permanently pinned over fresher turns
+        cfg_unpinned = config.make_config(
+            seed=12,
+            memory__on_stall="keep_memory",
+            memory__pin_fossil_memories=False,
+            memory__summary_tokens=60,
+            memory__recent_turns=4,
+            memory__turns_after_compaction=2,
+        )
+        state_unpinned = self._make_state(cfg_unpinned)
+        state_unpinned.apply({
+            "type": "turn", "turn": 0, "sculpture": "puhi", "t": 1.0, "duration": 2.0,
+            "text": "biletiga lufopipa chularoko ka.", "unspoken": None, "cut_off_by": None,
+            "target": "mira", "listeners": ["mira", "dema", "nobe", "ruva", "wihe"],
+            "attempts": [{"rejections": []}],
+        })
+        state_unpinned.apply({"type": "departure", "sculpture": "puhi", "t": 5.0})
+        for idx, line in enumerate(dema_lines, start=1):
+            state_unpinned.apply({
+                "type": "turn", "turn": idx, "sculpture": "dema", "t": 10.0 + idx * 5.0, "duration": 2.0,
+                "text": line, "unspoken": None, "cut_off_by": None,
+                "target": "mira", "listeners": ["mira", "nobe", "ruva", "wihe"],
+                "attempts": [{"rejections": []}],
+            })
+        comp_unpinned = memory.compact(state_unpinned, "mira")
+        peers_unpinned = {rec["with_peer"] for rec in comp_unpinned["summary"]}
+        self.assertNotIn("puhi", peers_unpinned)
+        self.assertIn("dema", peers_unpinned)
+
+    def test_notice_absence_zero_disables_absence_template(self) -> None:
+        cfg = config.make_config(seed=16, memory__notice_absence_s=0)
+        config.validate_config(cfg)
+        state = self._make_state(cfg)
+        state.apply({
+            "type": "turn", "turn": 0, "sculpture": "puhi", "t": 10.0, "duration": 2.0,
+            "text": "biletiga lufopipa chularoko ka.", "unspoken": None, "cut_off_by": None,
+            "target": "nobe", "listeners": ["mira", "dema", "nobe"],
+            "attempts": [{"rejections": []}],
+        })
+        mems, _ = memory.active_memory(state, "mira", t=10000.0)
+        self.assertFalse(any(m["source"] == "absence" for m in mems))
+
     def test_notice_absence_after_1800s(self) -> None:
         state = self._make_state()
         # Even when puhi addressed someone else (target="nobe"), mira heard puhi and notices absence
@@ -440,11 +598,11 @@ class TestSessionRetryCutoffAndAudit(unittest.TestCase):
         def echo_responder(call: dict) -> str:
             if not seen_echo:
                 seen_echo.append(-1.0)  # Turn 0 passes
-                return "biletiga demapa gowibapa chularoko kuvela; biletiga nobepa chupozako ka."
+                return "biletiga gowibapa chularoko kuvela; biletiga sahovude chegepoko ka."
             seen_echo.append(call["temperature"])
             if len(seen_echo) < 5:
-                return "biletiga demapa gowibapa chularoko kuvela; biletiga nobepa chupozako ka."
-            return "biletiga ruvapa fehufupa laruyoko ka."
+                return "biletiga gowibapa chularoko kuvela; biletiga sahovude chegepoko ka."
+            return "biletiga fehufupa laruyoko ka."
 
         with tempfile.TemporaryDirectory() as tmp:
             session = Session.open(
@@ -477,6 +635,28 @@ class TestSessionRetryCutoffAndAudit(unittest.TestCase):
             self.assertIsNotNone(ev)
             self.assertEqual(ev["type"], "turn")
             self.assertEqual(ev["text"], "biletiga demapa chularoko ka.")
+
+    def test_session_wires_new_language_flags(self) -> None:
+        # Verify Session._generate_turn rejects unknown name, code literal, and 1-edit typo by default
+        responses = iter([
+            "biletiga sanopa chularoko ka.",      # Fix A: unknown_name
+            "biletiga `PR-88`pa chularoko ka.",   # Fix B: code_literal
+            "biletiga hogawepa chularoko ka.",    # Fix D: typo drift
+            "biletiga demapa chularoko ka.",      # Valid!
+        ])
+        cfg = config.make_config(duration_h=0.1, seed=107, pacing__interrupt_prob=0.0)
+        with tempfile.TemporaryDirectory() as tmp:
+            session = Session.open(
+                tmp, cfg, {}, MockModel(responder=lambda _c: next(responses)), SilentVoice(), clock=SimulatedClock()
+            )
+            ev = session.prepare_next()
+            session.logbook.close()
+            self.assertIsNotNone(ev)
+            self.assertEqual(ev["type"], "turn")
+            self.assertEqual(ev["text"], "biletiga demapa chularoko ka.")
+            self.assertIn("unknown_name", ev["attempts"][0]["rejections"])
+            self.assertIn("code_literal", ev["attempts"][1]["rejections"])
+            self.assertIn("grammar", ev["attempts"][2]["rejections"])
 
     def test_llama_client_slot_warning_and_case_insensitive_who_speaks(self) -> None:
         import math
